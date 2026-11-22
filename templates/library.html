@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>{{ owner.name }} — Fantasy Library</title>
   <meta name="description" content="Explore the fantasy library portfolio of {{ owner.name }}, {{ owner.title }}." />
-  <link rel="stylesheet" href="static/css/library.css?v=grimoire_v5" />
+  <link rel="stylesheet" href="static/css/library.css?v=grimoire_v6" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;700&family=Lato:ital,wght@0,300;0,400;0,700;1,300&family=IM+Fell+English:ital@0;1&display=swap" rel="stylesheet" />
@@ -705,7 +705,7 @@
       <button class="panel-close book-close-btn" aria-label="Close Certificates book">&times;</button>
 
       <div class="open-book-spread">
-        <!-- ── LEFT PAGE: Accredited Cloud & Academic Credentials ── -->
+        <!-- ── LEFT PAGE: Accredited Cloud Credentials ── -->
         <article class="open-book-page open-book-left" aria-label="Verified Credentials">
           <div class="page-corner-ornament top-left" aria-hidden="true"></div>
           <div class="book-page-pretitle" aria-hidden="true">Folio • Verified Credentials</div>
@@ -720,46 +720,27 @@
             </a>
           </div>
 
-          <div class="cert-cards-compact">
-            <!-- AWS Certified Cloud Practitioner -->
-            <div class="cert-card cert-card-verified mini-cert-card">
-              <div class="cert-badge-frame" aria-hidden="true">
-                <img src="static/images/badges/aws_certified_cp.svg" alt="AWS Certified Cloud Practitioner" class="cert-badge-img" loading="lazy" />
+          <!-- Original Logo Badges with Direct Link Only -->
+          <div class="cert-logos-container" aria-label="Accredited Certificates">
+            <a href="https://www.credly.com/users/arwa-ahmed" target="_blank" rel="noopener noreferrer" class="cert-logo-link" title="AWS Certified Cloud Practitioner — Click to verify on Credly">
+              <div class="cert-logo-frame">
+                <img src="static/images/badges/aws_certified_cp.svg" alt="AWS Certified Cloud Practitioner Logo" class="cert-logo-img" loading="lazy" />
               </div>
-              <div class="cert-body">
-                <div class="cert-top-meta">
-                  <span class="cert-issuer">Amazon Web Services</span>
-                  <span class="cert-year-pill">2024</span>
-                </div>
-                <h4 class="cert-title">AWS Certified Cloud Practitioner</h4>
-                <div class="cert-footer">
-                  <span class="cert-id-badge">Credly ID: AWS04652251</span>
-                  <a href="https://www.credly.com/users/arwa-ahmed" target="_blank" rel="noopener noreferrer" class="cert-verify-btn">
-                    <span class="verify-check">&#10003;</span> <span>VERIFIED</span>
-                  </a>
-                </div>
+              <div class="cert-logo-meta">
+                <h4 class="cert-logo-name">AWS Certified Cloud Practitioner</h4>
+                <span class="cert-logo-link-text">Verify Credly ↗</span>
               </div>
-            </div>
+            </a>
 
-            <!-- AWS Academy Graduate: Cloud Web Application Builder -->
-            <div class="cert-card cert-card-verified mini-cert-card">
-              <div class="cert-badge-frame" aria-hidden="true">
-                <img src="static/images/badges/aws_academy_webapp.svg" alt="AWS Academy Graduate" class="cert-badge-img" loading="lazy" />
+            <a href="https://www.credly.com" target="_blank" rel="noopener noreferrer" class="cert-logo-link" title="AWS Academy: Cloud Web Application Builder — Click to verify">
+              <div class="cert-logo-frame">
+                <img src="static/images/badges/aws_academy_webapp.svg" alt="AWS Academy Cloud Web App Builder Logo" class="cert-logo-img" loading="lazy" />
               </div>
-              <div class="cert-body">
-                <div class="cert-top-meta">
-                  <span class="cert-issuer">Amazon Web Services (AWS)</span>
-                  <span class="cert-year-pill">2026</span>
-                </div>
-                <h4 class="cert-title">AWS Academy: Cloud Web Application Builder</h4>
-                <div class="cert-footer">
-                  <span class="cert-id-badge">AWS Academy Verified</span>
-                  <a href="https://www.credly.com" target="_blank" rel="noopener noreferrer" class="cert-verify-btn">
-                    <span class="verify-check">&#10003;</span> <span>VERIFIED</span>
-                  </a>
-                </div>
+              <div class="cert-logo-meta">
+                <h4 class="cert-logo-name">Cloud Web App Builder</h4>
+                <span class="cert-logo-link-text">AWS Academy ↗</span>
               </div>
-            </div>
+            </a>
           </div>
 
           <div class="page-footer-num" aria-hidden="true">Folio 01</div>
@@ -773,35 +754,37 @@
             <h3 class="folio-title">Cloud Quests &amp; Badges</h3>
           </div>
 
-          <div class="cert-cards-compact">
-            {% for cert in certificates %}
-            {% if 'CS50' not in cert.title and 'Certified Cloud Practitioner' not in cert.title and 'Cloud Web Application' not in cert.title %}
-            <div class="cert-card cert-card-verified mini-cert-card">
-              <div class="cert-badge-frame" aria-hidden="true">
-                <img src="{{ cert.badge_image | default('static/images/badges/aws_quest_cp.svg') }}" alt="{{ cert.title }} Badge" class="cert-badge-img" loading="lazy" />
+          <!-- Original Logo Badges with Direct Link Only -->
+          <div class="cert-logos-container" aria-label="Cloud Quests and Badges">
+            <a href="https://www.credly.com" target="_blank" rel="noopener noreferrer" class="cert-logo-link" title="AWS Cloud Quest: Generative AI Practitioner — Click to verify">
+              <div class="cert-logo-frame">
+                <img src="static/images/badges/aws_quest_genai.svg" alt="AWS Cloud Quest GenAI Logo" class="cert-logo-img" loading="lazy" />
               </div>
-              <div class="cert-body">
-                <div class="cert-top-meta">
-                  <span class="cert-issuer">{{ cert.issuer }}</span>
-                  <span class="cert-year-pill">{{ cert.year }}</span>
-                </div>
-                <h4 class="cert-title">{{ cert.title }}</h4>
-                <div class="tech-tags cert-skills" style="margin-bottom: 0.3rem;">
-                  {% for s in cert.skills %}
-                  <span class="tech-tag" style="font-size: 0.68rem; padding: 0.15rem 0.45rem;">{{ s }}</span>
-                  {% endfor %}
-                </div>
-                {% if cert.url and cert.url != '#' %}
-                <div class="cert-footer" style="padding-top: 0.35rem;">
-                  <a href="{{ cert.url }}" target="_blank" rel="noopener noreferrer" class="cert-verify-btn" style="font-size: 0.68rem;">
-                    <span class="verify-check">&#10003;</span> <span>VERIFIED</span>
-                  </a>
-                </div>
-                {% endif %}
+              <div class="cert-logo-meta">
+                <h4 class="cert-logo-name">Generative AI Practitioner</h4>
+                <span class="cert-logo-link-text">Quest Badge ↗</span>
               </div>
-            </div>
-            {% endif %}
-            {% endfor %}
+            </a>
+
+            <a href="https://www.credly.com" target="_blank" rel="noopener noreferrer" class="cert-logo-link" title="AWS Academy Graduate: Cloud Foundations — Click to verify">
+              <div class="cert-logo-frame">
+                <img src="static/images/badges/aws_academy_foundations.svg" alt="AWS Academy Cloud Foundations Logo" class="cert-logo-img" loading="lazy" />
+              </div>
+              <div class="cert-logo-meta">
+                <h4 class="cert-logo-name">Cloud Foundations</h4>
+                <span class="cert-logo-link-text">AWS Academy ↗</span>
+              </div>
+            </a>
+
+            <a href="https://www.credly.com" target="_blank" rel="noopener noreferrer" class="cert-logo-link" title="AWS Cloud Quest: Cloud Practitioner — Click to verify">
+              <div class="cert-logo-frame">
+                <img src="static/images/badges/aws_quest_cp.svg" alt="AWS Cloud Quest Practitioner Logo" class="cert-logo-img" loading="lazy" />
+              </div>
+              <div class="cert-logo-meta">
+                <h4 class="cert-logo-name">Cloud Practitioner</h4>
+                <span class="cert-logo-link-text">Quest Badge ↗</span>
+              </div>
+            </a>
           </div>
 
           <div class="page-footer-num" aria-hidden="true">Folio 02</div>
@@ -1004,6 +987,6 @@
     </div><!-- /.open-book-wrap -->
   </aside>
 
-  <script src="static/js/library.js?v=grimoire_v5"></script>
+  <script src="static/js/library.js?v=grimoire_v6"></script>
 </body>
 </html>

@@ -879,9 +879,13 @@ html, body {
   flex-direction: column;
   overflow-y: auto;
   overflow-x: hidden;
-  scrollbar-width: thin;
-  scrollbar-color: rgba(140, 100, 45, 0.35) transparent;
+  scrollbar-width: none; /* Hide technical scrollbars on book parchment */
+  -ms-overflow-style: none;
   box-sizing: border-box;
+}
+
+.open-book-page::-webkit-scrollbar {
+  display: none; /* Hide scrollbars for WebKit */
 }
 
 .open-book-left {
@@ -959,11 +963,11 @@ html, body {
 /* Hero Name */
 .book-hero-name {
   font-family: 'Cinzel', serif;
-  font-size: 1.78rem;
+  font-size: 1.25rem;
   font-weight: 700;
   color: #1a1005;
   line-height: 1.25;
-  margin: 0 0 0.8rem 0;
+  margin: 0 0 0.45rem 0;
   letter-spacing: 0.02em;
 }
 
@@ -987,19 +991,19 @@ html, body {
   display: flex;
   align-items: center;
   flex-wrap: wrap;
-  gap: 0.35rem 0.55rem;
-  background: rgba(140, 91, 22, 0.08);
-  border: 1px solid rgba(140, 91, 22, 0.25);
+  gap: 0.25rem 0.45rem;
+  background: rgba(140, 91, 22, 0.07);
+  border: 1px solid rgba(140, 91, 22, 0.22);
   border-left: 3px solid #8c5b16;
-  padding: 0.5rem 0.85rem;
+  padding: 0.35rem 0.65rem;
   border-radius: 4px;
-  margin-bottom: 1.15rem;
+  margin-bottom: 0.65rem;
   font-family: 'Cinzel', serif;
-  font-size: 0.77rem;
+  font-size: 0.72rem;
   font-weight: 600;
   color: #4a2c0c;
   letter-spacing: 0.03em;
-  line-height: 1.45;
+  line-height: 1.35;
 }
 
 .subhead-segment {
@@ -1015,10 +1019,10 @@ html, body {
 /* Bio lead paragraph */
 .book-bio-lead {
   font-family: 'IM Fell English', Georgia, serif;
-  font-size: 1.02rem;
-  line-height: 1.62;
+  font-size: 0.88rem;
+  line-height: 1.48;
   color: #2b1b0b;
-  margin-bottom: 1.35rem;
+  margin-bottom: 0.85rem;
 }
 
 .book-bio-lead strong {
@@ -1029,23 +1033,23 @@ html, body {
 /* Action Buttons */
 .book-action-buttons {
   display: flex;
-  gap: 0.85rem;
-  margin-top: auto;
-  margin-bottom: 1rem;
+  gap: 0.55rem;
+  margin-top: 0.25rem;
+  margin-bottom: 0.35rem;
   flex-wrap: wrap;
 }
 
 .book-cta-btn {
   font-family: 'Cinzel', serif;
-  font-size: 0.84rem;
+  font-size: 0.78rem;
   font-weight: 700;
-  letter-spacing: 0.06em;
-  padding: 0.55rem 1.25rem;
-  border-radius: 8px;
+  letter-spacing: 0.05em;
+  padding: 0.42rem 0.95rem;
+  border-radius: 6px;
   cursor: pointer;
   display: inline-flex;
   align-items: center;
-  gap: 0.45rem;
+  gap: 0.35rem;
   transition: all 0.25s ease;
 }
 
@@ -1126,31 +1130,31 @@ html, body {
 .book-stats-grid {
   display: grid;
   grid-template-columns: 1fr 1fr;
-  gap: 0.75rem;
-  margin-bottom: 1.2rem;
+  gap: 0.55rem;
+  margin-bottom: 0.75rem;
 }
 
 .book-stat-card {
-  background: rgba(255, 255, 255, 0.6);
-  border: 1.5px solid rgba(140, 100, 45, 0.25);
-  border-radius: 8px;
-  padding: 0.75rem 0.95rem;
-  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.04);
+  background: rgba(140, 100, 45, 0.07);
+  border: 1px solid rgba(140, 100, 45, 0.22);
+  border-radius: 6px;
+  padding: 0.5rem 0.75rem;
+  box-shadow: none;
 }
 
 .stat-number {
   font-family: 'Cinzel', serif;
-  font-size: 1.35rem;
+  font-size: 1.18rem;
   font-weight: 700;
   color: #8c5b16; /* Warm gold/bronze (No sky blue) */
   display: block;
-  margin-bottom: 0.2rem;
+  margin-bottom: 0.15rem;
   line-height: 1.2;
 }
 
 .stat-caption {
   font-family: 'Lato', sans-serif;
-  font-size: 0.68rem;
+  font-size: 0.65rem;
   font-weight: 700;
   letter-spacing: 0.08em;
   color: #7a501a;
@@ -1160,20 +1164,21 @@ html, body {
 
 /* Competencies Card */
 .book-competencies-card {
-  background: rgba(255, 255, 255, 0.5);
-  border: 1px solid rgba(140, 100, 45, 0.25);
-  border-radius: 8px;
-  padding: 0.85rem 1rem;
-  margin-bottom: 1.1rem;
+  background: rgba(140, 100, 45, 0.06);
+  border: 1px solid rgba(140, 100, 45, 0.2);
+  border-radius: 6px;
+  padding: 0.65rem 0.85rem;
+  margin-bottom: 0.75rem;
+  box-shadow: none;
 }
 
 .competencies-title {
   font-family: 'Cinzel', serif;
-  font-size: 0.8rem;
+  font-size: 0.75rem;
   font-weight: 700;
   letter-spacing: 0.06em;
   color: #5c3810;
-  margin: 0 0 0.5rem 0;
+  margin: 0 0 0.35rem 0;
   text-transform: uppercase;
 }
 
@@ -1183,10 +1188,10 @@ html, body {
   margin: 0;
   display: flex;
   flex-direction: column;
-  gap: 0.35rem;
-  font-size: 0.86rem;
+  gap: 0.25rem;
+  font-size: 0.82rem;
   color: #3b2b1a;
-  line-height: 1.45;
+  line-height: 1.38;
 }
 
 .comp-bullet {
@@ -1207,21 +1212,21 @@ html, body {
 /* Quick Links Row */
 .book-links-row {
   display: flex;
-  gap: 0.6rem;
-  margin-top: auto;
-  margin-bottom: 1rem;
+  gap: 0.5rem;
+  margin-top: 0.25rem;
+  margin-bottom: 0.35rem;
   flex-wrap: wrap;
 }
 
 .book-social-chip {
   font-family: 'Lato', sans-serif;
-  font-size: 0.76rem;
+  font-size: 0.74rem;
   font-weight: 700;
   color: #3b2b1a;
   text-decoration: none;
-  background: rgba(140, 100, 45, 0.12);
-  border: 1px solid rgba(140, 100, 45, 0.3);
-  padding: 0.3rem 0.7rem;
+  background: rgba(140, 100, 45, 0.08);
+  border: 1px solid rgba(140, 100, 45, 0.25);
+  padding: 0.25rem 0.6rem;
   border-radius: 14px;
   display: inline-flex;
   align-items: center;
@@ -1585,32 +1590,9 @@ html, body {
   font-weight: 900;
 }
 
-/* ── Open Book Specific Compact Layouts ── */
-.cert-cards-compact {
-  display: flex;
-  flex-direction: column;
-  gap: 0.85rem;
-}
-
-.mini-cert-card {
-  padding: 0.85rem 1rem !important;
-  gap: 0.85rem !important;
-}
-
-.mini-cert-card .cert-badge-frame {
-  width: 56px !important;
-  height: 56px !important;
-  flex-shrink: 0;
-}
-
-.mini-cert-card .cert-title {
-  font-size: 0.88rem !important;
-  margin-bottom: 0.25rem !important;
-  line-height: 1.25;
-}
-
+/* ── Open Book Specific Compact Layouts: Certificates (Original Logos + Links) ── */
 .cert-resume-compact {
-  margin-bottom: 0.9rem;
+  margin-bottom: 0.75rem;
 }
 
 .cert-resume-compact .book-cta-btn {
@@ -1619,10 +1601,93 @@ html, body {
   box-sizing: border-box;
 }
 
-.experience-book-card {
-  background: rgba(255, 255, 255, 0.55);
-  border: 1px solid rgba(140, 100, 45, 0.32);
+.cert-logos-container {
+  display: flex;
+  flex-direction: column;
+  gap: 0.65rem;
+  width: 100%;
+}
+
+.cert-logo-link {
+  display: flex;
+  align-items: center;
+  gap: 0.85rem;
+  text-decoration: none;
+  background: rgba(140, 100, 45, 0.06);
+  border: 1px solid rgba(140, 100, 45, 0.22);
   border-radius: 8px;
+  padding: 0.6rem 0.85rem;
+  transition: all 0.2s ease;
+  box-sizing: border-box;
+  width: 100%;
+}
+
+.cert-logo-link:hover {
+  background: rgba(140, 100, 45, 0.12);
+  border-color: #8c5b16;
+  transform: translateX(3px);
+  box-shadow: 0 4px 12px rgba(140, 100, 45, 0.15);
+}
+
+.cert-logo-frame {
+  width: 52px;
+  height: 52px;
+  flex-shrink: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.cert-logo-img {
+  max-width: 100%;
+  max-height: 100%;
+  object-fit: contain;
+  filter: drop-shadow(0 2px 4px rgba(0, 0, 0, 0.2));
+  transition: transform 0.2s ease;
+}
+
+.cert-logo-link:hover .cert-logo-img {
+  transform: scale(1.08);
+}
+
+.cert-logo-meta {
+  flex: 1;
+  min-width: 0;
+}
+
+.cert-logo-name {
+  font-family: 'Cinzel', serif;
+  font-size: 0.82rem;
+  font-weight: 700;
+  color: #2b1f11;
+  line-height: 1.25;
+  margin: 0 0 0.22rem 0;
+}
+
+.cert-logo-link-text {
+  font-family: 'Lato', sans-serif;
+  font-size: 0.72rem;
+  font-weight: 700;
+  color: #8c5b16;
+  letter-spacing: 0.03em;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.2rem;
+}
+
+.cert-logo-link:hover .cert-logo-link-text {
+  color: #5c3810;
+  text-decoration: underline;
+}
+
+.experience-book-card {
+  background: rgba(140, 100, 45, 0.06);
+  border: 1px solid rgba(140, 100, 45, 0.22);
+  border-radius: 8px;
+  padding: 0.8rem 1rem;
+  margin-bottom: 0.75rem;
+  box-shadow: none;
+}
   padding: 1rem 1.15rem;
   margin-bottom: 0.9rem;
   box-shadow: 0 2px 6px rgba(0, 0, 0, 0.04);
@@ -1793,7 +1858,7 @@ html, body {
 .contact-channels {
   display: flex;
   flex-direction: column;
-  gap: 0.75rem;
+  gap: 0.65rem;
   width: 100%;
 }
 
@@ -1801,11 +1866,11 @@ html, body {
   display: flex;
   align-items: center;
   gap: 0.8rem;
-  background: rgba(255, 255, 255, 0.55);
-  border: 1px solid rgba(140, 100, 45, 0.3);
+  background: rgba(140, 100, 45, 0.07);
+  border: 1px solid rgba(140, 100, 45, 0.25);
   border-radius: 8px;
-  padding: 0.7rem 0.95rem;
-  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.04);
+  padding: 0.65rem 0.9rem;
+  box-shadow: none;
   width: 100%;
   box-sizing: border-box;
 }
@@ -1870,47 +1935,52 @@ html, body {
 }
 
 .contact-form {
-  background: rgba(255, 255, 255, 0.55);
-  border: 1.5px solid rgba(140, 100, 45, 0.35);
-  border-radius: 10px;
-  padding: 1.3rem;
-  box-shadow: 0 4px 15px rgba(50, 30, 10, 0.06);
+  background: rgba(140, 100, 45, 0.05);
+  border: 1px solid rgba(140, 100, 45, 0.25);
+  border-radius: 8px;
+  padding: 0.95rem 1.15rem;
+  box-shadow: none;
 }
 
 .form-group {
-  margin-bottom: 1rem;
+  margin-bottom: 0.75rem;
 }
 
 .form-label {
   display: block;
   font-family: 'Cinzel', serif;
-  font-size: 0.78rem;
+  font-size: 0.75rem;
   font-weight: 700;
   color: #4a341e;
   letter-spacing: 0.06em;
-  margin-bottom: 0.35rem;
+  margin-bottom: 0.25rem;
 }
 
 .form-input,
 .form-textarea {
   width: 100%;
   font-family: 'Lato', sans-serif;
-  font-size: 0.92rem;
+  font-size: 0.88rem;
   color: #2b1f11;
-  background: rgba(255, 255, 255, 0.8);
-  border: 1px solid rgba(140, 100, 45, 0.35);
+  background: rgba(245, 237, 222, 0.75);
+  border: 1.5px solid rgba(140, 100, 45, 0.32);
   border-radius: 6px;
-  padding: 0.55rem 0.8rem;
+  padding: 0.45rem 0.75rem;
   box-sizing: border-box;
   transition: all 0.25s ease;
 }
 
+.form-input::placeholder,
+.form-textarea::placeholder {
+  color: rgba(90, 60, 25, 0.5);
+}
+
 .form-input:focus,
 .form-textarea:focus {
-  background: #fff;
-  border-color: #d4a853;
+  background: rgba(252, 247, 237, 0.95);
+  border-color: #8c5b16;
   outline: none;
-  box-shadow: 0 0 10px rgba(212, 168, 83, 0.45);
+  box-shadow: 0 0 8px rgba(180, 130, 40, 0.25);
 }
 
 .form-textarea {
