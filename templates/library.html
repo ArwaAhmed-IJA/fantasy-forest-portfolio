@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>{{ owner.name }} — Fantasy Library</title>
   <meta name="description" content="Explore the fantasy library portfolio of {{ owner.name }}, {{ owner.title }}." />
-  <link rel="stylesheet" href="static/css/library.css?v=grimoire_v4" />
+  <link rel="stylesheet" href="static/css/library.css?v=grimoire_v5" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;700&family=Lato:ital,wght@0,300;0,400;0,700;1,300&family=IM+Fell+English:ital@0;1&display=swap" rel="stylesheet" />
@@ -634,10 +634,10 @@
 
           {% for shelf in shelves %}
           {% if shelf.id == 'languages' or shelf.id == 'web' %}
-          <div class="skill-category-card" style="margin-bottom: 0.85rem;">
+          <div class="skill-category-card">
             <div class="category-header">
               <span class="category-indicator" style="background: {{ shelf.color }};"></span>
-              <h3 class="category-title" style="color: {{ shelf.color }}; font-size: 0.96rem;">{{ shelf.label }}</h3>
+              <h3 class="category-title" style="color: {{ shelf.color }};">{{ shelf.label }}</h3>
             </div>
             <div class="skills-chips-wrap" aria-label="{{ shelf.label }} skills">
               {% for skill in shelf.skills %}
@@ -666,10 +666,10 @@
 
           {% for shelf in shelves %}
           {% if shelf.id == 'data' or shelf.id == 'tools' %}
-          <div class="skill-category-card" style="margin-bottom: 0.85rem;">
+          <div class="skill-category-card">
             <div class="category-header">
               <span class="category-indicator" style="background: {{ shelf.color }};"></span>
-              <h3 class="category-title" style="color: {{ shelf.color }}; font-size: 0.96rem;">{{ shelf.label }}</h3>
+              <h3 class="category-title" style="color: {{ shelf.color }};">{{ shelf.label }}</h3>
             </div>
             <div class="skills-chips-wrap" aria-label="{{ shelf.label }} skills">
               {% for skill in shelf.skills %}
@@ -1004,6 +1004,6 @@
     </div><!-- /.open-book-wrap -->
   </aside>
 
-  <script src="static/js/library.js?v=grimoire_v4"></script>
+  <script src="static/js/library.js?v=grimoire_v5"></script>
 </body>
 </html>
