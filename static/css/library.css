@@ -928,13 +928,14 @@ html, body {
 
 .page-footer-num {
   font-family: 'Cinzel', serif;
-  font-size: 0.72rem;
-  letter-spacing: 0.1em;
-  color: #8c602a;
+  font-size: 0.76rem;
+  letter-spacing: 0.12em;
+  color: #5c3505;
+  font-weight: 700;
   text-align: center;
   margin-top: auto;
   padding-top: 1rem;
-  border-top: 1px dashed rgba(140, 100, 45, 0.2);
+  border-top: 1px dashed rgba(120, 75, 20, 0.3);
 }
 
 /* ── Content Elements (Warm Antique Styling - No Sky Blue) ── */
@@ -942,11 +943,11 @@ html, body {
 /* Folio Pretitle */
 .book-page-pretitle {
   font-family: 'Cinzel', serif;
-  font-size: 0.72rem;
-  letter-spacing: 0.14em;
-  color: #8c5b16;
+  font-size: 0.75rem;
+  letter-spacing: 0.15em;
+  color: #5c3505;
   text-transform: uppercase;
-  font-weight: 700;
+  font-weight: 800;
   margin-bottom: 0.45rem;
   display: flex;
   align-items: center;
@@ -956,34 +957,34 @@ html, body {
 .book-page-pretitle::after {
   content: '';
   flex: 1;
-  height: 1px;
-  background: linear-gradient(90deg, rgba(140, 91, 22, 0.35) 0%, transparent 100%);
+  height: 1.5px;
+  background: linear-gradient(90deg, rgba(120, 70, 15, 0.45) 0%, transparent 100%);
 }
 
 /* Hero Name */
 .book-hero-name {
   font-family: 'Cinzel', serif;
   font-size: 1.25rem;
-  font-weight: 700;
-  color: #1a1005;
+  font-weight: 800;
+  color: #120902;
   line-height: 1.25;
   margin: 0 0 0.45rem 0;
   letter-spacing: 0.02em;
 }
 
 .hero-name-main {
-  color: #2b1704;
+  color: #120902;
 }
 
 .hero-name-separator {
-  color: #8c5b16;
-  font-weight: 400;
+  color: #733c04;
+  font-weight: 600;
   margin: 0 0.2rem;
 }
 
 .hero-title-accent {
-  color: #8c5b16;
-  font-weight: 700;
+  color: #733c04;
+  font-weight: 800;
 }
 
 /* Sub-Headline Strip */
@@ -992,17 +993,17 @@ html, body {
   align-items: center;
   flex-wrap: wrap;
   gap: 0.25rem 0.45rem;
-  background: rgba(140, 91, 22, 0.07);
-  border: 1px solid rgba(140, 91, 22, 0.22);
-  border-left: 3px solid #8c5b16;
-  padding: 0.35rem 0.65rem;
+  background: rgba(100, 55, 10, 0.08);
+  border: 1.5px solid rgba(120, 70, 15, 0.45);
+  border-left: 3.5px solid #8a4500;
+  padding: 0.38rem 0.75rem;
   border-radius: 4px;
-  margin-bottom: 0.65rem;
+  margin-bottom: 0.7rem;
   font-family: 'Cinzel', serif;
-  font-size: 0.72rem;
-  font-weight: 600;
-  color: #4a2c0c;
-  letter-spacing: 0.03em;
+  font-size: 0.76rem;
+  font-weight: 700;
+  color: #1f0f02;
+  letter-spacing: 0.04em;
   line-height: 1.35;
 }
 
@@ -1011,9 +1012,9 @@ html, body {
 }
 
 .subhead-sep {
-  color: #8c5b16;
-  opacity: 0.55;
-  font-weight: 400;
+  color: #733c04;
+  opacity: 0.75;
+  font-weight: 700;
 }
 
 /* Bio lead paragraph */
@@ -1110,9 +1111,9 @@ html, body {
 
 .folio-chapter {
   font-family: 'Courier New', Courier, monospace;
-  font-size: 0.76rem;
-  font-weight: 700;
-  color: #8c5b16; /* Warm gold/bronze (No sky blue) */
+  font-size: 0.78rem;
+  font-weight: 800;
+  color: #6a3602;
   letter-spacing: 0.08em;
   display: block;
   margin-bottom: 0.25rem;
@@ -1121,8 +1122,8 @@ html, body {
 .folio-title {
   font-family: 'Cinzel', serif;
   font-size: 1.15rem;
-  font-weight: 700;
-  color: #23160a;
+  font-weight: 800;
+  color: #120902;
   margin: 0;
 }
 
@@ -1317,70 +1318,73 @@ html, body {
 .category-header {
   display: flex;
   align-items: center;
-  gap: 0.5rem;
-  margin-bottom: 0.55rem;
-  border-bottom: 1px solid rgba(140, 100, 45, 0.22);
-  padding-bottom: 0.3rem;
+  gap: 0.6rem;
+  margin-bottom: 0.65rem;
+  border-bottom: 1.5px solid rgba(120, 75, 20, 0.35);
+  padding-bottom: 0.35rem;
 }
 
 .category-indicator {
-  width: 7px;
-  height: 7px;
+  width: 9px;
+  height: 9px;
   border-radius: 50%;
   display: inline-block;
-  opacity: 0.85;
+  opacity: 1;
+  box-shadow: 0 0 6px currentColor;
 }
 
 .category-title {
   font-family: 'Cinzel', serif;
-  font-size: 0.88rem;
-  font-weight: 700;
+  font-size: 0.96rem;
+  font-weight: 800;
   letter-spacing: 0.08em;
   text-transform: uppercase;
   margin: 0;
+  text-shadow: 0 0.5px 1px rgba(255, 255, 255, 0.5);
 }
 
 /* Skills Grid: 2 clean columns of (Logo + Respective Name) directly on parchment */
 .skills-chips-wrap {
   display: grid;
   grid-template-columns: repeat(2, 1fr);
-  gap: 0.45rem 0.65rem;
-  padding: 0.15rem 0 0;
+  gap: 0.5rem 0.75rem;
+  padding: 0.2rem 0 0;
 }
 
 .skill-chip-item {
   display: flex;
   align-items: center;
-  gap: 0.55rem;
+  gap: 0.6rem;
   background: transparent;
   border: none;
   border-radius: 5px;
   padding: 0.3rem 0.45rem;
   font-family: 'Lato', sans-serif;
-  font-size: 0.9rem;
-  font-weight: 600;
-  color: #2b1f11;
+  font-size: 0.94rem;
+  font-weight: 700;
+  color: #120902;
   box-shadow: none;
   transition: transform 0.15s ease, background 0.15s ease, color 0.15s ease;
 }
 
 .skill-chip-item:hover {
   transform: translateX(2px);
-  background: rgba(140, 100, 45, 0.09);
-  color: #8c5b16;
+  background: rgba(140, 100, 45, 0.12);
+  color: #8a4500;
 }
 
 .tech-icon-svg {
-  width: 20px;
-  height: 20px;
+  width: 22px;
+  height: 22px;
   flex-shrink: 0;
+  filter: drop-shadow(0 1px 2px rgba(0, 0, 0, 0.22));
 }
 
 .skill-name-text {
   font-family: 'Lato', sans-serif;
-  font-size: 0.88rem;
-  font-weight: 600;
-  color: #22180d;
+  font-size: 0.92rem;
+  font-weight: 700;
+  color: #120902;
   letter-spacing: 0.01em;
   white-space: nowrap;
   overflow: hidden;

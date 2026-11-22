@@ -18,7 +18,7 @@
       "id": "languages",
       "label": "Languages",
       "shelf_number": 1,
-      "color": "#c0843a",
+      "color": "#8a4500",
       "hotspot": {
         "top": 32.3,
         "left": 44.1,
@@ -38,7 +38,7 @@
       "id": "web",
       "label": "Full-Stack & Mobile",
       "shelf_number": 2,
-      "color": "#7b5ea7",
+      "color": "#5b248a",
       "hotspot": {
         "top": 45.1,
         "left": 50.5,
@@ -59,7 +59,7 @@
       "id": "data",
       "label": "Cloud & Applied AI",
       "shelf_number": 3,
-      "color": "#3a8c6e",
+      "color": "#09683e",
       "hotspot": {
         "top": 43.7,
         "left": 74.8,
@@ -80,7 +80,7 @@
       "id": "tools",
       "label": "Tools & Quality",
       "shelf_number": 4,
-      "color": "#b04a4a",
+      "color": "#a81e1e",
       "hotspot": {
         "top": 25.8,
         "left": 8.6,
