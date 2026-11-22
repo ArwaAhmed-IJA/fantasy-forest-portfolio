@@ -1,0 +1,1935 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Arwa Ahmed — Fantasy Library</title>
+  <meta name="description" content="Explore the fantasy library portfolio of Arwa Ahmed, Software Engineer." />
+  <link rel="stylesheet" href="static/css/library.css?v=grimoire_v3" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;700&family=Lato:ital,wght@0,300;0,400;0,700;1,300&family=IM+Fell+English:ital@0;1&display=swap" rel="stylesheet" />
+</head>
+<body class="library-page">
+
+  <!-- Skip link for keyboard users -->
+  <a href="#mainLibrary" class="skip-link">Skip to main library content</a>
+
+  <!-- Top Navigation & Quick Access Toolbar -->
+  <header class="lib-header" aria-label="Library Navigation">
+    <div class="lib-header-left">
+      <a href="index.html" class="nav-btn back-btn" aria-label="Return to entrance door">
+        <span class="back-arrow">&#8592;</span> Entrance
+      </a>
+      <span class="lib-owner-title">Arwa Ahmed</span>
+    </div>
+
+    <!-- Center Navigation Menu (Matching requested portfolio sections) -->
+    <nav class="quick-nav" aria-label="Primary sections">
+      <button class="quick-btn" data-target="about">About</button>
+      <button class="quick-btn" data-target="skills">Skills</button>
+      <button class="quick-btn" data-target="certs">Certificates</button>
+      <button class="quick-btn" data-target="cs50p">Projects</button>
+      <button class="quick-btn" data-target="experience">Experience</button>
+      <button class="quick-btn" data-target="contact">Contact</button>
+    </nav>
+
+    <!-- Right: Social Icons & Hire Me CTA -->
+    <div class="lib-header-right">
+      <a
+        href="https://github.com/ArwaAhmed123456"
+        target="_blank"
+        rel="noopener noreferrer"
+        class="social-icon-btn"
+        aria-label="GitHub Profile"
+        title="GitHub Profile (ArwaAhmed123456)"
+      >
+        <svg width="19" height="19" viewBox="0 0 24 24" fill="currentColor">
+          <path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z"/>
+        </svg>
+      </a>
+
+      <a
+        href="https://www.linkedin.com/in/arwa-ahmed-854553349"
+        target="_blank"
+        rel="noopener noreferrer"
+        class="social-icon-btn"
+        aria-label="LinkedIn Profile"
+        title="LinkedIn Profile"
+      >
+        <svg width="19" height="19" viewBox="0 0 24 24" fill="currentColor">
+          <path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z"/>
+        </svg>
+      </a>
+
+      <button
+        class="social-icon-btn"
+        data-target="contact"
+        aria-label="Send an Email"
+        title="Send an Email"
+      >
+        <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/>
+          <polyline points="22,6 12,13 2,6"/>
+        </svg>
+      </button>
+    </div>
+  </header>
+
+  <!-- Main Scene Wrapper (100vw x 100vh) -->
+  <main class="lib-scene" id="mainLibrary" aria-label="Interactive library painting">
+
+    <!-- Atmospheric Ambient Backdrop (Fills widescreen viewports with glowing wisteria ambiance) -->
+    <div class="lib-backdrop" aria-hidden="true"></div>
+
+    <!-- High-Resolution Full Library View Stage (896 x 1200) -->
+    <div class="lib-stage" id="libStage">
+
+      <!-- High-resolution artwork painting background -->
+      <div class="lib-artwork" aria-hidden="true"></div>
+
+      <!-- Atmospheric sunbeam and shadow layer -->
+      <div class="lib-lighting" aria-hidden="true"></div>
+
+      <!-- ── INTERACTIVE HOTSPOTS OVER THE PANORAMA ── -->
+
+      <!-- ── 6 INTERACTIVE BOOKS MATCHING TOP NAVIGATION SECTIONS ── -->
+      
+        
+        <button
+          class="hotspot-btn section-book-hotspot"
+          data-target="about"
+          aria-label="Open About Me section panel"
+          data-top="25.8"
+          data-left="8.6"
+          data-width="9.6"
+          data-height="15.4"
+          data-color="#d4a853"
+        >
+          <!-- Soft Golden Starlight Body Wash Aura (No square borders) -->
+          <span class="book-rune-pulse" aria-hidden="true"></span>
+
+          <!-- Floating Golden Guide Arrow -->
+          <span class="book-pointer-guide" aria-hidden="true">
+            <svg class="book-arrow-svg" width="16" height="22" viewBox="0 0 34 46" fill="none">
+              <path d="M17 6 V28" stroke="#f5d378" stroke-width="3.5" stroke-linecap="round" />
+              <path d="M7 19 L17 32 L27 19" stroke="#f5d378" stroke-width="3.8" stroke-linecap="round" stroke-linejoin="round" />
+            </svg>
+          </span>
+
+          <!-- Prompt Badge Showing Exact Nav Tag -->
+          <span class="hotspot-badge book-prompt-badge" aria-hidden="true">
+            <span class="badge-title">About Me</span>
+          </span>
+        </button>
+        
+        <button
+          class="hotspot-btn section-book-hotspot"
+          data-target="skills"
+          aria-label="Open Skills section panel"
+          data-top="32.3"
+          data-left="44.1"
+          data-width="8.0"
+          data-height="10.8"
+          data-color="#c0843a"
+        >
+          <!-- Soft Golden Starlight Body Wash Aura (No square borders) -->
+          <span class="book-rune-pulse" aria-hidden="true"></span>
+
+          <!-- Floating Golden Guide Arrow -->
+          <span class="book-pointer-guide" aria-hidden="true">
+            <svg class="book-arrow-svg" width="16" height="22" viewBox="0 0 34 46" fill="none">
+              <path d="M17 6 V28" stroke="#f5d378" stroke-width="3.5" stroke-linecap="round" />
+              <path d="M7 19 L17 32 L27 19" stroke="#f5d378" stroke-width="3.8" stroke-linecap="round" stroke-linejoin="round" />
+            </svg>
+          </span>
+
+          <!-- Prompt Badge Showing Exact Nav Tag -->
+          <span class="hotspot-badge book-prompt-badge" aria-hidden="true">
+            <span class="badge-title">Skills</span>
+          </span>
+        </button>
+        
+        <button
+          class="hotspot-btn section-book-hotspot"
+          data-target="certs"
+          aria-label="Open Certificates section panel"
+          data-top="45.1"
+          data-left="50.5"
+          data-width="7.2"
+          data-height="11.2"
+          data-color="#7b5ea7"
+        >
+          <!-- Soft Golden Starlight Body Wash Aura (No square borders) -->
+          <span class="book-rune-pulse" aria-hidden="true"></span>
+
+          <!-- Floating Golden Guide Arrow -->
+          <span class="book-pointer-guide" aria-hidden="true">
+            <svg class="book-arrow-svg" width="16" height="22" viewBox="0 0 34 46" fill="none">
+              <path d="M17 6 V28" stroke="#f5d378" stroke-width="3.5" stroke-linecap="round" />
+              <path d="M7 19 L17 32 L27 19" stroke="#f5d378" stroke-width="3.8" stroke-linecap="round" stroke-linejoin="round" />
+            </svg>
+          </span>
+
+          <!-- Prompt Badge Showing Exact Nav Tag -->
+          <span class="hotspot-badge book-prompt-badge" aria-hidden="true">
+            <span class="badge-title">Certificates</span>
+          </span>
+        </button>
+        
+        <button
+          class="hotspot-btn section-book-hotspot"
+          data-target="cs50p"
+          aria-label="Open Projects section panel"
+          data-top="64.2"
+          data-left="45.0"
+          data-width="8.2"
+          data-height="6.5"
+          data-color="#e07a3b"
+        >
+          <!-- Soft Golden Starlight Body Wash Aura (No square borders) -->
+          <span class="book-rune-pulse" aria-hidden="true"></span>
+
+          <!-- Floating Golden Guide Arrow -->
+          <span class="book-pointer-guide" aria-hidden="true">
+            <svg class="book-arrow-svg" width="16" height="22" viewBox="0 0 34 46" fill="none">
+              <path d="M17 6 V28" stroke="#f5d378" stroke-width="3.5" stroke-linecap="round" />
+              <path d="M7 19 L17 32 L27 19" stroke="#f5d378" stroke-width="3.8" stroke-linecap="round" stroke-linejoin="round" />
+            </svg>
+          </span>
+
+          <!-- Prompt Badge Showing Exact Nav Tag -->
+          <span class="hotspot-badge book-prompt-badge" aria-hidden="true">
+            <span class="badge-title">Projects</span>
+          </span>
+        </button>
+        
+        <button
+          class="hotspot-btn section-book-hotspot"
+          data-target="experience"
+          aria-label="Open Experience section panel"
+          data-top="58.2"
+          data-left="4.8"
+          data-width="7.6"
+          data-height="14.5"
+          data-color="#3a8c6e"
+        >
+          <!-- Soft Golden Starlight Body Wash Aura (No square borders) -->
+          <span class="book-rune-pulse" aria-hidden="true"></span>
+
+          <!-- Floating Golden Guide Arrow -->
+          <span class="book-pointer-guide" aria-hidden="true">
+            <svg class="book-arrow-svg" width="16" height="22" viewBox="0 0 34 46" fill="none">
+              <path d="M17 6 V28" stroke="#f5d378" stroke-width="3.5" stroke-linecap="round" />
+              <path d="M7 19 L17 32 L27 19" stroke="#f5d378" stroke-width="3.8" stroke-linecap="round" stroke-linejoin="round" />
+            </svg>
+          </span>
+
+          <!-- Prompt Badge Showing Exact Nav Tag -->
+          <span class="hotspot-badge book-prompt-badge" aria-hidden="true">
+            <span class="badge-title">Experience</span>
+          </span>
+        </button>
+        
+        <button
+          class="hotspot-btn section-book-hotspot"
+          data-target="contact"
+          aria-label="Open Contact section panel"
+          data-top="43.7"
+          data-left="74.8"
+          data-width="12.0"
+          data-height="13.8"
+          data-color="#b04a4a"
+        >
+          <!-- Soft Golden Starlight Body Wash Aura (No square borders) -->
+          <span class="book-rune-pulse" aria-hidden="true"></span>
+
+          <!-- Floating Golden Guide Arrow -->
+          <span class="book-pointer-guide" aria-hidden="true">
+            <svg class="book-arrow-svg" width="16" height="22" viewBox="0 0 34 46" fill="none">
+              <path d="M17 6 V28" stroke="#f5d378" stroke-width="3.5" stroke-linecap="round" />
+              <path d="M7 19 L17 32 L27 19" stroke="#f5d378" stroke-width="3.8" stroke-linecap="round" stroke-linejoin="round" />
+            </svg>
+          </span>
+
+          <!-- Prompt Badge Showing Exact Nav Tag -->
+          <span class="hotspot-badge book-prompt-badge" aria-hidden="true">
+            <span class="badge-title">Contact</span>
+          </span>
+        </button>
+        
+      
+
+      <!-- Ambient Floating Fireflies -->
+      <div class="fireflies" aria-hidden="true" id="fireflies"></div>
+
+    </div><!-- /.lib-stage -->
+
+  </main><!-- /.lib-scene -->
+
+  <!-- ═══════════════════════════════════════════
+       CLEAN VECTOR LOGO SPRITE (No Emojis / Doodles)
+       ═══════════════════════════════════════════ -->
+  <svg style="display:none;" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+    <defs>
+      <!-- Python -->
+      <symbol id="icon-python" viewBox="0 0 24 24">
+        <path fill="#3776ab" d="M11.927 0c-4.04 0-3.79 1.75-3.79 1.75l.006 1.82h3.84v.547H6.554S4 3.82 4 7.86c0 4.04 2.22 3.89 2.22 3.89h1.325V9.89s-.07-2.22 2.18-2.22h3.766s2.11.034 2.11-2.074V1.82S15.967 0 11.927 0zm-2.06 1.155a.8.8 0 1 1 0 1.6.8.8 0 0 1 0-1.6z"/>
+        <path fill="#ffd343" d="M12.073 24c4.04 0 3.79-1.75 3.79-1.75l-.006-1.82h-3.84v-.547h5.43S20 20.18 20 16.14c0-4.04-2.22-3.89-2.22-3.89h-1.325v1.86s.07 2.22-2.18 2.22H10.51s-2.11-.034-2.11 2.074v3.786S8.033 24 12.073 24zm2.06-1.155a.8.8 0 1 1 0-1.6.8.8 0 0 1 0 1.6z"/>
+      </symbol>
+      <!-- JavaScript -->
+      <symbol id="icon-javascript" viewBox="0 0 24 24">
+        <rect width="24" height="24" rx="3" fill="#f7df1e"/>
+        <path fill="#000000" d="M6.5 18.5l2-1.2c.4.7.8 1.3 1.6 1.3.8 0 1.3-.3 1.3-1.4v-7.2h2.5v7.2c0 2.4-1.4 3.4-3.6 3.4-2 0-3.1-1.1-3.8-2.1zm8.3-.3l2-1.2c.5.8 1.2 1.4 2.3 1.4 1 0 1.6-.5 1.6-1.2 0-.8-.7-1.1-1.9-1.7l-.7-.3c-1.9-.8-3.2-1.9-3.2-3.8 0-1.9 1.5-3.3 3.8-3.3 1.7 0 2.9.6 3.7 2.1l-1.9 1.2c-.4-.7-.9-1.1-1.8-1.1-.8 0-1.4.5-1.4 1.1 0 .7.5 1 1.7 1.5l.7.3c2.3 1 3.5 2 3.5 4 0 2.3-1.8 3.5-4.1 3.5-2.3 0-3.7-1.1-4.3-2.6z"/>
+      </symbol>
+      <!-- TypeScript -->
+      <symbol id="icon-typescript" viewBox="0 0 24 24">
+        <rect width="24" height="24" rx="3" fill="#3178c6"/>
+        <path fill="#ffffff" d="M4 8.5h7.2v2.2H8.8v8.3H6.3v-8.3H4V8.5zm9 5.8l2.2-.9c.4.7.9 1.1 1.7 1.1.7 0 1.2-.4 1.2-.9 0-.6-.5-.8-1.5-1.3l-.6-.3c-1.5-.7-2.6-1.5-2.6-3 0-1.5 1.2-2.7 3-2.7 1.4 0 2.4.5 3 1.7l-1.6 1c-.3-.6-.7-.9-1.4-.9-.6 0-1.1.3-1.1.8 0 .5.4.7 1.3 1.1l.6.3c1.8.8 2.8 1.6 2.8 3.2 0 1.9-1.4 2.8-3.3 2.8-1.8 0-3-1-3.6-2.2z"/>
+      </symbol>
+      <!-- C++ -->
+      <symbol id="icon-cpp" viewBox="0 0 24 24">
+        <path fill="#00599c" d="M12 2l9 5.2v10.4L12 22.8 3 17.6V7.2L12 2z"/>
+        <path fill="#ffffff" d="M11.5 8.2c-2.4 0-4.1 1.7-4.1 4.1 0 2.4 1.7 4.1 4.1 4.1 1.4 0 2.6-.6 3.3-1.6l-1.5-1c-.4.6-1 1-1.8 1-1.4 0-2.3-1.1-2.3-2.5 0-1.4.9-2.5 2.3-2.5.8 0 1.4.4 1.8 1l1.5-1c-.7-1-1.9-1.6-3.3-1.6zm4.8 2.6h1.2v1.5h1.5v1.2H17.5V15h-1.2v-1.5h-1.5v-1.2h1.5v-1.5zm3.8 0h1.2v1.5h1.5v1.2H21.3V15h-1.2v-1.5h-1.5v-1.2h1.5v-1.5z"/>
+      </symbol>
+      <!-- SQL -->
+      <symbol id="icon-sql" viewBox="0 0 24 24">
+        <path fill="#336791" d="M12 2C6.5 2 2 3.3 2 5v14c0 1.7 4.5 3 10 3s10-1.3 10-3V5c0-1.7-4.5-3-10-3zm0 2c4.4 0 8 1 8 1.5S16.4 7 12 7 4 6 4 5.5 7.6 4 12 4zm0 6c4.4 0 8 1 8 1.5S16.4 13 12 13s-8-1-8-1.5S7.6 10 12 10zm0 6c4.4 0 8 1 8 1.5S16.4 19 12 19s-8-1-8-1.5S7.6 16 12 16z"/>
+      </symbol>
+      <!-- HTML5 / CSS3 -->
+      <symbol id="icon-html5" viewBox="0 0 24 24">
+        <path fill="#e34f26" d="M3 2l1.6 18.2L12 23l7.4-2.8L21 2H3zm14.8 5.7h-7l.2 2.2h6.6l-.6 6.6-4.6 1.3-4.6-1.3-.3-3.6h2.2l.2 1.8 2.5.7 2.5-.7.3-3.1H7.8L7 4.2h11.2l-.4 3.5z"/>
+      </symbol>
+      <!-- React & React Native -->
+      <symbol id="icon-react" viewBox="0 0 24 24">
+        <ellipse cx="12" cy="12" rx="4" ry="10" fill="none" stroke="#61dafb" stroke-width="1.6" transform="rotate(30 12 12)"/>
+        <ellipse cx="12" cy="12" rx="4" ry="10" fill="none" stroke="#61dafb" stroke-width="1.6" transform="rotate(90 12 12)"/>
+        <ellipse cx="12" cy="12" rx="4" ry="10" fill="none" stroke="#61dafb" stroke-width="1.6" transform="rotate(150 12 12)"/>
+        <circle cx="12" cy="12" r="2" fill="#61dafb"/>
+      </symbol>
+      <!-- Node.js -->
+      <symbol id="icon-nodejs" viewBox="0 0 24 24">
+        <path fill="#539e43" d="M12 2l9.5 5.5v11L12 24 2.5 18.5v-11L12 2zm0 2.3L4.5 8.7v8.6L12 21.7l7.5-4.4V8.7L12 4.3z"/>
+        <path fill="#539e43" d="M12 7.5a4.5 4.5 0 0 1 4.5 4.5c0 2.5-2 4.5-4.5 4.5S7.5 14.5 7.5 12 9.5 7.5 12 7.5z"/>
+      </symbol>
+      <!-- Express -->
+      <symbol id="icon-express" viewBox="0 0 24 24">
+        <circle cx="12" cy="12" r="10" fill="#232323"/>
+        <text x="12" y="16" font-family="Arial, sans-serif" font-size="11" font-weight="800" fill="#ffffff" text-anchor="middle">ex</text>
+      </symbol>
+      <!-- Android -->
+      <symbol id="icon-android" viewBox="0 0 24 24">
+        <path fill="#3ddc84" d="M6 10h12a6 6 0 0 0-12 0zm1.5-2a1 1 0 1 1 0-2 1 1 0 0 1 0 2zm9 0a1 1 0 1 1 0-2 1 1 0 0 1 0 2zM5 11h14v8H5zm-3 1h2v6H2zm20 0h2v6h-2zm-15 8h2v3H7zm8 0h2v3h-2z"/>
+      </symbol>
+      <!-- REST API -->
+      <symbol id="icon-rest-api" viewBox="0 0 24 24">
+        <path fill="#0284c7" d="M4 9h4v6H4zm6-5h4v6h-4zm0 10h4v6h-4zm6-5h4v6h-4z"/>
+        <path fill="none" stroke="#0284c7" stroke-width="1.5" d="M8 12h2m4-5h2m-2 10h2"/>
+      </symbol>
+      <!-- AWS -->
+      <symbol id="icon-aws" viewBox="0 0 24 24">
+        <path fill="#ff9900" d="M18.9 14.7c-2.4 1.8-6.1 2.7-9.1 2.7-4.3 0-8.2-1.6-11.1-4.2-.2-.2 0-.5.3-.3 3.1 1.7 6.9 2.7 10.8 2.7 2.7 0 5.8-.6 8.5-1.9.4-.2.8.2.6.5zm1.4-1.2c-.3-.4-1.9-.2-2.8-.1-.3 0-.3-.2-.1-.4 1.3-1 3.5-.7 3.8-.3.3.4-.1 2.6-1.3 3.7-.2.2-.4.1-.3-.1.4-.8.7-2.4.7-2.8z"/>
+        <path fill="#232f3e" d="M8.2 12.5V7.4h1.7v4.7c0 .6.3.9.8.9.5 0 .9-.3.9-.9V7.4h1.7v4.7c0 1.7-1 2.5-2.6 2.5-1.5 0-2.5-.8-2.5-2.1z"/>
+      </symbol>
+      <!-- Azure AI -->
+      <symbol id="icon-azure" viewBox="0 0 24 24">
+        <path fill="#0089d6" d="M13.2 2.5L5.7 15.6l5.2 2.8 5.7-10.7-3.4-5.2z"/>
+        <path fill="#0072c6" d="M12.9 18.4H3.5l1.6-3.2 6.5 1.2 1.3 2z"/>
+        <path fill="#114a8b" d="M13.8 8.8l-3.3 6 4.9 3.6h5.1l-6.7-9.6z"/>
+      </symbol>
+      <!-- AI & NLP -->
+      <symbol id="icon-nlp" viewBox="0 0 24 24">
+        <circle cx="12" cy="12" r="3" fill="#8c5b16"/>
+        <circle cx="5" cy="8" r="2" fill="#8c5b16"/>
+        <circle cx="19" cy="8" r="2" fill="#8c5b16"/>
+        <circle cx="6" cy="17" r="2" fill="#8c5b16"/>
+        <circle cx="18" cy="17" r="2" fill="#8c5b16"/>
+        <path stroke="#8c5b16" stroke-width="1.5" d="M6.8 9l3.5 2M17.2 9l-3.5 2M7.6 15.6l3-2.3M16.4 15.6l-3-2.3M5 10v5M19 10v5"/>
+      </symbol>
+      <!-- FastAPI -->
+      <symbol id="icon-fastapi" viewBox="0 0 24 24">
+        <circle cx="12" cy="12" r="10" fill="#05998b"/>
+        <path fill="#ffffff" d="M13 3l-6 10h5l-2 8 8-11h-5l2-7z"/>
+      </symbol>
+      <!-- Flask -->
+      <symbol id="icon-flask" viewBox="0 0 24 24">
+        <path fill="#3b3b3b" d="M10 2h4v2h-1v4.2l5.7 9.8c.8 1.4-.2 3.2-1.8 3.2H7.1c-1.6 0-2.6-1.8-1.8-3.2L11 8.2V4h-1V2zm1 8.8L7.4 19h9.2L13 10.8V4h-2v6.8z"/>
+      </symbol>
+      <!-- MongoDB -->
+      <symbol id="icon-mongodb" viewBox="0 0 24 24">
+        <path fill="#47a248" d="M12 1.5s-5.5 5.5-5.5 11c0 4.5 3.5 8.5 5.5 9.5 2-1 5.5-5 5.5-9.5 0-5.5-5.5-11-5.5-11zm.3 18.5c-.2 0-.3-.1-.3-.3V3.6c.1 0 .2.1.3.2 1.3 1.5 4.2 5.5 4.2 8.7 0 3.7-2.5 6.8-4.2 7.5z"/>
+      </symbol>
+      <!-- Git & GitHub -->
+      <symbol id="icon-git" viewBox="0 0 24 24">
+        <path fill="#f05032" d="M21.6 10.9L13.1 2.4c-.6-.6-1.5-.6-2.1 0L8.8 4.6l2.7 2.7c.6-.2 1.4 0 1.9.5.5.5.7 1.3.5 1.9l2.6 2.6c.6-.2 1.4 0 1.9.5.7.7.7 1.9 0 2.6-.7.7-1.9.7-2.6 0-.6-.6-.7-1.5-.4-2.1L13.1 10v4.7c.4.3.7.8.7 1.4 0 1-.8 1.9-1.9 1.9s-1.9-.8-1.9-1.9c0-.6.3-1.1.7-1.4V9.8c-.4-.3-.7-.8-.7-1.4 0-.6.3-1.2.8-1.5L8.1 4.2 2.4 9.9c-.6.6-.6 1.5 0 2.1l8.5 8.5c.6.6 1.5.6 2.1 0l8.5-8.5c.6-.6.6-1.5.1-2.1z"/>
+      </symbol>
+      <!-- Docker -->
+      <symbol id="icon-docker" viewBox="0 0 24 24">
+        <path fill="#2496ed" d="M13.9 8.2h2.2v2.2h-2.2V8.2zm-2.8 0h2.2v2.2h-2.2V8.2zm-2.8 0h2.2v2.2H8.3V8.2zm8.4 2.8h2.2v2.2h-2.2V11zm-2.8 0h2.2v2.2h-2.2V11zm-2.8 0h2.2v2.2h-2.2V11zm-2.8 0h2.2v2.2H8.3V11zm-2.8 0h2.2v2.2H5.5V11zm16.5 2.1c-.3-.2-1.5-.4-2.3.2-.2.2-.4.4-.5.7-.7 1.6-2.2 2.3-4.4 2.3H5.8c-2.4 0-4.3-1.6-4.6-3.8-.1-.6.1-.9.6-.9h15.2c1.7 0 3.3.7 4.2 2.1.5.5.9.6.9.6l.3-.4c.3-.6.5-1.5.1-2.2-.3-.5-.7-.6-.7-.6z"/>
+      </symbol>
+      <!-- Postman -->
+      <symbol id="icon-postman" viewBox="0 0 24 24">
+        <circle cx="12" cy="12" r="10" fill="#ff6c37"/>
+        <path fill="#ffffff" d="M6 13l11-5-5 11-2-4-4-2z"/>
+      </symbol>
+      <!-- Jira / Trello -->
+      <symbol id="icon-jira" viewBox="0 0 24 24">
+        <rect width="24" height="24" rx="4" fill="#0052cc"/>
+        <rect x="5" y="5" width="6" height="14" rx="2" fill="#ffffff"/>
+        <rect x="13" y="5" width="6" height="9" rx="2" fill="#ffffff"/>
+      </symbol>
+      <!-- Agile / Scrum -->
+      <symbol id="icon-agile" viewBox="0 0 24 24">
+        <path fill="#8c5b16" d="M12 4V1L8 5l4 4V6c3.3 0 6 2.7 6 6 0 1.2-.4 2.4-1 3.4l1.5 1.5C19.4 15.4 20 13.8 20 12c0-4.4-3.6-8-8-8zm-6 8c0-1.2.4-2.4 1-3.4L5.5 7.1C4.6 8.6 4 10.2 4 12c0 4.4 3.6 8 8 8v3l4-4-4-4v3c-3.3 0-6-2.7-6-6z"/>
+      </symbol>
+      <!-- pytest -->
+      <symbol id="icon-pytest" viewBox="0 0 24 24">
+        <circle cx="12" cy="12" r="10" fill="#0a9edc"/>
+        <path fill="none" stroke="#ffffff" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" d="M7 12l3.5 3.5 7-7"/>
+      </symbol>
+    </defs>
+  </svg>
+
+  <!-- ═══════════════════════════════════════════
+       PARCHMENT SCROLL PANELS (MODALS)
+       ═══════════════════════════════════════════ -->
+
+  <!-- Modal Backdrop -->
+  <div class="panel-backdrop" id="panelBackdrop" aria-hidden="true"></div>
+
+  <!-- Shelf Panels (Grimoire Two-Page Spread) -->
+  
+  <aside
+    class="panel shelf-panel open-book-panel"
+    id="panel-languages"
+    role="dialog"
+    aria-modal="true"
+    aria-label="Languages skills"
+    aria-hidden="true"
+    tabindex="-1"
+  >
+    <div class="open-book-wrap">
+      <button class="panel-close book-close-btn" aria-label="Close Languages book">&times;</button>
+
+      <div class="open-book-spread">
+        <!-- ── LEFT PAGE: Shelf Overview ── -->
+        <article class="open-book-page open-book-left" aria-label="Languages Overview">
+          <div class="page-corner-ornament top-left" aria-hidden="true"></div>
+          <div class="book-page-pretitle" aria-hidden="true">Folio • Technical Skills</div>
+          <h2 class="book-hero-name" style="color: #c0843a;">Languages</h2>
+          <div class="book-subhead-strip" role="doc-subtitle">
+            <span class="subhead-segment">Shelf 1 • Core Stacks</span>
+          </div>
+          <p class="book-bio-lead">
+            Curated engineering competencies, production frameworks, and developer tooling in Languages.
+          </p>
+          <div class="page-footer-num" aria-hidden="true">Folio 01</div>
+        </article>
+
+        <!-- ── RIGHT PAGE: Skill Badges ── -->
+        <article class="open-book-page open-book-right" aria-label="Languages Proficiencies">
+          <div class="page-corner-ornament top-right" aria-hidden="true"></div>
+          <div class="folio-heading">
+            <span class="folio-chapter">// Technical Proficiencies</span>
+            <h3 class="folio-title">Languages Stack</h3>
+          </div>
+
+          <div class="skills-chips-wrap" aria-label="Languages skills">
+            
+            <div class="skill-chip-item">
+              
+              <svg class="tech-icon-svg" aria-hidden="true" viewBox="0 0 24 24"><use href="#icon-python"></use></svg>
+              
+              <span class="skill-name-text">Python</span>
+            </div>
+            
+            <div class="skill-chip-item">
+              
+              <svg class="tech-icon-svg" aria-hidden="true" viewBox="0 0 24 24"><use href="#icon-javascript"></use></svg>
+              
+              <span class="skill-name-text">JavaScript</span>
+            </div>
+            
+            <div class="skill-chip-item">
+              
+              <svg class="tech-icon-svg" aria-hidden="true" viewBox="0 0 24 24"><use href="#icon-typescript"></use></svg>
+              
+              <span class="skill-name-text">TypeScript</span>
+            </div>
+            
+            <div class="skill-chip-item">
+              
+              <svg class="tech-icon-svg" aria-hidden="true" viewBox="0 0 24 24"><use href="#icon-cpp"></use></svg>
+              
+              <span class="skill-name-text">C++</span>
+            </div>
+            
+            <div class="skill-chip-item">
+              
+              <svg class="tech-icon-svg" aria-hidden="true" viewBox="0 0 24 24"><use href="#icon-sql"></use></svg>
+              
+              <span class="skill-name-text">SQL</span>
+            </div>
+            
+            <div class="skill-chip-item">
+              
+              <svg class="tech-icon-svg" aria-hidden="true" viewBox="0 0 24 24"><use href="#icon-html5"></use></svg>
+              
+              <span class="skill-name-text">HTML/CSS</span>
+            </div>
+            
+          </div>
+          <div class="page-footer-num" aria-hidden="true">Folio 02</div>
+        </article>
+      </div><!-- /.open-book-spread -->
+    </div><!-- /.open-book-wrap -->
+  </aside>
+  
+  <aside
+    class="panel shelf-panel open-book-panel"
+    id="panel-web"
+    role="dialog"
+    aria-modal="true"
+    aria-label="Full-Stack &amp; Mobile skills"
+    aria-hidden="true"
+    tabindex="-1"
+  >
+    <div class="open-book-wrap">
+      <button class="panel-close book-close-btn" aria-label="Close Full-Stack &amp; Mobile book">&times;</button>
+
+      <div class="open-book-spread">
+        <!-- ── LEFT PAGE: Shelf Overview ── -->
+        <article class="open-book-page open-book-left" aria-label="Full-Stack &amp; Mobile Overview">
+          <div class="page-corner-ornament top-left" aria-hidden="true"></div>
+          <div class="book-page-pretitle" aria-hidden="true">Folio • Technical Skills</div>
+          <h2 class="book-hero-name" style="color: #7b5ea7;">Full-Stack &amp; Mobile</h2>
+          <div class="book-subhead-strip" role="doc-subtitle">
+            <span class="subhead-segment">Shelf 2 • Core Stacks</span>
+          </div>
+          <p class="book-bio-lead">
+            Curated engineering competencies, production frameworks, and developer tooling in Full-Stack &amp; Mobile.
+          </p>
+          <div class="page-footer-num" aria-hidden="true">Folio 01</div>
+        </article>
+
+        <!-- ── RIGHT PAGE: Skill Badges ── -->
+        <article class="open-book-page open-book-right" aria-label="Full-Stack &amp; Mobile Proficiencies">
+          <div class="page-corner-ornament top-right" aria-hidden="true"></div>
+          <div class="folio-heading">
+            <span class="folio-chapter">// Technical Proficiencies</span>
+            <h3 class="folio-title">Full-Stack &amp; Mobile Stack</h3>
+          </div>
+
+          <div class="skills-chips-wrap" aria-label="Full-Stack &amp; Mobile skills">
+            
+            <div class="skill-chip-item">
+              
+              <svg class="tech-icon-svg" aria-hidden="true" viewBox="0 0 24 24"><use href="#icon-react"></use></svg>
+              
+              <span class="skill-name-text">React</span>
+            </div>
+            
+            <div class="skill-chip-item">
+              
+              <svg class="tech-icon-svg" aria-hidden="true" viewBox="0 0 24 24"><use href="#icon-react"></use></svg>
+              
+              <span class="skill-name-text">React Native</span>
+            </div>
+            
+            <div class="skill-chip-item">
+              
+              <svg class="tech-icon-svg" aria-hidden="true" viewBox="0 0 24 24"><use href="#icon-nodejs"></use></svg>
+              
+              <span class="skill-name-text">Node.js</span>
+            </div>
+            
+            <div class="skill-chip-item">
+              
+              <svg class="tech-icon-svg" aria-hidden="true" viewBox="0 0 24 24"><use href="#icon-express"></use></svg>
+              
+              <span class="skill-name-text">Express</span>
+            </div>
+            
+            <div class="skill-chip-item">
+              
+              <svg class="tech-icon-svg" aria-hidden="true" viewBox="0 0 24 24"><use href="#icon-android"></use></svg>
+              
+              <span class="skill-name-text">Android Dev</span>
+            </div>
+            
+            <div class="skill-chip-item">
+              
+              <svg class="tech-icon-svg" aria-hidden="true" viewBox="0 0 24 24"><use href="#icon-react"></use></svg>
+              
+              <span class="skill-name-text">MERN Stack</span>
+            </div>
+            
+            <div class="skill-chip-item">
+              
+              <svg class="tech-icon-svg" aria-hidden="true" viewBox="0 0 24 24"><use href="#icon-rest-api"></use></svg>
+              
+              <span class="skill-name-text">REST APIs</span>
+            </div>
+            
+          </div>
+          <div class="page-footer-num" aria-hidden="true">Folio 02</div>
+        </article>
+      </div><!-- /.open-book-spread -->
+    </div><!-- /.open-book-wrap -->
+  </aside>
+  
+  <aside
+    class="panel shelf-panel open-book-panel"
+    id="panel-data"
+    role="dialog"
+    aria-modal="true"
+    aria-label="Cloud &amp; Applied AI skills"
+    aria-hidden="true"
+    tabindex="-1"
+  >
+    <div class="open-book-wrap">
+      <button class="panel-close book-close-btn" aria-label="Close Cloud &amp; Applied AI book">&times;</button>
+
+      <div class="open-book-spread">
+        <!-- ── LEFT PAGE: Shelf Overview ── -->
+        <article class="open-book-page open-book-left" aria-label="Cloud &amp; Applied AI Overview">
+          <div class="page-corner-ornament top-left" aria-hidden="true"></div>
+          <div class="book-page-pretitle" aria-hidden="true">Folio • Technical Skills</div>
+          <h2 class="book-hero-name" style="color: #3a8c6e;">Cloud &amp; Applied AI</h2>
+          <div class="book-subhead-strip" role="doc-subtitle">
+            <span class="subhead-segment">Shelf 3 • Core Stacks</span>
+          </div>
+          <p class="book-bio-lead">
+            Curated engineering competencies, production frameworks, and developer tooling in Cloud &amp; Applied AI.
+          </p>
+          <div class="page-footer-num" aria-hidden="true">Folio 01</div>
+        </article>
+
+        <!-- ── RIGHT PAGE: Skill Badges ── -->
+        <article class="open-book-page open-book-right" aria-label="Cloud &amp; Applied AI Proficiencies">
+          <div class="page-corner-ornament top-right" aria-hidden="true"></div>
+          <div class="folio-heading">
+            <span class="folio-chapter">// Technical Proficiencies</span>
+            <h3 class="folio-title">Cloud &amp; Applied AI Stack</h3>
+          </div>
+
+          <div class="skills-chips-wrap" aria-label="Cloud &amp; Applied AI skills">
+            
+            <div class="skill-chip-item">
+              
+              <svg class="tech-icon-svg" aria-hidden="true" viewBox="0 0 24 24"><use href="#icon-aws"></use></svg>
+              
+              <span class="skill-name-text">AWS Cloud</span>
+            </div>
+            
+            <div class="skill-chip-item">
+              
+              <svg class="tech-icon-svg" aria-hidden="true" viewBox="0 0 24 24"><use href="#icon-azure"></use></svg>
+              
+              <span class="skill-name-text">Azure AI</span>
+            </div>
+            
+            <div class="skill-chip-item">
+              
+              <svg class="tech-icon-svg" aria-hidden="true" viewBox="0 0 24 24"><use href="#icon-nlp"></use></svg>
+              
+              <span class="skill-name-text">AI &amp; NLP</span>
+            </div>
+            
+            <div class="skill-chip-item">
+              
+              <svg class="tech-icon-svg" aria-hidden="true" viewBox="0 0 24 24"><use href="#icon-fastapi"></use></svg>
+              
+              <span class="skill-name-text">FastAPI</span>
+            </div>
+            
+            <div class="skill-chip-item">
+              
+              <svg class="tech-icon-svg" aria-hidden="true" viewBox="0 0 24 24"><use href="#icon-flask"></use></svg>
+              
+              <span class="skill-name-text">Flask</span>
+            </div>
+            
+            <div class="skill-chip-item">
+              
+              <svg class="tech-icon-svg" aria-hidden="true" viewBox="0 0 24 24"><use href="#icon-mongodb"></use></svg>
+              
+              <span class="skill-name-text">MongoDB</span>
+            </div>
+            
+            <div class="skill-chip-item">
+              
+              <svg class="tech-icon-svg" aria-hidden="true" viewBox="0 0 24 24"><use href="#icon-sql"></use></svg>
+              
+              <span class="skill-name-text">SQLite</span>
+            </div>
+            
+          </div>
+          <div class="page-footer-num" aria-hidden="true">Folio 02</div>
+        </article>
+      </div><!-- /.open-book-spread -->
+    </div><!-- /.open-book-wrap -->
+  </aside>
+  
+  <aside
+    class="panel shelf-panel open-book-panel"
+    id="panel-tools"
+    role="dialog"
+    aria-modal="true"
+    aria-label="Tools &amp; Quality skills"
+    aria-hidden="true"
+    tabindex="-1"
+  >
+    <div class="open-book-wrap">
+      <button class="panel-close book-close-btn" aria-label="Close Tools &amp; Quality book">&times;</button>
+
+      <div class="open-book-spread">
+        <!-- ── LEFT PAGE: Shelf Overview ── -->
+        <article class="open-book-page open-book-left" aria-label="Tools &amp; Quality Overview">
+          <div class="page-corner-ornament top-left" aria-hidden="true"></div>
+          <div class="book-page-pretitle" aria-hidden="true">Folio • Technical Skills</div>
+          <h2 class="book-hero-name" style="color: #b04a4a;">Tools &amp; Quality</h2>
+          <div class="book-subhead-strip" role="doc-subtitle">
+            <span class="subhead-segment">Shelf 4 • Core Stacks</span>
+          </div>
+          <p class="book-bio-lead">
+            Curated engineering competencies, production frameworks, and developer tooling in Tools &amp; Quality.
+          </p>
+          <div class="page-footer-num" aria-hidden="true">Folio 01</div>
+        </article>
+
+        <!-- ── RIGHT PAGE: Skill Badges ── -->
+        <article class="open-book-page open-book-right" aria-label="Tools &amp; Quality Proficiencies">
+          <div class="page-corner-ornament top-right" aria-hidden="true"></div>
+          <div class="folio-heading">
+            <span class="folio-chapter">// Technical Proficiencies</span>
+            <h3 class="folio-title">Tools &amp; Quality Stack</h3>
+          </div>
+
+          <div class="skills-chips-wrap" aria-label="Tools &amp; Quality skills">
+            
+            <div class="skill-chip-item">
+              
+              <svg class="tech-icon-svg" aria-hidden="true" viewBox="0 0 24 24"><use href="#icon-git"></use></svg>
+              
+              <span class="skill-name-text">Git / GitHub</span>
+            </div>
+            
+            <div class="skill-chip-item">
+              
+              <svg class="tech-icon-svg" aria-hidden="true" viewBox="0 0 24 24"><use href="#icon-docker"></use></svg>
+              
+              <span class="skill-name-text">Docker</span>
+            </div>
+            
+            <div class="skill-chip-item">
+              
+              <svg class="tech-icon-svg" aria-hidden="true" viewBox="0 0 24 24"><use href="#icon-postman"></use></svg>
+              
+              <span class="skill-name-text">Postman</span>
+            </div>
+            
+            <div class="skill-chip-item">
+              
+              <svg class="tech-icon-svg" aria-hidden="true" viewBox="0 0 24 24"><use href="#icon-jira"></use></svg>
+              
+              <span class="skill-name-text">Jira / Trello</span>
+            </div>
+            
+            <div class="skill-chip-item">
+              
+              <svg class="tech-icon-svg" aria-hidden="true" viewBox="0 0 24 24"><use href="#icon-agile"></use></svg>
+              
+              <span class="skill-name-text">Agile / Scrum</span>
+            </div>
+            
+            <div class="skill-chip-item">
+              
+              <svg class="tech-icon-svg" aria-hidden="true" viewBox="0 0 24 24"><use href="#icon-pytest"></use></svg>
+              
+              <span class="skill-name-text">pytest / Testing</span>
+            </div>
+            
+          </div>
+          <div class="page-footer-num" aria-hidden="true">Folio 02</div>
+        </article>
+      </div><!-- /.open-book-spread -->
+    </div><!-- /.open-book-wrap -->
+  </aside>
+  
+
+  <!-- Project Panels (Grimoire Two-Page Spread) -->
+  
+  <aside
+    class="panel project-panel open-book-panel"
+    id="panel-cs50p"
+    role="dialog"
+    aria-modal="true"
+    aria-label="CS50P Portfolio project details"
+    aria-hidden="true"
+    tabindex="-1"
+  >
+    <div class="open-book-wrap">
+      <button class="panel-close book-close-btn" aria-label="Close CS50P Portfolio book">&times;</button>
+
+      <div class="open-book-spread">
+        <!-- ── LEFT PAGE: Project Overview & Links ── -->
+        <article class="open-book-page open-book-left" aria-label="CS50P Portfolio Overview">
+          <div class="page-corner-ornament top-left" aria-hidden="true"></div>
+          <div class="book-page-pretitle" aria-hidden="true">Folio • Featured Project</div>
+          <h2 class="book-hero-name">CS50P Portfolio</h2>
+          
+          <div class="book-subhead-strip" role="doc-subtitle">
+            <span class="subhead-segment">Fantasy Forest Portfolio Generator</span>
+          </div>
+          
+
+          <div class="tech-tags" aria-label="Technologies used" style="margin-bottom: 0.9rem;">
+            
+            <span class="tech-tag">Python</span>
+            
+            <span class="tech-tag">Jinja2</span>
+            
+            <span class="tech-tag">CSS</span>
+            
+            <span class="tech-tag">JS</span>
+            
+          </div>
+
+          <p class="book-bio-lead" style="font-size: 0.92rem; line-height: 1.55; margin-bottom: 1rem;">
+            A fantasy forest portfolio generated entirely from Python data. Clicking the ancient wooden door leads to a cozy library in the woods where each bookshelf reveals a skill category and the books on the desk open projects.
+          </p>
+
+          <div class="book-action-buttons">
+            
+            
+          </div>
+
+          <div class="page-footer-num" aria-hidden="true">Folio 01</div>
+        </article>
+
+        <!-- ── RIGHT PAGE: Technical Architecture & Standards ── -->
+        <article class="open-book-page open-book-right" aria-label="Architecture & Specifications">
+          <div class="page-corner-ornament top-right" aria-hidden="true"></div>
+          <div class="folio-heading">
+            <span class="folio-chapter">// Technical Standards</span>
+            <h3 class="folio-title">System Architecture</h3>
+          </div>
+
+          <div class="book-competencies-card">
+            <h4 class="competencies-title">Engineering Highlights</h4>
+            <ul class="competencies-list">
+              <li><span class="comp-bullet">✦</span> <strong>Modular Model-View Design:</strong> Fully decouple business data in <code>skills.json</code> from presentation templates.</li>
+              <li><span class="comp-bullet">✦</span> <strong>Automated Test Coverage:</strong> 100% test passage verified with <code>pytest</code>, ensuring zero regressions across builds.</li>
+              <li><span class="comp-bullet">✦</span> <strong>Interactive 3D Stage:</strong> Authentic book interaction, hotspot mapping, and responsive grimoire styling.</li>
+              <li><span class="comp-bullet">✦</span> <strong>High Reliability:</strong> Clean error handling, regular expression parsing, and static generation pipeline.</li>
+            </ul>
+          </div>
+
+          <!-- Project switcher if multiple projects -->
+          
+          <div style="margin-top: 1rem;">
+            <div class="book-page-pretitle" style="margin-bottom: 0.35rem;">Other Works</div>
+            <div class="project-tabs" aria-label="Switch project" style="margin-bottom: 0;">
+              
+              <button
+                class="project-tab-btn active"
+                data-switch-to="cs50p"
+              >
+                CS50P Portfolio
+              </button>
+              
+              <button
+                class="project-tab-btn "
+                data-switch-to="project2"
+              >
+                Hearth &amp; Lore
+              </button>
+              
+              <button
+                class="project-tab-btn "
+                data-switch-to="project3"
+              >
+                Swan Lake Lakehouse
+              </button>
+              
+            </div>
+          </div>
+          
+
+          <div class="page-footer-num" aria-hidden="true">Folio 02</div>
+        </article>
+      </div><!-- /.open-book-spread -->
+    </div><!-- /.open-book-wrap -->
+  </aside>
+  
+  <aside
+    class="panel project-panel open-book-panel"
+    id="panel-project2"
+    role="dialog"
+    aria-modal="true"
+    aria-label="Hearth &amp; Lore project details"
+    aria-hidden="true"
+    tabindex="-1"
+  >
+    <div class="open-book-wrap">
+      <button class="panel-close book-close-btn" aria-label="Close Hearth &amp; Lore book">&times;</button>
+
+      <div class="open-book-spread">
+        <!-- ── LEFT PAGE: Project Overview & Links ── -->
+        <article class="open-book-page open-book-left" aria-label="Hearth &amp; Lore Overview">
+          <div class="page-corner-ornament top-left" aria-hidden="true"></div>
+          <div class="book-page-pretitle" aria-hidden="true">Folio • Featured Project</div>
+          <h2 class="book-hero-name">Hearth &amp; Lore</h2>
+          
+          <div class="book-subhead-strip" role="doc-subtitle">
+            <span class="subhead-segment">Fireplace Study Project</span>
+          </div>
+          
+
+          <div class="tech-tags" aria-label="Technologies used" style="margin-bottom: 0.9rem;">
+            
+            <span class="tech-tag">Python</span>
+            
+            <span class="tech-tag">Flask</span>
+            
+            <span class="tech-tag">SQLite</span>
+            
+          </div>
+
+          <p class="book-bio-lead" style="font-size: 0.92rem; line-height: 1.55; margin-bottom: 1rem;">
+            An interactive cozy fireplace archive for storing stories, notes, and research. Built with clean Python backend logic and SQLite persistence.
+          </p>
+
+          <div class="book-action-buttons">
+            
+            
+          </div>
+
+          <div class="page-footer-num" aria-hidden="true">Folio 01</div>
+        </article>
+
+        <!-- ── RIGHT PAGE: Technical Architecture & Standards ── -->
+        <article class="open-book-page open-book-right" aria-label="Architecture & Specifications">
+          <div class="page-corner-ornament top-right" aria-hidden="true"></div>
+          <div class="folio-heading">
+            <span class="folio-chapter">// Technical Standards</span>
+            <h3 class="folio-title">System Architecture</h3>
+          </div>
+
+          <div class="book-competencies-card">
+            <h4 class="competencies-title">Engineering Highlights</h4>
+            <ul class="competencies-list">
+              <li><span class="comp-bullet">✦</span> <strong>Modular Model-View Design:</strong> Fully decouple business data in <code>skills.json</code> from presentation templates.</li>
+              <li><span class="comp-bullet">✦</span> <strong>Automated Test Coverage:</strong> 100% test passage verified with <code>pytest</code>, ensuring zero regressions across builds.</li>
+              <li><span class="comp-bullet">✦</span> <strong>Interactive 3D Stage:</strong> Authentic book interaction, hotspot mapping, and responsive grimoire styling.</li>
+              <li><span class="comp-bullet">✦</span> <strong>High Reliability:</strong> Clean error handling, regular expression parsing, and static generation pipeline.</li>
+            </ul>
+          </div>
+
+          <!-- Project switcher if multiple projects -->
+          
+          <div style="margin-top: 1rem;">
+            <div class="book-page-pretitle" style="margin-bottom: 0.35rem;">Other Works</div>
+            <div class="project-tabs" aria-label="Switch project" style="margin-bottom: 0;">
+              
+              <button
+                class="project-tab-btn "
+                data-switch-to="cs50p"
+              >
+                CS50P Portfolio
+              </button>
+              
+              <button
+                class="project-tab-btn active"
+                data-switch-to="project2"
+              >
+                Hearth &amp; Lore
+              </button>
+              
+              <button
+                class="project-tab-btn "
+                data-switch-to="project3"
+              >
+                Swan Lake Lakehouse
+              </button>
+              
+            </div>
+          </div>
+          
+
+          <div class="page-footer-num" aria-hidden="true">Folio 02</div>
+        </article>
+      </div><!-- /.open-book-spread -->
+    </div><!-- /.open-book-wrap -->
+  </aside>
+  
+  <aside
+    class="panel project-panel open-book-panel"
+    id="panel-project3"
+    role="dialog"
+    aria-modal="true"
+    aria-label="Swan Lake Lakehouse project details"
+    aria-hidden="true"
+    tabindex="-1"
+  >
+    <div class="open-book-wrap">
+      <button class="panel-close book-close-btn" aria-label="Close Swan Lake Lakehouse book">&times;</button>
+
+      <div class="open-book-spread">
+        <!-- ── LEFT PAGE: Project Overview & Links ── -->
+        <article class="open-book-page open-book-left" aria-label="Swan Lake Lakehouse Overview">
+          <div class="page-corner-ornament top-left" aria-hidden="true"></div>
+          <div class="book-page-pretitle" aria-hidden="true">Folio • Featured Project</div>
+          <h2 class="book-hero-name">Swan Lake Lakehouse</h2>
+          
+          <div class="book-subhead-strip" role="doc-subtitle">
+            <span class="subhead-segment">Data Pipeline &amp; Analytics</span>
+          </div>
+          
+
+          <div class="tech-tags" aria-label="Technologies used" style="margin-bottom: 0.9rem;">
+            
+            <span class="tech-tag">Python</span>
+            
+            <span class="tech-tag">Pandas</span>
+            
+            <span class="tech-tag">SQL</span>
+            
+          </div>
+
+          <p class="book-bio-lead" style="font-size: 0.92rem; line-height: 1.55; margin-bottom: 1rem;">
+            A tranquil data lakehouse pipeline processing environmental sensor metrics and water quality telemetry, visualized with clean interactive dashboards.
+          </p>
+
+          <div class="book-action-buttons">
+            
+            
+          </div>
+
+          <div class="page-footer-num" aria-hidden="true">Folio 01</div>
+        </article>
+
+        <!-- ── RIGHT PAGE: Technical Architecture & Standards ── -->
+        <article class="open-book-page open-book-right" aria-label="Architecture & Specifications">
+          <div class="page-corner-ornament top-right" aria-hidden="true"></div>
+          <div class="folio-heading">
+            <span class="folio-chapter">// Technical Standards</span>
+            <h3 class="folio-title">System Architecture</h3>
+          </div>
+
+          <div class="book-competencies-card">
+            <h4 class="competencies-title">Engineering Highlights</h4>
+            <ul class="competencies-list">
+              <li><span class="comp-bullet">✦</span> <strong>Modular Model-View Design:</strong> Fully decouple business data in <code>skills.json</code> from presentation templates.</li>
+              <li><span class="comp-bullet">✦</span> <strong>Automated Test Coverage:</strong> 100% test passage verified with <code>pytest</code>, ensuring zero regressions across builds.</li>
+              <li><span class="comp-bullet">✦</span> <strong>Interactive 3D Stage:</strong> Authentic book interaction, hotspot mapping, and responsive grimoire styling.</li>
+              <li><span class="comp-bullet">✦</span> <strong>High Reliability:</strong> Clean error handling, regular expression parsing, and static generation pipeline.</li>
+            </ul>
+          </div>
+
+          <!-- Project switcher if multiple projects -->
+          
+          <div style="margin-top: 1rem;">
+            <div class="book-page-pretitle" style="margin-bottom: 0.35rem;">Other Works</div>
+            <div class="project-tabs" aria-label="Switch project" style="margin-bottom: 0;">
+              
+              <button
+                class="project-tab-btn "
+                data-switch-to="cs50p"
+              >
+                CS50P Portfolio
+              </button>
+              
+              <button
+                class="project-tab-btn "
+                data-switch-to="project2"
+              >
+                Hearth &amp; Lore
+              </button>
+              
+              <button
+                class="project-tab-btn active"
+                data-switch-to="project3"
+              >
+                Swan Lake Lakehouse
+              </button>
+              
+            </div>
+          </div>
+          
+
+          <div class="page-footer-num" aria-hidden="true">Folio 02</div>
+        </article>
+      </div><!-- /.open-book-spread -->
+    </div><!-- /.open-book-wrap -->
+  </aside>
+  
+
+  <!-- About Me Panel (Magical Open Book Spread) -->
+  <aside
+    class="panel about-panel open-book-panel"
+    id="panel-about"
+    role="dialog"
+    aria-modal="true"
+    aria-label="About Arwa Ahmed"
+    aria-hidden="true"
+    tabindex="-1"
+  >
+    <div class="open-book-wrap">
+      <button class="panel-close book-close-btn" aria-label="Close About book">&times;</button>
+
+      <!-- Center spine bookmark ribbon -->
+      <div class="book-spine-ribbon" aria-hidden="true"></div>
+
+      <!-- Open Book Two-Page Spread -->
+      <div class="open-book-spread">
+
+        <!-- ── LEFT PAGE: Identity & Professional Overview ── -->
+        <article class="open-book-page open-book-left" aria-label="Personal Overview">
+          <div class="page-corner-ornament top-left" aria-hidden="true"></div>
+
+          <!-- Folio Header -->
+          <div class="book-page-pretitle" aria-hidden="true">Folio I • Inception</div>
+
+          <!-- Hero Name & Title -->
+          <h2 class="book-hero-name">
+            Hi, I’m <span class="hero-name-main">Arwa Ahmed</span> <span class="hero-name-separator">—</span> <span class="hero-title-accent">Software Engineer</span>
+          </h2>
+
+          <!-- Sub-Headline Strip -->
+          <div class="book-subhead-strip" role="doc-subtitle">
+            <span class="subhead-segment">Full-Stack &amp; Mobile Developer</span>
+            <span class="subhead-sep" aria-hidden="true">|</span>
+            <span class="subhead-segment">Applied AI Engineer</span>
+            <span class="subhead-sep" aria-hidden="true">|</span>
+            <span class="subhead-segment">Cloud-Certified (AWS &amp; Azure AI)</span>
+          </div>
+
+          <!-- Hero Intro Paragraph (Warm, Concise & Corporate-Ready) -->
+          <p class="book-bio-lead">
+            Software Engineer focused on engineering reliable, user-centered web and mobile products from architecture to production. I’ve delivered commercial platforms and App Store mobile apps—including <strong>Observant Security</strong> and <strong>Tripod Hub</strong>—for UK clients, combining robust full-stack systems with cloud-backed AI architectures.
+          </p>
+
+          <!-- Primary Actions (Matching user screenshot) -->
+          <div class="book-action-buttons">
+            <button class="book-cta-btn primary" data-switch-to="cs50p" aria-label="View Projects">
+              <span>View Projects</span>
+              <span class="cta-arrow">&#8594;</span>
+            </button>
+            <a href="static/docs/Arwa_Ahmed_Resume.pdf" download="Arwa_Ahmed_Resume.pdf" class="book-cta-btn secondary" aria-label="Download CV" target="_blank" rel="noopener noreferrer">
+              <span>Download CV &#8681;</span>
+            </a>
+            <button class="book-cta-btn outline" data-switch-to="contact" aria-label="Contact Me">
+              <span>Contact Me</span>
+            </button>
+          </div>
+
+          <div class="page-footer-num" aria-hidden="true">Folio 01</div>
+        </article>
+
+        <!-- Spine Crease Shadow Divider -->
+        <div class="book-spine-crease" aria-hidden="true"></div>
+
+        <!-- ── RIGHT PAGE: Metrics, Competencies & Verified Credentials ── -->
+        <article class="open-book-page open-book-right" aria-label="Credentials and Key Stats">
+          <div class="page-corner-ornament top-right" aria-hidden="true"></div>
+
+          <div class="folio-heading">
+            <span class="folio-chapter">// Proven Impact</span>
+            <h3 class="folio-title">Credentials & Highlights</h3>
+          </div>
+
+          <!-- Quick Stats Counter Row (Matching 11+ Projects / Live Demos / Tech Stacks) -->
+          <div class="book-stats-grid">
+            <div class="book-stat-card">
+              <span class="stat-number">CS50P</span>
+              <span class="stat-caption">HARVARD VERIFIED</span>
+            </div>
+            <div class="book-stat-card">
+              <span class="stat-number">100%</span>
+              <span class="stat-caption">TEST COVERAGE</span>
+            </div>
+            <div class="book-stat-card">
+              <span class="stat-number">Python 3</span>
+              <span class="stat-caption">CORE BACKEND</span>
+            </div>
+            <div class="book-stat-card">
+              <span class="stat-number">Islamabad</span>
+              <span class="stat-caption">PAKISTAN</span>
+            </div>
+          </div>
+
+          <!-- Competency Highlights List -->
+          <div class="book-competencies-card">
+            <h4 class="competencies-title">Key Engineering Strengths</h4>
+            <ul class="competencies-list">
+              <li><span class="comp-bullet">✦</span> <strong>Backend Architecture:</strong> Modular Python development, APIs, and CLI tools</li>
+              <li><span class="comp-bullet">✦</span> <strong>Test-Driven Design:</strong> Rigorous <code>pytest</code> suites and CI/CD pipelines</li>
+              <li><span class="comp-bullet">✦</span> <strong>Interactive Web:</strong> Responsive UIs with Jinja2, clean JavaScript &amp; CSS3</li>
+              <li><span class="comp-bullet">✦</span> <strong>Reliable Systems:</strong> Input validation, regular expressions, and error trapping</li>
+            </ul>
+          </div>
+
+          <!-- Quick Social Links Footer -->
+          <div class="book-links-row">
+            <a href="https://github.com/ArwaAhmed123456" target="_blank" rel="noopener noreferrer" class="book-social-chip">
+              <span>GitHub</span> <span class="chip-arrow">↗</span>
+            </a>
+            <a href="https://www.linkedin.com/in/arwa-ahmed-854553349" target="_blank" rel="noopener noreferrer" class="book-social-chip">
+              <span>LinkedIn</span> <span class="chip-arrow">↗</span>
+            </a>
+            <a href="mailto:arwa95025@gmail.com" class="book-social-chip">
+              <span>arwa95025@gmail.com</span>
+            </a>
+          </div>
+
+          <div class="page-footer-num" aria-hidden="true">Folio 02</div>
+        </article>
+
+      </div><!-- /.open-book-spread -->
+    </div><!-- /.open-book-wrap -->
+  </aside>
+
+  <!-- Unified Skills Overview Panel (Grimoire Two-Page Spread) -->
+  <aside
+    class="panel skills-overview-panel open-book-panel"
+    id="panel-skills"
+    role="dialog"
+    aria-modal="true"
+    aria-label="All Skills and Proficiencies"
+    aria-hidden="true"
+    tabindex="-1"
+  >
+    <div class="open-book-wrap">
+      <button class="panel-close book-close-btn" aria-label="Close Skills book">&times;</button>
+
+      <div class="open-book-spread">
+        <!-- ── LEFT PAGE: Languages & Full-Stack / Mobile ── -->
+        <article class="open-book-page open-book-left" aria-label="Core Languages and Web Stacks">
+          <div class="page-corner-ornament top-left" aria-hidden="true"></div>
+          <div class="book-page-pretitle" aria-hidden="true">Folio • Core Proficiencies</div>
+          <h2 class="book-hero-name">Technical Compendium</h2>
+          <div class="book-subhead-strip" role="doc-subtitle">
+            <span class="subhead-segment">Languages &amp; Modern Frameworks</span>
+          </div>
+
+          
+          
+          <div class="skill-category-card" style="margin-bottom: 0.85rem;">
+            <div class="category-header">
+              <span class="category-indicator" style="background: #c0843a;"></span>
+              <h3 class="category-title" style="color: #c0843a; font-size: 0.96rem;">Languages</h3>
+            </div>
+            <div class="skills-chips-wrap" aria-label="Languages skills">
+              
+              <div class="skill-chip-item">
+                
+                <svg class="tech-icon-svg" aria-hidden="true" viewBox="0 0 24 24"><use href="#icon-python"></use></svg>
+                
+                <span class="skill-name-text">Python</span>
+              </div>
+              
+              <div class="skill-chip-item">
+                
+                <svg class="tech-icon-svg" aria-hidden="true" viewBox="0 0 24 24"><use href="#icon-javascript"></use></svg>
+                
+                <span class="skill-name-text">JavaScript</span>
+              </div>
+              
+              <div class="skill-chip-item">
+                
+                <svg class="tech-icon-svg" aria-hidden="true" viewBox="0 0 24 24"><use href="#icon-typescript"></use></svg>
+                
+                <span class="skill-name-text">TypeScript</span>
+              </div>
+              
+              <div class="skill-chip-item">
+                
+                <svg class="tech-icon-svg" aria-hidden="true" viewBox="0 0 24 24"><use href="#icon-cpp"></use></svg>
+                
+                <span class="skill-name-text">C++</span>
+              </div>
+              
+              <div class="skill-chip-item">
+                
+                <svg class="tech-icon-svg" aria-hidden="true" viewBox="0 0 24 24"><use href="#icon-sql"></use></svg>
+                
+                <span class="skill-name-text">SQL</span>
+              </div>
+              
+              <div class="skill-chip-item">
+                
+                <svg class="tech-icon-svg" aria-hidden="true" viewBox="0 0 24 24"><use href="#icon-html5"></use></svg>
+                
+                <span class="skill-name-text">HTML/CSS</span>
+              </div>
+              
+            </div>
+          </div>
+          
+          
+          
+          <div class="skill-category-card" style="margin-bottom: 0.85rem;">
+            <div class="category-header">
+              <span class="category-indicator" style="background: #7b5ea7;"></span>
+              <h3 class="category-title" style="color: #7b5ea7; font-size: 0.96rem;">Full-Stack &amp; Mobile</h3>
+            </div>
+            <div class="skills-chips-wrap" aria-label="Full-Stack &amp; Mobile skills">
+              
+              <div class="skill-chip-item">
+                
+                <svg class="tech-icon-svg" aria-hidden="true" viewBox="0 0 24 24"><use href="#icon-react"></use></svg>
+                
+                <span class="skill-name-text">React</span>
+              </div>
+              
+              <div class="skill-chip-item">
+                
+                <svg class="tech-icon-svg" aria-hidden="true" viewBox="0 0 24 24"><use href="#icon-react"></use></svg>
+                
+                <span class="skill-name-text">React Native</span>
+              </div>
+              
+              <div class="skill-chip-item">
+                
+                <svg class="tech-icon-svg" aria-hidden="true" viewBox="0 0 24 24"><use href="#icon-nodejs"></use></svg>
+                
+                <span class="skill-name-text">Node.js</span>
+              </div>
+              
+              <div class="skill-chip-item">
+                
+                <svg class="tech-icon-svg" aria-hidden="true" viewBox="0 0 24 24"><use href="#icon-express"></use></svg>
+                
+                <span class="skill-name-text">Express</span>
+              </div>
+              
+              <div class="skill-chip-item">
+                
+                <svg class="tech-icon-svg" aria-hidden="true" viewBox="0 0 24 24"><use href="#icon-android"></use></svg>
+                
+                <span class="skill-name-text">Android Dev</span>
+              </div>
+              
+              <div class="skill-chip-item">
+                
+                <svg class="tech-icon-svg" aria-hidden="true" viewBox="0 0 24 24"><use href="#icon-react"></use></svg>
+                
+                <span class="skill-name-text">MERN Stack</span>
+              </div>
+              
+              <div class="skill-chip-item">
+                
+                <svg class="tech-icon-svg" aria-hidden="true" viewBox="0 0 24 24"><use href="#icon-rest-api"></use></svg>
+                
+                <span class="skill-name-text">REST APIs</span>
+              </div>
+              
+            </div>
+          </div>
+          
+          
+          
+          
+          
+          
+
+          <div class="page-footer-num" aria-hidden="true">Folio 01</div>
+        </article>
+
+        <!-- ── RIGHT PAGE: Cloud, Applied AI & Tooling ── -->
+        <article class="open-book-page open-book-right" aria-label="Cloud and Tooling Proficiencies">
+          <div class="page-corner-ornament top-right" aria-hidden="true"></div>
+          <div class="folio-heading">
+            <span class="folio-chapter">// Systems &amp; Reliability</span>
+            <h3 class="folio-title">Cloud, AI &amp; Tooling</h3>
+          </div>
+
+          
+          
+          
+          
+          
+          
+          <div class="skill-category-card" style="margin-bottom: 0.85rem;">
+            <div class="category-header">
+              <span class="category-indicator" style="background: #3a8c6e;"></span>
+              <h3 class="category-title" style="color: #3a8c6e; font-size: 0.96rem;">Cloud &amp; Applied AI</h3>
+            </div>
+            <div class="skills-chips-wrap" aria-label="Cloud &amp; Applied AI skills">
+              
+              <div class="skill-chip-item">
+                
+                <svg class="tech-icon-svg" aria-hidden="true" viewBox="0 0 24 24"><use href="#icon-aws"></use></svg>
+                
+                <span class="skill-name-text">AWS Cloud</span>
+              </div>
+              
+              <div class="skill-chip-item">
+                
+                <svg class="tech-icon-svg" aria-hidden="true" viewBox="0 0 24 24"><use href="#icon-azure"></use></svg>
+                
+                <span class="skill-name-text">Azure AI</span>
+              </div>
+              
+              <div class="skill-chip-item">
+                
+                <svg class="tech-icon-svg" aria-hidden="true" viewBox="0 0 24 24"><use href="#icon-nlp"></use></svg>
+                
+                <span class="skill-name-text">AI &amp; NLP</span>
+              </div>
+              
+              <div class="skill-chip-item">
+                
+                <svg class="tech-icon-svg" aria-hidden="true" viewBox="0 0 24 24"><use href="#icon-fastapi"></use></svg>
+                
+                <span class="skill-name-text">FastAPI</span>
+              </div>
+              
+              <div class="skill-chip-item">
+                
+                <svg class="tech-icon-svg" aria-hidden="true" viewBox="0 0 24 24"><use href="#icon-flask"></use></svg>
+                
+                <span class="skill-name-text">Flask</span>
+              </div>
+              
+              <div class="skill-chip-item">
+                
+                <svg class="tech-icon-svg" aria-hidden="true" viewBox="0 0 24 24"><use href="#icon-mongodb"></use></svg>
+                
+                <span class="skill-name-text">MongoDB</span>
+              </div>
+              
+              <div class="skill-chip-item">
+                
+                <svg class="tech-icon-svg" aria-hidden="true" viewBox="0 0 24 24"><use href="#icon-sql"></use></svg>
+                
+                <span class="skill-name-text">SQLite</span>
+              </div>
+              
+            </div>
+          </div>
+          
+          
+          
+          <div class="skill-category-card" style="margin-bottom: 0.85rem;">
+            <div class="category-header">
+              <span class="category-indicator" style="background: #b04a4a;"></span>
+              <h3 class="category-title" style="color: #b04a4a; font-size: 0.96rem;">Tools &amp; Quality</h3>
+            </div>
+            <div class="skills-chips-wrap" aria-label="Tools &amp; Quality skills">
+              
+              <div class="skill-chip-item">
+                
+                <svg class="tech-icon-svg" aria-hidden="true" viewBox="0 0 24 24"><use href="#icon-git"></use></svg>
+                
+                <span class="skill-name-text">Git / GitHub</span>
+              </div>
+              
+              <div class="skill-chip-item">
+                
+                <svg class="tech-icon-svg" aria-hidden="true" viewBox="0 0 24 24"><use href="#icon-docker"></use></svg>
+                
+                <span class="skill-name-text">Docker</span>
+              </div>
+              
+              <div class="skill-chip-item">
+                
+                <svg class="tech-icon-svg" aria-hidden="true" viewBox="0 0 24 24"><use href="#icon-postman"></use></svg>
+                
+                <span class="skill-name-text">Postman</span>
+              </div>
+              
+              <div class="skill-chip-item">
+                
+                <svg class="tech-icon-svg" aria-hidden="true" viewBox="0 0 24 24"><use href="#icon-jira"></use></svg>
+                
+                <span class="skill-name-text">Jira / Trello</span>
+              </div>
+              
+              <div class="skill-chip-item">
+                
+                <svg class="tech-icon-svg" aria-hidden="true" viewBox="0 0 24 24"><use href="#icon-agile"></use></svg>
+                
+                <span class="skill-name-text">Agile / Scrum</span>
+              </div>
+              
+              <div class="skill-chip-item">
+                
+                <svg class="tech-icon-svg" aria-hidden="true" viewBox="0 0 24 24"><use href="#icon-pytest"></use></svg>
+                
+                <span class="skill-name-text">pytest / Testing</span>
+              </div>
+              
+            </div>
+          </div>
+          
+          
+
+          <div class="page-footer-num" aria-hidden="true">Folio 02</div>
+        </article>
+      </div><!-- /.open-book-spread -->
+    </div><!-- /.open-book-wrap -->
+  </aside>
+
+  <!-- Certificates (Certs) Panel (Grimoire Two-Page Spread) -->
+  <aside
+    class="panel certs-panel open-book-panel"
+    id="panel-certs"
+    role="dialog"
+    aria-modal="true"
+    aria-label="Certificates and Credentials"
+    aria-hidden="true"
+    tabindex="-1"
+  >
+    <div class="open-book-wrap">
+      <button class="panel-close book-close-btn" aria-label="Close Certificates book">&times;</button>
+
+      <div class="open-book-spread">
+        <!-- ── LEFT PAGE: Accredited Cloud & Academic Credentials ── -->
+        <article class="open-book-page open-book-left" aria-label="Verified Credentials">
+          <div class="page-corner-ornament top-left" aria-hidden="true"></div>
+          <div class="book-page-pretitle" aria-hidden="true">Folio • Verified Credentials</div>
+          <h2 class="book-hero-name">Accredited Certifications</h2>
+          <div class="book-subhead-strip" role="doc-subtitle">
+            <span class="subhead-segment">AWS Cloud &amp; Harvard CS50P</span>
+          </div>
+
+          <div class="cert-resume-compact">
+            <a href="static/docs/Arwa_Ahmed_Resume.pdf" download="Arwa_Ahmed_Resume.pdf" class="book-cta-btn primary" target="_blank" rel="noopener noreferrer" aria-label="Download Full Resume PDF">
+              <span>Download Official CV ↓</span>
+            </a>
+          </div>
+
+          <div class="cert-cards-compact">
+            <!-- AWS Certified Cloud Practitioner -->
+            <div class="cert-card cert-card-verified mini-cert-card">
+              <div class="cert-badge-frame" aria-hidden="true">
+                <img src="static/images/badges/aws_certified_cp.svg" alt="AWS Certified Cloud Practitioner" class="cert-badge-img" loading="lazy" />
+              </div>
+              <div class="cert-body">
+                <div class="cert-top-meta">
+                  <span class="cert-issuer">Amazon Web Services</span>
+                  <span class="cert-year-pill">2024</span>
+                </div>
+                <h4 class="cert-title">AWS Certified Cloud Practitioner</h4>
+                <div class="cert-footer">
+                  <span class="cert-id-badge">Credly ID: AWS04652251</span>
+                  <a href="https://www.credly.com/users/arwa-ahmed" target="_blank" rel="noopener noreferrer" class="cert-verify-btn">
+                    <span class="verify-check">&#10003;</span> <span>VERIFIED</span>
+                  </a>
+                </div>
+              </div>
+            </div>
+
+            <!-- CS50P Harvard -->
+            <div class="cert-card cert-card-verified mini-cert-card">
+              <div class="cert-badge-frame" aria-hidden="true">
+                <img src="static/images/badges/cs50p_harvard.svg" alt="CS50P Harvard University" class="cert-badge-img" loading="lazy" />
+              </div>
+              <div class="cert-body">
+                <div class="cert-top-meta">
+                  <span class="cert-issuer">Harvard University / CS50</span>
+                  <span class="cert-year-pill">2024</span>
+                </div>
+                <h4 class="cert-title">CS50's Intro to Programming with Python</h4>
+                <div class="cert-footer">
+                  <span class="cert-id-badge">Harvard edX Verified</span>
+                  <a href="https://cs50.harvard.edu/certificates/arwa-ahmed" target="_blank" rel="noopener noreferrer" class="cert-verify-btn">
+                    <span class="verify-check">&#10003;</span> <span>VERIFIED</span>
+                  </a>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="page-footer-num" aria-hidden="true">Folio 01</div>
+        </article>
+
+        <!-- ── RIGHT PAGE: AWS Quests & Specialization Badges ── -->
+        <article class="open-book-page open-book-right" aria-label="AWS Badges & Quests">
+          <div class="page-corner-ornament top-right" aria-hidden="true"></div>
+          <div class="folio-heading">
+            <span class="folio-chapter">// Technical Training &amp; Workshops</span>
+            <h3 class="folio-title">Cloud Quests &amp; Badges</h3>
+          </div>
+
+          <div class="cert-cards-compact">
+            
+            
+            <div class="cert-card cert-card-verified mini-cert-card">
+              <div class="cert-badge-frame" aria-hidden="true">
+                <img src="static/images/badges/aws_academy_webapp.svg" alt="AWS Academy Graduate: Cloud Web Application Builder Badge" class="cert-badge-img" loading="lazy" />
+              </div>
+              <div class="cert-body">
+                <div class="cert-top-meta">
+                  <span class="cert-issuer">Amazon Web Services (AWS)</span>
+                  <span class="cert-year-pill">May 2026</span>
+                </div>
+                <h4 class="cert-title">AWS Academy Graduate: Cloud Web Application Builder</h4>
+                <div class="tech-tags cert-skills" style="margin-bottom: 0.3rem;">
+                  
+                  <span class="tech-tag" style="font-size: 0.68rem; padding: 0.15rem 0.45rem;">Cloud Architecture</span>
+                  
+                  <span class="tech-tag" style="font-size: 0.68rem; padding: 0.15rem 0.45rem;">Full-Stack Web</span>
+                  
+                  <span class="tech-tag" style="font-size: 0.68rem; padding: 0.15rem 0.45rem;">AWS Services</span>
+                  
+                  <span class="tech-tag" style="font-size: 0.68rem; padding: 0.15rem 0.45rem;">Serverless</span>
+                  
+                </div>
+                
+                <div class="cert-footer" style="padding-top: 0.35rem;">
+                  <a href="https://www.credly.com" target="_blank" rel="noopener noreferrer" class="cert-verify-btn" style="font-size: 0.68rem;">
+                    <span class="verify-check">&#10003;</span> <span>VERIFIED</span>
+                  </a>
+                </div>
+                
+              </div>
+            </div>
+            
+            
+            
+            <div class="cert-card cert-card-verified mini-cert-card">
+              <div class="cert-badge-frame" aria-hidden="true">
+                <img src="static/images/badges/aws_academy_foundations.svg" alt="AWS Academy Graduate: Cloud Foundations Badge" class="cert-badge-img" loading="lazy" />
+              </div>
+              <div class="cert-body">
+                <div class="cert-top-meta">
+                  <span class="cert-issuer">Amazon Web Services (AWS)</span>
+                  <span class="cert-year-pill">May 2026</span>
+                </div>
+                <h4 class="cert-title">AWS Academy Graduate: Cloud Foundations</h4>
+                <div class="tech-tags cert-skills" style="margin-bottom: 0.3rem;">
+                  
+                  <span class="tech-tag" style="font-size: 0.68rem; padding: 0.15rem 0.45rem;">Cloud Concepts</span>
+                  
+                  <span class="tech-tag" style="font-size: 0.68rem; padding: 0.15rem 0.45rem;">Security &amp; Compliance</span>
+                  
+                  <span class="tech-tag" style="font-size: 0.68rem; padding: 0.15rem 0.45rem;">AWS Core Services</span>
+                  
+                  <span class="tech-tag" style="font-size: 0.68rem; padding: 0.15rem 0.45rem;">Cloud Economics</span>
+                  
+                </div>
+                
+                <div class="cert-footer" style="padding-top: 0.35rem;">
+                  <a href="https://www.credly.com" target="_blank" rel="noopener noreferrer" class="cert-verify-btn" style="font-size: 0.68rem;">
+                    <span class="verify-check">&#10003;</span> <span>VERIFIED</span>
+                  </a>
+                </div>
+                
+              </div>
+            </div>
+            
+            
+            
+            <div class="cert-card cert-card-verified mini-cert-card">
+              <div class="cert-badge-frame" aria-hidden="true">
+                <img src="static/images/badges/aws_quest_genai.svg" alt="AWS Cloud Quest: Generative AI Practitioner Badge" class="cert-badge-img" loading="lazy" />
+              </div>
+              <div class="cert-body">
+                <div class="cert-top-meta">
+                  <span class="cert-issuer">Amazon Web Services (AWS)</span>
+                  <span class="cert-year-pill">May 2026</span>
+                </div>
+                <h4 class="cert-title">AWS Cloud Quest: Generative AI Practitioner</h4>
+                <div class="tech-tags cert-skills" style="margin-bottom: 0.3rem;">
+                  
+                  <span class="tech-tag" style="font-size: 0.68rem; padding: 0.15rem 0.45rem;">Generative AI</span>
+                  
+                  <span class="tech-tag" style="font-size: 0.68rem; padding: 0.15rem 0.45rem;">LLMs</span>
+                  
+                  <span class="tech-tag" style="font-size: 0.68rem; padding: 0.15rem 0.45rem;">Amazon Bedrock</span>
+                  
+                  <span class="tech-tag" style="font-size: 0.68rem; padding: 0.15rem 0.45rem;">Prompt Engineering</span>
+                  
+                  <span class="tech-tag" style="font-size: 0.68rem; padding: 0.15rem 0.45rem;">Cloud AI</span>
+                  
+                </div>
+                
+                <div class="cert-footer" style="padding-top: 0.35rem;">
+                  <a href="https://www.credly.com" target="_blank" rel="noopener noreferrer" class="cert-verify-btn" style="font-size: 0.68rem;">
+                    <span class="verify-check">&#10003;</span> <span>VERIFIED</span>
+                  </a>
+                </div>
+                
+              </div>
+            </div>
+            
+            
+            
+            <div class="cert-card cert-card-verified mini-cert-card">
+              <div class="cert-badge-frame" aria-hidden="true">
+                <img src="static/images/badges/aws_quest_cp.svg" alt="AWS Cloud Quest: Cloud Practitioner Badge" class="cert-badge-img" loading="lazy" />
+              </div>
+              <div class="cert-body">
+                <div class="cert-top-meta">
+                  <span class="cert-issuer">Amazon Web Services (AWS)</span>
+                  <span class="cert-year-pill">March 2026</span>
+                </div>
+                <h4 class="cert-title">AWS Cloud Quest: Cloud Practitioner</h4>
+                <div class="tech-tags cert-skills" style="margin-bottom: 0.3rem;">
+                  
+                  <span class="tech-tag" style="font-size: 0.68rem; padding: 0.15rem 0.45rem;">AWS Cloud Computing</span>
+                  
+                  <span class="tech-tag" style="font-size: 0.68rem; padding: 0.15rem 0.45rem;">VPC Networking</span>
+                  
+                  <span class="tech-tag" style="font-size: 0.68rem; padding: 0.15rem 0.45rem;">S3 Storage</span>
+                  
+                  <span class="tech-tag" style="font-size: 0.68rem; padding: 0.15rem 0.45rem;">IAM Security</span>
+                  
+                  <span class="tech-tag" style="font-size: 0.68rem; padding: 0.15rem 0.45rem;">Cloud Databases</span>
+                  
+                </div>
+                
+                <div class="cert-footer" style="padding-top: 0.35rem;">
+                  <a href="https://www.credly.com" target="_blank" rel="noopener noreferrer" class="cert-verify-btn" style="font-size: 0.68rem;">
+                    <span class="verify-check">&#10003;</span> <span>VERIFIED</span>
+                  </a>
+                </div>
+                
+              </div>
+            </div>
+            
+            
+            
+            
+          </div>
+
+          <div class="page-footer-num" aria-hidden="true">Folio 02</div>
+        </article>
+      </div><!-- /.open-book-spread -->
+    </div><!-- /.open-book-wrap -->
+  </aside>
+
+  <!-- Experience Panel (Grimoire Two-Page Spread) -->
+  <aside
+    class="panel experience-panel open-book-panel"
+    id="panel-experience"
+    role="dialog"
+    aria-modal="true"
+    aria-label="Engineering Experience and Journey"
+    aria-hidden="true"
+    tabindex="-1"
+  >
+    <div class="open-book-wrap">
+      <button class="panel-close book-close-btn" aria-label="Close Experience book">&times;</button>
+
+      <div class="open-book-spread">
+        <!-- ── LEFT PAGE: Commercial Engineering Role ── -->
+        <article class="open-book-page open-book-left" aria-label="Commercial Engineering Experience">
+          <div class="page-corner-ornament top-left" aria-hidden="true"></div>
+          <div class="book-page-pretitle" aria-hidden="true">Folio • Commercial Engineering</div>
+          <h2 class="book-hero-name">Industry Experience</h2>
+          <div class="book-subhead-strip" role="doc-subtitle">
+            <span class="subhead-segment">Full-Stack &amp; Applied AI Roles</span>
+          </div>
+
+          
+          
+          <div class="experience-book-card">
+            <div class="timeline-header" style="margin-bottom: 0.35rem;">
+              <h3 class="timeline-role">AI &amp; NLP Intern</h3>
+              <span class="timeline-period">Jun 2025 — Aug 2025</span>
+            </div>
+            <div class="timeline-org">Decimal Solutions • Islamabad, Pakistan</div>
+            <ul class="timeline-highlights">
+              
+              <li><span class="comp-bullet">✦</span> <span>Collaborated on the architectural layout of modular software components, ensuring efficient data flows.</span></li>
+              
+              <li><span class="comp-bullet">✦</span> <span>Gained hands-on exposure to software development lifecycle (SDLC) practices, optimizing service workflows for deployments.</span></li>
+              
+              <li><span class="comp-bullet">✦</span> <span>Partnered within cross-functional teams to debug, refine, and maintain stable application benchmarks.</span></li>
+              
+            </ul>
+          </div>
+          
+          
+          
+          
+          
+          
+
+          <div class="page-footer-num" aria-hidden="true">Folio 01</div>
+        </article>
+
+        <!-- ── RIGHT PAGE: Research & Software Internships ── -->
+        <article class="open-book-page open-book-right" aria-label="Research & Additional Roles">
+          <div class="page-corner-ornament top-right" aria-hidden="true"></div>
+          <div class="folio-heading">
+            <span class="folio-chapter">// Research &amp; Automation</span>
+            <h3 class="folio-title">Academic &amp; QA Roles</h3>
+          </div>
+
+          
+          
+          
+          
+          <div class="experience-book-card">
+            <div class="timeline-header" style="margin-bottom: 0.35rem;">
+              <h4 class="timeline-role" style="font-size: 0.92rem;">Web Engineering Intern</h4>
+              <span class="timeline-period">Jun 2024 — Aug 2024</span>
+            </div>
+            <div class="timeline-org">Software Engineering and Automation Lab (SEAL) • Islamabad, Pakistan</div>
+            <ul class="timeline-highlights">
+              
+              <li><span class="comp-bullet">✦</span> <span>Created dynamic, responsive, and database-driven web applications while managing fast-paced deadlines.</span></li>
+              
+              <li><span class="comp-bullet">✦</span> <span>Handled full-stack operations, integrating frontend components cleanly with backend APIs and data stores.</span></li>
+              
+              <li><span class="comp-bullet">✦</span> <span>Utilized Trello and Agile practices within cross-functional teams to coordinate tasks and deliver reliable software solutions.</span></li>
+              
+            </ul>
+          </div>
+          
+          
+          
+          <div class="experience-book-card">
+            <div class="timeline-header" style="margin-bottom: 0.35rem;">
+              <h4 class="timeline-role" style="font-size: 0.92rem;">IT Support Intern</h4>
+              <span class="timeline-period">May 2024 — Aug 2024</span>
+            </div>
+            <div class="timeline-org">GAO Tek Inc. • Remote</div>
+            <ul class="timeline-highlights">
+              
+              <li><span class="comp-bullet">✦</span> <span>Completed a three-month on-the-job internship with certified training in Technical Support.</span></li>
+              
+              <li><span class="comp-bullet">✦</span> <span>Gained hands-on experience troubleshooting complex technical issues, assisting users with hardware and software bugs.</span></li>
+              
+              <li><span class="comp-bullet">✦</span> <span>Provided remote support and strictly followed corporate IT support procedures in a professional, remote enterprise work environment.</span></li>
+              
+            </ul>
+          </div>
+          
+          
+
+          <div class="page-footer-num" aria-hidden="true">Folio 02</div>
+        </article>
+      </div><!-- /.open-book-spread -->
+    </div><!-- /.open-book-wrap -->
+  </aside>
+
+  <!-- Contact Panel (Grimoire Two-Page Spread) -->
+  <aside
+    class="panel contact-panel open-book-panel"
+    id="panel-contact"
+    role="dialog"
+    aria-modal="true"
+    aria-label="Contact and Inquiries"
+    aria-hidden="true"
+    tabindex="-1"
+  >
+    <div class="open-book-wrap">
+      <button class="panel-close book-close-btn" aria-label="Close Contact book">&times;</button>
+
+      <div class="open-book-spread">
+        <!-- ── LEFT PAGE: Channels & Direct Connect ── -->
+        <article class="open-book-page open-book-left" aria-label="Contact Channels">
+          <div class="page-corner-ornament top-left" aria-hidden="true"></div>
+          <div class="book-page-pretitle" aria-hidden="true">Folio • Direct Connect</div>
+          <h2 class="book-hero-name">Get in Touch</h2>
+          <div class="book-subhead-strip" role="doc-subtitle">
+            <span class="subhead-segment">Software Engineering Opportunities</span>
+          </div>
+
+          <p class="book-bio-lead" style="font-size: 0.94rem; margin-bottom: 1.1rem;">
+            Whether you have an engineering role, collaborative product, or architectural inquiry, feel free to reach out directly:
+          </p>
+
+          <div class="contact-channels">
+            <div class="channel-item channel-item-main">
+              <span class="channel-icon" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/>
+                  <polyline points="22,6 12,13 2,6"/>
+                </svg>
+              </span>
+              <div class="channel-info">
+                <span class="channel-label">Direct Inbox</span>
+                <a href="mailto:arwa95025@gmail.com" class="channel-link">arwa95025@gmail.com</a>
+              </div>
+              <button class="copy-email-btn" id="copyEmailBtn" data-email="arwa95025@gmail.com" aria-label="Copy Email">
+                Copy
+              </button>
+            </div>
+
+            <div class="channel-item">
+              <span class="channel-icon" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                  <path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z"/>
+                </svg>
+              </span>
+              <div class="channel-info">
+                <span class="channel-label">LinkedIn</span>
+                <a href="https://www.linkedin.com/in/arwa-ahmed-854553349" target="_blank" rel="noopener noreferrer" class="channel-link">
+                  linkedin.com/in/arwa-ahmed ↗
+                </a>
+              </div>
+            </div>
+
+            <div class="channel-item">
+              <span class="channel-icon" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                  <path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z"/>
+                </svg>
+              </span>
+              <div class="channel-info">
+                <span class="channel-label">GitHub</span>
+                <a href="https://github.com/ArwaAhmed123456" target="_blank" rel="noopener noreferrer" class="channel-link">
+                  github.com/ArwaAhmed123456 ↗
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <div class="page-footer-num" aria-hidden="true">Folio 01</div>
+        </article>
+
+        <!-- ── RIGHT PAGE: Working Contact Form ── -->
+        <article class="open-book-page open-book-right" aria-label="Direct Message Dispatch">
+          <div class="page-corner-ornament top-right" aria-hidden="true"></div>
+          <div class="folio-heading">
+            <span class="folio-chapter">// Send a Message</span>
+            <h3 class="folio-title">Direct Dispatch</h3>
+          </div>
+
+          <form class="contact-form" id="contactForm" action="https://formsubmit.co/arwa95025@gmail.com" method="POST">
+            <input type="text" name="_honey" style="display:none">
+            <input type="hidden" name="_captcha" value="false">
+            <input type="hidden" name="_subject" value="New Portfolio Message for Arwa Ahmed!">
+            <input type="hidden" name="_template" value="table">
+
+            <div class="form-group">
+              <label for="contactName" class="form-label">Your Name</label>
+              <input type="text" id="contactName" name="name" class="form-input" placeholder="e.g. Eleanor Vance" required minlength="2" />
+            </div>
+
+            <div class="form-group">
+              <label for="contactEmail" class="form-label">Your Email</label>
+              <input type="email" id="contactEmail" name="email" class="form-input" placeholder="e.g. eleanor@example.com" required />
+            </div>
+
+            <div class="form-group">
+              <label for="contactMsg" class="form-label">Your Message <span class="form-sublabel">(Delivered to arwa95025@gmail.com)</span></label>
+              <textarea id="contactMsg" name="message" class="form-textarea" rows="3" placeholder="Tell me about your project, engineering role, or collaboration..." required minlength="10"></textarea>
+            </div>
+
+            <div class="form-actions">
+              <button type="submit" class="contact-submit-btn" id="contactSubmitBtn">
+                <span>Send Message</span>
+                <span class="submit-arrow">&#10148;</span>
+              </button>
+              <span class="form-status" id="formStatus" aria-live="polite"></span>
+            </div>
+          </form>
+
+          <div class="page-footer-num" aria-hidden="true">Folio 02</div>
+        </article>
+      </div><!-- /.open-book-spread -->
+    </div><!-- /.open-book-wrap -->
+  </aside>
+
+  <script src="static/js/library.js?v=grimoire_v3"></script>
+</body>
+</html>

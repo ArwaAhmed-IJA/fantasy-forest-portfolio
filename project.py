@@ -342,9 +342,15 @@ def main() -> None:
     print("Copying static assets…")
     _copy_static()
 
-    print(f"\n✅  Site built → {OUTPUT_DIR / 'index.html'}")
+    # 6. Mirror generated HTML & ensure .nojekyll for GitHub Pages root/output deployment
+    shutil.copy2(OUTPUT_DIR / "index.html", ROOT / "index.html")
+    shutil.copy2(OUTPUT_DIR / "library.html", ROOT / "library.html")
+    (OUTPUT_DIR / ".nojekyll").touch(exist_ok=True)
+    (ROOT / ".nojekyll").touch(exist_ok=True)
 
-    # 6. Optional dev server
+    print(f"\n✅  Site built → {OUTPUT_DIR / 'index.html'} and {ROOT / 'index.html'}")
+
+    # 7. Optional dev server
     if serve:
         port = 8000
         os.chdir(OUTPUT_DIR)
