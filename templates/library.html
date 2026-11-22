@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>{{ owner.name }} — Fantasy Library</title>
   <meta name="description" content="Explore the fantasy library portfolio of {{ owner.name }}, {{ owner.title }}." />
-  <link rel="stylesheet" href="static/css/library.css?v=grimoire_v3" />
+  <link rel="stylesheet" href="static/css/library.css?v=grimoire_v4" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;700&family=Lato:ital,wght@0,300;0,400;0,700;1,300&family=IM+Fell+English:ital@0;1&display=swap" rel="stylesheet" />
@@ -561,8 +561,8 @@
           <!-- Quick Stats Counter Row (Matching 11+ Projects / Live Demos / Tech Stacks) -->
           <div class="book-stats-grid">
             <div class="book-stat-card">
-              <span class="stat-number">CS50P</span>
-              <span class="stat-caption">HARVARD VERIFIED</span>
+              <span class="stat-number">AWS</span>
+              <span class="stat-caption">CLOUD CERTIFIED</span>
             </div>
             <div class="book-stat-card">
               <span class="stat-number">100%</span>
@@ -573,8 +573,8 @@
               <span class="stat-caption">CORE BACKEND</span>
             </div>
             <div class="book-stat-card">
-              <span class="stat-number">Islamabad</span>
-              <span class="stat-caption">PAKISTAN</span>
+              <span class="stat-number">Full-Stack</span>
+              <span class="stat-caption">WEB &amp; MOBILE</span>
             </div>
           </div>
 
@@ -711,7 +711,7 @@
           <div class="book-page-pretitle" aria-hidden="true">Folio • Verified Credentials</div>
           <h2 class="book-hero-name">Accredited Certifications</h2>
           <div class="book-subhead-strip" role="doc-subtitle">
-            <span class="subhead-segment">AWS Cloud &amp; Harvard CS50P</span>
+            <span class="subhead-segment">AWS Cloud &amp; Applied Systems</span>
           </div>
 
           <div class="cert-resume-compact">
@@ -741,20 +741,20 @@
               </div>
             </div>
 
-            <!-- CS50P Harvard -->
+            <!-- AWS Academy Graduate: Cloud Web Application Builder -->
             <div class="cert-card cert-card-verified mini-cert-card">
               <div class="cert-badge-frame" aria-hidden="true">
-                <img src="static/images/badges/cs50p_harvard.svg" alt="CS50P Harvard University" class="cert-badge-img" loading="lazy" />
+                <img src="static/images/badges/aws_academy_webapp.svg" alt="AWS Academy Graduate" class="cert-badge-img" loading="lazy" />
               </div>
               <div class="cert-body">
                 <div class="cert-top-meta">
-                  <span class="cert-issuer">Harvard University / CS50</span>
-                  <span class="cert-year-pill">2024</span>
+                  <span class="cert-issuer">Amazon Web Services (AWS)</span>
+                  <span class="cert-year-pill">2026</span>
                 </div>
-                <h4 class="cert-title">CS50's Intro to Programming with Python</h4>
+                <h4 class="cert-title">AWS Academy: Cloud Web Application Builder</h4>
                 <div class="cert-footer">
-                  <span class="cert-id-badge">Harvard edX Verified</span>
-                  <a href="https://cs50.harvard.edu/certificates/arwa-ahmed" target="_blank" rel="noopener noreferrer" class="cert-verify-btn">
+                  <span class="cert-id-badge">AWS Academy Verified</span>
+                  <a href="https://www.credly.com" target="_blank" rel="noopener noreferrer" class="cert-verify-btn">
                     <span class="verify-check">&#10003;</span> <span>VERIFIED</span>
                   </a>
                 </div>
@@ -775,7 +775,7 @@
 
           <div class="cert-cards-compact">
             {% for cert in certificates %}
-            {% if 'CS50' not in cert.title and 'Certified Cloud Practitioner' not in cert.title %}
+            {% if 'CS50' not in cert.title and 'Certified Cloud Practitioner' not in cert.title and 'Cloud Web Application' not in cert.title %}
             <div class="cert-card cert-card-verified mini-cert-card">
               <div class="cert-badge-frame" aria-hidden="true">
                 <img src="{{ cert.badge_image | default('static/images/badges/aws_quest_cp.svg') }}" alt="{{ cert.title }} Badge" class="cert-badge-img" loading="lazy" />
@@ -985,7 +985,7 @@
             </div>
 
             <div class="form-group">
-              <label for="contactMsg" class="form-label">Your Message <span class="form-sublabel">(Delivered to arwa95025@gmail.com)</span></label>
+              <label for="contactMsg" class="form-label">Your Message</label>
               <textarea id="contactMsg" name="message" class="form-textarea" rows="3" placeholder="Tell me about your project, engineering role, or collaboration..." required minlength="10"></textarea>
             </div>
 
@@ -1004,6 +1004,6 @@
     </div><!-- /.open-book-wrap -->
   </aside>
 
-  <script src="static/js/library.js?v=grimoire_v3"></script>
+  <script src="static/js/library.js?v=grimoire_v4"></script>
 </body>
 </html>

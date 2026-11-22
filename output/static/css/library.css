@@ -878,6 +878,7 @@ html, body {
   display: flex;
   flex-direction: column;
   overflow-y: auto;
+  overflow-x: hidden;
   scrollbar-width: thin;
   scrollbar-color: rgba(140, 100, 45, 0.35) transparent;
   box-sizing: border-box;
@@ -1781,9 +1782,10 @@ html, body {
 }
 
 .contact-channels {
-  display: grid;
-  grid-template-columns: repeat(2, 1fr);
-  gap: 0.85rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+  width: 100%;
 }
 
 .channel-item {
@@ -1793,12 +1795,14 @@ html, body {
   background: rgba(255, 255, 255, 0.55);
   border: 1px solid rgba(140, 100, 45, 0.3);
   border-radius: 8px;
-  padding: 0.75rem 1rem;
+  padding: 0.7rem 0.95rem;
   box-shadow: 0 2px 6px rgba(0, 0, 0, 0.04);
+  width: 100%;
+  box-sizing: border-box;
 }
 
 .channel-item.channel-item-main {
-  grid-column: 1 / -1;
+  width: 100%;
 }
 
 .channel-icon {

@@ -216,18 +216,6 @@
       "url": "https://www.credly.com",
       "skills": ["AWS Cloud Computing", "VPC Networking", "S3 Storage", "IAM Security", "Cloud Databases"],
       "description": "Practical interactive credential validating hands-on cloud troubleshooting, networking, identity management, and serverless compute provisioning."
-    },
-    {
-      "id": "cs50p-cert",
-      "title": "CS50's Introduction to Programming with Python",
-      "issuer": "Harvard University / CS50",
-      "year": "2026",
-      "credential_id": "CS50P-VERIFIED",
-      "badge": "Verified Certificate",
-      "badge_image": "static/images/badges/cs50p_harvard.svg",
-      "url": "https://cs50.harvard.edu/certificates/",
-      "skills": ["Python", "Object-Oriented Programming", "Automated Testing (pytest)", "Regular Expressions", "File I/O", "APIs & Libraries"],
-      "description": "Rigorous 10-week intensive computer science program emphasizing algorithm design, software architecture, test-driven development, and modular systems."
     }
   ],
   "experience": [

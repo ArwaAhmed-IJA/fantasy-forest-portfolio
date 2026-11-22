@@ -261,13 +261,13 @@ document.addEventListener('DOMContentLoaded', () => {
         return;
       }
 
-      // Delivering straight to arwa95025@gmail.com
+      // Simple form submission
       if (submitBtn) {
         submitBtn.disabled = true;
-        submitBtn.innerHTML = '<span>Delivering message…</span>';
+        submitBtn.innerHTML = '<span>Sending…</span>';
       }
       if (formStatus) {
-        formStatus.textContent = 'Sending to arwa95025@gmail.com…';
+        formStatus.textContent = 'Sending message…';
         formStatus.className = 'form-status';
       }
 
@@ -291,7 +291,7 @@ document.addEventListener('DOMContentLoaded', () => {
       })
       .then(function() {
         if (formStatus) {
-          formStatus.innerHTML = '✓ Message delivered directly to <strong>arwa95025@gmail.com</strong>! Arwa will reply to your email promptly.';
+          formStatus.innerHTML = '✓ Thank you! Your message has been sent successfully.';
           formStatus.className = 'form-status';
         }
         contactForm.reset();
@@ -300,10 +300,9 @@ document.addEventListener('DOMContentLoaded', () => {
         // Fallback: Open mailto directly with the filled message
         const mailtoUrl = 'mailto:arwa95025@gmail.com?subject=' + encodeURIComponent('Portfolio Inquiry from ' + name) + '&body=' + encodeURIComponent('From: ' + name + ' (' + email + ')\n\nMessage:\n' + message);
         if (formStatus) {
-          formStatus.innerHTML = 'Connecting to email app… <a href="' + mailtoUrl + '" style="color:#d4a853;text-decoration:underline;">Click here if your email client does not open automatically</a>';
+          formStatus.innerHTML = 'Could not submit online. <a href="' + mailtoUrl + '" style="color:#d4a853;text-decoration:underline;">Click here to send directly via email</a>';
           formStatus.className = 'form-status';
         }
-        window.location.href = mailtoUrl;
       })
       .finally(function() {
         if (submitBtn) {
