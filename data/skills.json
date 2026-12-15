@@ -135,6 +135,107 @@
       }
     },
     {
+      "id": "observant-website",
+      "title": "Observant Security Website & Portal",
+      "subtitle": "Corporate Site + Client Portal (React 19 + Express)",
+      "tech": [
+        "React 19",
+        "Express 5",
+        "MongoDB Atlas",
+        "JWT",
+        "Resend / Brevo / SMTP",
+        "Recharts",
+        "Vercel",
+        "Render"
+      ],
+      "description": "The official web platform and client portal for a UK security company: a React 19 SPA presenting manned guarding, patrols, CCTV and SIA training services, backed by an Express 5 + MongoDB Atlas API handling quote/contact inquiries with multi-provider email fallback, JWT authentication with password reset, and an analytics dashboard.",
+      "highlights": [
+        "React 19 SPA with 20+ routed pages: service detail pages, careers, news, policies, brochures and SIA training modules",
+        "Rules-based interactive security chatbot guiding visitors to services and quote flows",
+        "Multi-provider transactional email pipeline with automatic Resend to Brevo to SMTP/Nodemailer fallback",
+        "JWT authentication with register/login and forgot/reset-password flows for the client & staff portal",
+        "Analytics dashboard with interactive Recharts visualizations and guard log views",
+        "Jimp asset pipelines composing brand logos/uniforms; serverless /api/contact on Vercel plus Render blueprint deployment"
+      ],
+      "video": "static/videos/observant-website.mp4",
+      "poster": "static/images/projects/observant-website.png",
+      "github_url": "https://github.com/ArwaAhmed123456/Observant_Security_Website",
+      "demo_url": "#",
+      "color": "#C8232C",
+      "hotspot": {
+        "top": 58.5,
+        "left": 38.5,
+        "width": 7.0,
+        "height": 5.8
+      }
+    },
+    {
+      "id": "tripod-hub",
+      "title": "Tripod Hub — Visitor & Guard Platform",
+      "subtitle": "Enterprise Sign-In System (Mobile + Web + API)",
+      "tech": [
+        "Expo / React Native",
+        "React 19 (Vite PWA)",
+        "Express 5",
+        "MongoDB",
+        "Socket.IO",
+        "Twilio",
+        "Resend",
+        "QR Codes",
+        "HLS.js"
+      ],
+      "description": "A multi-tenant visitor, delivery and guard-management platform: Expo mobile apps for guards and workers with QR sign-in flows, a React PWA admin console, and an Express 5 API with realtime Socket.IO updates, Twilio SMS and Resend email notifications, camera streaming via MediaMTX/HLS, evacuation reporting and pre-registration. The system evolved from the Android-focused Tripod V1 codebase into the full Tripod Hub V2 platform.",
+      "highlights": [
+        "Expo guard/worker mobile app with 26 screens: QR sign-in, deliveries, evacuation, pre-registration, invite and activation flows",
+        "React 19 + Vite PWA console with QR generation, PDF (jsPDF) and Excel (xlsx) exports, live Socket.IO dashboards and HLS camera views",
+        "Express 5 API with 17 route modules and Mongoose models spanning visits, deliveries, guards, cameras, manifests and evacuation reports",
+        "Twilio SMS and Resend email notifications; MediaMTX/HLS live camera streaming integration",
+        "Role-based auth (guard/manager/admin/super-admin) with bcrypt, JWT, helmet and rate limiting",
+        "EAS release builds for Android/iOS with OTA updates and Render deployment configuration"
+      ],
+      "poster": "static/images/projects/tripod-hub.png",
+      "github_url": "https://github.com/ArwaAhmed123456/Tripod_Hub_iOS_V2",
+      "demo_url": "#",
+      "color": "#0f766e",
+      "hotspot": {
+        "top": 66.0,
+        "left": 82.0,
+        "width": 7.0,
+        "height": 5.8
+      }
+    },
+    {
+      "id": "fast-societies",
+      "title": "FAST Societies Management System",
+      "subtitle": "C#/.NET Desktop Suite + Software Metrics Study",
+      "tech": [
+        "C#",
+        "WinForms",
+        "ADO.NET",
+        "SQL Server",
+        "Software Metrics"
+      ],
+      "description": "A university societies management desktop application (C# WinForms with a layered ADO.NET data-access tier over a normalized SQL Server schema) covering student, society-head and admin dashboards, memberships, events, tasks and approval workflows, accompanied by a complete software-measurement study: cyclomatic complexity, CK metrics, COCOMO estimation, KLM usability, fault-injection reliability and documentation-ratio analysis.",
+      "highlights": [
+        "Layered architecture: WinForms presentation, DAL/business classes, ADO.NET access to a normalized SQL Server schema",
+        "Role-based dashboards for Students, Society Heads and Admins with approval workflows for societies, events and memberships",
+        "Event registration with capacity limits, registration deadlines and unique ticket codes",
+        "Metrics deliverables: cyclomatic complexity tables and the CK suite (WMC, DIT, NOC, CBO, RFC, LCOM) across DAL and form classes",
+        "Intermediate COCOMO effort model (25.2 person-months) plus KLM keystroke-level usability timing of six core screens",
+        "Fault-injection reliability analysis and documentation-ratio audit with per-module coverage tables"
+      ],
+      "poster": "static/images/projects/fast-societies.png",
+      "github_url": "https://github.com/ArwaAhmed123456/Fast_Society_Managment_System",
+      "demo_url": "#",
+      "color": "#6d28d9",
+      "hotspot": {
+        "top": 54.5,
+        "left": 68.5,
+        "width": 6.8,
+        "height": 5.6
+      }
+    },
+    {
       "id": "health-agent",
       "title": "Health Dependency Agent",
       "subtitle": "AI Dependency Health-Scoring Platform",

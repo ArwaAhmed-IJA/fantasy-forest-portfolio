@@ -17,3 +17,7 @@ scratch/
 
 # Large demo videos — compress and host externally (GitHub blocks files >100MB)
 *.mp4
+
+# Small enough to ship in-repo (unlike the 290MB health-agent demo)
+!static/videos/observant-website.mp4
+!output/static/videos/observant-website.mp4
