@@ -29,7 +29,7 @@
       <button class="quick-btn" data-target="about">About</button>
       <button class="quick-btn" data-target="skills">Skills</button>
       <button class="quick-btn" data-target="certs">Certificates</button>
-      <button class="quick-btn" data-target="cs50p">Projects</button>
+      <button class="quick-btn" data-target="projects">Projects</button>
       <button class="quick-btn" data-target="experience">Experience</button>
       <button class="quick-btn" data-target="contact">Contact</button>
     </nav>
@@ -198,6 +198,32 @@
           </span>
         </button>
       {% endif %}
+
+      <!-- ── PER-PROJECT DESK BOOKS (each opens the project flip-book at its page) ── -->
+      {% for project in projects %}
+      <button
+        class="hotspot-btn project-hotspot"
+        data-target="{{ project.id }}"
+        aria-label="Open {{ project.title }} project page"
+        data-top="{{ project.hotspot.top }}"
+        data-left="{{ project.hotspot.left }}"
+        data-width="{{ project.hotspot.width }}"
+        data-height="{{ project.hotspot.height }}"
+        data-color="{{ project.color }}"
+      >
+        <span class="book-rune-pulse" aria-hidden="true"></span>
+        <span class="book-pointer-guide" aria-hidden="true">
+          <svg class="book-arrow-svg" width="18" height="24" viewBox="0 0 34 46" fill="none">
+            <path d="M17 6 V28" stroke="#f5d378" stroke-width="3.5" stroke-linecap="round" />
+            <path d="M7 19 L17 32 L27 19" stroke="#f5d378" stroke-width="3.8" stroke-linecap="round" stroke-linejoin="round" />
+          </svg>
+        </span>
+        <span class="hotspot-badge book-prompt-badge" aria-hidden="true">
+          <span class="badge-icon">📖</span>
+          <span class="badge-title">{{ project.title }}</span>
+        </span>
+      </button>
+      {% endfor %}
 
       <!-- Ambient Floating Fireflies -->
       <div class="fireflies" aria-hidden="true" id="fireflies"></div>
@@ -390,99 +416,121 @@
   </aside>
   {% endfor %}
 
-  <!-- Project Panels (Grimoire Two-Page Spread) -->
-  {% for project in projects %}
+  <!-- Project Flip-Book Panel (Left Page: Video • Right Page: Details • Arrows flip projects) -->
   <aside
     class="panel project-panel open-book-panel"
-    id="panel-{{ project.id }}"
+    id="panel-projects"
     role="dialog"
     aria-modal="true"
-    aria-label="{{ project.title }} project details"
+    aria-label="Featured projects flip book"
     aria-hidden="true"
     tabindex="-1"
   >
     <div class="open-book-wrap">
-      <button class="panel-close book-close-btn" aria-label="Close {{ project.title }} book">&times;</button>
+      <button class="panel-close book-close-btn" aria-label="Close Projects book">&times;</button>
 
-      <div class="open-book-spread">
-        <!-- ── LEFT PAGE: Project Overview & Links ── -->
-        <article class="open-book-page open-book-left" aria-label="{{ project.title }} Overview">
-          <div class="page-corner-ornament top-left" aria-hidden="true"></div>
-          <div class="book-page-pretitle" aria-hidden="true">Folio • Featured Project</div>
-          <h2 class="book-hero-name">{{ project.title }}</h2>
-          {% if project.subtitle %}
-          <div class="book-subhead-strip" role="doc-subtitle">
-            <span class="subhead-segment">{{ project.subtitle }}</span>
-          </div>
-          {% endif %}
+      <!-- Page-turn arrows: flip to the previous / next project spread -->
+      <button class="book-flip-btn flip-prev" data-flip="prev" aria-label="Flip to previous project page">&#8592;</button>
+      <button class="book-flip-btn flip-next" data-flip="next" aria-label="Flip to next project page">&#8594;</button>
 
-          <div class="tech-tags" aria-label="Technologies used" style="margin-bottom: 0.9rem;">
-            {% for t in project.tech %}
-            <span class="tech-tag">{{ t }}</span>
-            {% endfor %}
-          </div>
+      <!-- Folio counter (e.g. "Folio 1 / 4") -->
+      <div class="project-flip-counter" id="projectFlipCounter" aria-live="polite">Folio 1 / {{ projects|length }}</div>
 
-          <p class="book-bio-lead" style="font-size: 0.92rem; line-height: 1.55; margin-bottom: 1rem;">
-            {{ project.description }}
-          </p>
-
-          <div class="book-action-buttons">
-            {% if project.github_url and project.github_url != '#' %}
-            <a href="{{ project.github_url }}" class="book-cta-btn primary" target="_blank" rel="noopener noreferrer">
-              <span>GitHub Repository</span> <span class="cta-arrow">&#8594;</span>
-            </a>
+      <div class="open-book-spread project-flip-stage">
+        {% for project in projects %}
+        <div
+          class="project-spread {% if loop.first %}is-current{% endif %}"
+          data-project-id="{{ project.id }}"
+          data-project-title="{{ project.title }}"
+          role="group"
+          aria-label="{{ project.title }} project spread"
+        >
+          <!-- ── LEFT PAGE: Project Demo Video ── -->
+          <article class="open-book-page open-book-left project-video-page" aria-label="{{ project.title }} demo video">
+            <div class="page-corner-ornament top-left" aria-hidden="true"></div>
+            <div class="book-page-pretitle" aria-hidden="true">Folio • Project Demo Reel</div>
+            <h2 class="book-hero-name">{{ project.title }}</h2>
+            {% if project.subtitle %}
+            <div class="book-subhead-strip" role="doc-subtitle">
+              <span class="subhead-segment">{{ project.subtitle }}</span>
+            </div>
             {% endif %}
-            {% if project.demo_url and project.demo_url != '#' %}
-            <a href="{{ project.demo_url }}" class="book-cta-btn secondary" target="_blank" rel="noopener noreferrer">
-              <span>Live Demo &#8599;</span>
-            </a>
-            {% endif %}
-          </div>
 
-          <div class="page-footer-num" aria-hidden="true">Folio 01</div>
-        </article>
-
-        <!-- ── RIGHT PAGE: Technical Architecture & Standards ── -->
-        <article class="open-book-page open-book-right" aria-label="Architecture & Specifications">
-          <div class="page-corner-ornament top-right" aria-hidden="true"></div>
-          <div class="folio-heading">
-            <span class="folio-chapter">// Technical Standards</span>
-            <h3 class="folio-title">System Architecture</h3>
-          </div>
-
-          <div class="book-competencies-card">
-            <h4 class="competencies-title">Engineering Highlights</h4>
-            <ul class="competencies-list">
-              <li><span class="comp-bullet">✦</span> <strong>Modular Model-View Design:</strong> Fully decouple business data in <code>skills.json</code> from presentation templates.</li>
-              <li><span class="comp-bullet">✦</span> <strong>Automated Test Coverage:</strong> 100% test passage verified with <code>pytest</code>, ensuring zero regressions across builds.</li>
-              <li><span class="comp-bullet">✦</span> <strong>Interactive 3D Stage:</strong> Authentic book interaction, hotspot mapping, and responsive grimoire styling.</li>
-              <li><span class="comp-bullet">✦</span> <strong>High Reliability:</strong> Clean error handling, regular expression parsing, and static generation pipeline.</li>
-            </ul>
-          </div>
-
-          <!-- Project switcher if multiple projects -->
-          {% if projects|length > 1 %}
-          <div style="margin-top: 1rem;">
-            <div class="book-page-pretitle" style="margin-bottom: 0.35rem;">Other Works</div>
-            <div class="project-tabs" aria-label="Switch project" style="margin-bottom: 0;">
-              {% for p in projects %}
-              <button
-                class="project-tab-btn {% if p.id == project.id %}active{% endif %}"
-                data-switch-to="{{ p.id }}"
+            <div class="project-video-frame">
+              {% if project.video %}
+              <video
+                class="project-video-player"
+                controls
+                preload="metadata"
+                {% if project.poster %}poster="{{ project.poster }}"{% endif %}
               >
-                {{ p.title }}
-              </button>
+                <source src="{{ project.video }}" type="video/mp4" />
+                Your browser does not support embedded video.
+              </video>
+              {% else %}
+                {% if project.poster %}
+                <img src="{{ project.poster }}" alt="{{ project.title }} preview" class="project-poster-img" loading="lazy" />
+                {% else %}
+                <div class="project-poster-empty" aria-hidden="true">✦</div>
+                {% endif %}
+                <div class="project-video-soon">Demo video for this project is being recorded — the full walkthrough lives in the repository README.</div>
+              {% endif %}
+            </div>
+
+            <div class="tech-tags project-tech-tags" aria-label="Technologies used">
+              {% for t in project.tech %}
+              <span class="tech-tag">{{ t }}</span>
               {% endfor %}
             </div>
-          </div>
-          {% endif %}
 
-          <div class="page-footer-num" aria-hidden="true">Folio 02</div>
-        </article>
+            <div class="page-footer-num" aria-hidden="true">Page {{ '%02d' % loop.index }}</div>
+          </article>
+
+          <!-- ── RIGHT PAGE: Project Details ── -->
+          <article class="open-book-page open-book-right project-details-page" aria-label="{{ project.title }} details">
+            <div class="page-corner-ornament top-right" aria-hidden="true"></div>
+            <div class="folio-heading">
+              <span class="folio-chapter">// Project {{ loop.index }} of {{ projects|length }}</span>
+              <h3 class="folio-title">{{ project.title }}</h3>
+            </div>
+
+            <p class="book-bio-lead project-desc">
+              {{ project.description }}
+            </p>
+
+            <div class="book-competencies-card">
+              <h4 class="competencies-title">Engineering Highlights</h4>
+              <ul class="competencies-list project-highlights">
+                {% for h in project.highlights %}
+                <li><span class="comp-bullet">✦</span> <span>{{ h }}</span></li>
+                {% else %}
+                <li><span class="comp-bullet">✦</span> <span>See the repository README for the full technical breakdown.</span></li>
+                {% endfor %}
+              </ul>
+            </div>
+
+            <div class="book-action-buttons">
+              {% if project.github_url and project.github_url != '#' %}
+              <a href="{{ project.github_url }}" class="book-cta-btn primary" target="_blank" rel="noopener noreferrer">
+                <span>GitHub Repository</span> <span class="cta-arrow">&#8594;</span>
+              </a>
+              {% endif %}
+              {% if project.demo_url and project.demo_url != '#' %}
+              <a href="{{ project.demo_url }}" class="book-cta-btn secondary" target="_blank" rel="noopener noreferrer">
+                <span>Live Demo &#8599;</span>
+              </a>
+              {% endif %}
+            </div>
+
+            <div class="project-flip-hint" aria-hidden="true">Use the golden arrows to turn to the next project &#8594;</div>
+
+            <div class="page-footer-num" aria-hidden="true">Page {{ '%02d' % (loop.index + projects|length) }}</div>
+          </article>
+        </div>
+        {% endfor %}
       </div><!-- /.open-book-spread -->
     </div><!-- /.open-book-wrap -->
   </aside>
-  {% endfor %}
 
   <!-- About Me Panel (Magical Open Book Spread) -->
   <aside
@@ -531,7 +579,7 @@
 
           <!-- Primary Actions (Matching user screenshot) -->
           <div class="book-action-buttons">
-            <button class="book-cta-btn primary" data-switch-to="cs50p" aria-label="View Projects">
+            <button class="book-cta-btn primary" data-switch-to="projects" aria-label="View Projects">
               <span>View Projects</span>
               <span class="cta-arrow">&#8594;</span>
             </button>
@@ -714,33 +762,47 @@
             <span class="subhead-segment">AWS Cloud &amp; Applied Systems</span>
           </div>
 
-          <div class="cert-resume-compact">
-            <a href="{{ owner.resume_url }}" download="Arwa_Ahmed_Resume.pdf" class="book-cta-btn primary" target="_blank" rel="noopener noreferrer" aria-label="Download Full Resume PDF">
-              <span>Download Official CV ↓</span>
+          <div class="cert-resume-compact" style="margin-bottom:0.9rem;">
+            <a href="certifications.html" class="book-cta-btn primary" aria-label="View Full Certifications Gallery">
+              <span>View All Badges ↗</span>
             </a>
           </div>
 
-          <!-- Original Logo Badges with Direct Link Only -->
+          <!-- Real Badge PNGs — Left page: Quest CP + Academy Webapp -->
           <div class="cert-logos-container" aria-label="Accredited Certificates">
-            <a href="https://www.credly.com/users/arwa-ahmed" target="_blank" rel="noopener noreferrer" class="cert-logo-link" title="AWS Certified Cloud Practitioner — Click to verify on Credly">
+
+            <a href="https://www.credly.com/badges/758be073-8edc-4761-a6eb-3c96dbf01c6f/public_url"
+               target="_blank" rel="noopener noreferrer"
+               class="cert-logo-link"
+               title="AWS Cloud Quest: Cloud Practitioner — Verify on Credly">
               <div class="cert-logo-frame">
-                <img src="static/images/badges/aws_certified_cp.svg" alt="AWS Certified Cloud Practitioner Logo" class="cert-logo-img" loading="lazy" />
+                <img src="static/images/badges/badge_quest_cp_crop.png"
+                     alt="AWS Cloud Quest: Cloud Practitioner badge"
+                     class="cert-logo-img" loading="lazy" />
               </div>
               <div class="cert-logo-meta">
-                <h4 class="cert-logo-name">AWS Certified Cloud Practitioner</h4>
-                <span class="cert-logo-link-text">Verify Credly ↗</span>
+                <h4 class="cert-logo-name">Cloud Practitioner</h4>
+                <span class="cert-logo-issuer">Cloud Quest</span>
+                <span class="cert-logo-link-text">Verify on Credly ↗</span>
               </div>
             </a>
 
-            <a href="https://www.credly.com" target="_blank" rel="noopener noreferrer" class="cert-logo-link" title="AWS Academy: Cloud Web Application Builder — Click to verify">
+            <a href="https://www.credly.com/badges/83c791f3-e950-48ca-9612-0875bcd3d9fc/public_url"
+               target="_blank" rel="noopener noreferrer"
+               class="cert-logo-link"
+               title="AWS Academy: Cloud Web Application Builder — Verify on Credly">
               <div class="cert-logo-frame">
-                <img src="static/images/badges/aws_academy_webapp.svg" alt="AWS Academy Cloud Web App Builder Logo" class="cert-logo-img" loading="lazy" />
+                <img src="static/images/badges/badge_academy_webapp_crop.png"
+                     alt="AWS Academy: Cloud Web Application Builder badge"
+                     class="cert-logo-img" loading="lazy" />
               </div>
               <div class="cert-logo-meta">
                 <h4 class="cert-logo-name">Cloud Web App Builder</h4>
-                <span class="cert-logo-link-text">AWS Academy ↗</span>
+                <span class="cert-logo-issuer">AWS Academy</span>
+                <span class="cert-logo-link-text">Verify on Credly ↗</span>
               </div>
             </a>
+
           </div>
 
           <div class="page-footer-num" aria-hidden="true">Folio 01</div>
@@ -754,37 +816,73 @@
             <h3 class="folio-title">Cloud Quests &amp; Badges</h3>
           </div>
 
-          <!-- Original Logo Badges with Direct Link Only -->
+          <!-- Real Badge PNGs — Right page: Foundations + GenAI -->
           <div class="cert-logos-container" aria-label="Cloud Quests and Badges">
-            <a href="https://www.credly.com" target="_blank" rel="noopener noreferrer" class="cert-logo-link" title="AWS Cloud Quest: Generative AI Practitioner — Click to verify">
-              <div class="cert-logo-frame">
-                <img src="static/images/badges/aws_quest_genai.svg" alt="AWS Cloud Quest GenAI Logo" class="cert-logo-img" loading="lazy" />
-              </div>
-              <div class="cert-logo-meta">
-                <h4 class="cert-logo-name">Generative AI Practitioner</h4>
-                <span class="cert-logo-link-text">Quest Badge ↗</span>
-              </div>
-            </a>
 
-            <a href="https://www.credly.com" target="_blank" rel="noopener noreferrer" class="cert-logo-link" title="AWS Academy Graduate: Cloud Foundations — Click to verify">
+            <a href="https://www.credly.com/badges/a231cae5-ac36-4fdf-8f6e-cb44ebdf2c25/public_url"
+               target="_blank" rel="noopener noreferrer"
+               class="cert-logo-link"
+               title="AWS Academy: Cloud Foundations — Verify on Credly">
               <div class="cert-logo-frame">
-                <img src="static/images/badges/aws_academy_foundations.svg" alt="AWS Academy Cloud Foundations Logo" class="cert-logo-img" loading="lazy" />
+                <img src="static/images/badges/badge_academy_foundations_crop.png"
+                     alt="AWS Academy: Cloud Foundations badge"
+                     class="cert-logo-img" loading="lazy" />
               </div>
               <div class="cert-logo-meta">
                 <h4 class="cert-logo-name">Cloud Foundations</h4>
-                <span class="cert-logo-link-text">AWS Academy ↗</span>
+                <span class="cert-logo-issuer">AWS Academy</span>
+                <span class="cert-logo-link-text">Verify on Credly ↗</span>
               </div>
             </a>
 
-            <a href="https://www.credly.com" target="_blank" rel="noopener noreferrer" class="cert-logo-link" title="AWS Cloud Quest: Cloud Practitioner — Click to verify">
+            <a href="https://www.credly.com/badges/6f986407-a831-4030-9885-1bc42e352f0f/public_url"
+               target="_blank" rel="noopener noreferrer"
+               class="cert-logo-link"
+               title="AWS Cloud Quest: Generative AI Practitioner — Verify on Credly">
               <div class="cert-logo-frame">
-                <img src="static/images/badges/aws_quest_cp.svg" alt="AWS Cloud Quest Practitioner Logo" class="cert-logo-img" loading="lazy" />
+                <img src="static/images/badges/badge_quest_genai_crop.png"
+                     alt="AWS Cloud Quest: Generative AI Practitioner badge"
+                     class="cert-logo-img" loading="lazy" />
               </div>
               <div class="cert-logo-meta">
-                <h4 class="cert-logo-name">Cloud Practitioner</h4>
-                <span class="cert-logo-link-text">Quest Badge ↗</span>
+                <h4 class="cert-logo-name">Generative AI Practitioner</h4>
+                <span class="cert-logo-issuer">Cloud Quest</span>
+                <span class="cert-logo-link-text">Verify on Credly ↗</span>
               </div>
             </a>
+
+            <a href="https://www.credly.com/badges/488b036e-33b0-4c97-a628-478dfff681f0/public_url"
+               target="_blank" rel="noopener noreferrer"
+               class="cert-logo-link"
+               title="ISC2 Candidate — Verify on Credly">
+              <div class="cert-logo-frame">
+                <img src="static/images/badges/badge_isc2_candidate.png"
+                     alt="ISC2 Candidate badge"
+                     class="cert-logo-img" loading="lazy" />
+              </div>
+              <div class="cert-logo-meta">
+                <h4 class="cert-logo-name">ISC2 Candidate</h4>
+                <span class="cert-logo-issuer">ISC2</span>
+                <span class="cert-logo-link-text">Verify on Credly ↗</span>
+              </div>
+            </a>
+
+            <a href="https://www.credly.com/badges/b5276b96-72d2-45f0-84d4-37a1a4fbcaee/public_url"
+               target="_blank" rel="noopener noreferrer"
+               class="cert-logo-link"
+               title="Microsoft AI Skills Fest 2026 — Verify on Credly">
+              <div class="cert-logo-frame">
+                <img src="static/images/badges/badge_ms_aiskillsfest.png"
+                     alt="Microsoft AI Skills Fest 2026 badge"
+                     class="cert-logo-img" loading="lazy" />
+              </div>
+              <div class="cert-logo-meta">
+                <h4 class="cert-logo-name">AI Skills Fest 2026</h4>
+                <span class="cert-logo-issuer">Microsoft</span>
+                <span class="cert-logo-link-text">Verify on Credly ↗</span>
+              </div>
+            </a>
+
           </div>
 
           <div class="page-footer-num" aria-hidden="true">Folio 02</div>

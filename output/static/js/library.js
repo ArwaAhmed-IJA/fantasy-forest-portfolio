@@ -106,6 +106,14 @@ document.addEventListener('DOMContentLoaded', () => {
       panelId = 'panel-about';
     }
 
+    // Route individual project targets into the unified Projects flip-book
+    const spreadForTarget = document.querySelector(`.project-spread[data-project-id="${targetId}"]`);
+    if (spreadForTarget) {
+      selectProjectSpread(targetId);
+      targetId = 'projects';
+      panelId = 'panel-projects';
+    }
+
     const panel = document.getElementById(panelId);
     if (!panel) return;
 
@@ -143,6 +151,7 @@ document.addEventListener('DOMContentLoaded', () => {
     activePanel.classList.remove('active');
     activePanel.setAttribute('aria-hidden', 'true');
     if (backdrop) backdrop.classList.remove('active');
+    pauseProjectVideos();
 
     const prevEl = lastFocusedElement;
     activePanel = null;
@@ -312,6 +321,66 @@ document.addEventListener('DOMContentLoaded', () => {
       });
     });
   }
+
+  // ── Project Flip-Book (video left page / details right page) ──
+  const projectSpreads = Array.from(document.querySelectorAll('.project-spread'));
+  const flipCounter = document.getElementById('projectFlipCounter');
+  const flipPrevBtn = document.querySelector('.book-flip-btn.flip-prev');
+  const flipNextBtn = document.querySelector('.book-flip-btn.flip-next');
+
+  function currentSpreadIndex() {
+    const idx = projectSpreads.findIndex(s => s.classList.contains('is-current'));
+    return idx < 0 ? 0 : idx;
+  }
+
+  function pauseProjectVideos() {
+    document.querySelectorAll('.project-video-player').forEach(v => {
+      try { v.pause(); } catch (e) {}
+    });
+  }
+
+  function updateFlipControls() {
+    if (!projectSpreads.length) return;
+    const idx = currentSpreadIndex();
+    if (flipCounter) {
+      flipCounter.textContent = `Folio ${idx + 1} / ${projectSpreads.length}`;
+    }
+    if (flipPrevBtn) flipPrevBtn.disabled = idx === 0;
+    if (flipNextBtn) flipNextBtn.disabled = idx === projectSpreads.length - 1;
+  }
+
+  function selectProjectSpread(projectId) {
+    const target = projectSpreads.find(s => s.dataset.projectId === projectId);
+    if (!target) return;
+    pauseProjectVideos();
+    projectSpreads.forEach(s => s.classList.remove('is-current'));
+    target.classList.add('is-current');
+    updateFlipControls();
+  }
+
+  function flipProject(dir) {
+    if (!projectSpreads.length) return;
+    pauseProjectVideos();
+    const idx = currentSpreadIndex();
+    const next = dir === 'next'
+      ? Math.min(idx + 1, projectSpreads.length - 1)
+      : Math.max(idx - 1, 0);
+    projectSpreads.forEach(s => s.classList.remove('is-current'));
+    projectSpreads[next].classList.add('is-current');
+    updateFlipControls();
+  }
+
+  if (flipPrevBtn) flipPrevBtn.addEventListener('click', () => flipProject('prev'));
+  if (flipNextBtn) flipNextBtn.addEventListener('click', () => flipProject('next'));
+
+  updateFlipControls();
+
+  // Keyboard page-turning while the Projects flip-book is open
+  document.addEventListener('keydown', (e) => {
+    if (!activePanel || activePanel.id !== 'panel-projects') return;
+    if (e.key === 'ArrowRight') flipProject('next');
+    if (e.key === 'ArrowLeft') flipProject('prev');
+  });
 
   // ── Tab & Modal Switchers (Works on all elements with data-switch-to) ──
   document.querySelectorAll('[data-switch-to]').forEach(btn => {

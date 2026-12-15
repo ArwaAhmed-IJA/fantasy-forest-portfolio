@@ -29,7 +29,7 @@
       <button class="quick-btn" data-target="about">About</button>
       <button class="quick-btn" data-target="skills">Skills</button>
       <button class="quick-btn" data-target="certs">Certificates</button>
-      <button class="quick-btn" data-target="cs50p">Projects</button>
+      <button class="quick-btn" data-target="projects">Projects</button>
       <button class="quick-btn" data-target="experience">Experience</button>
       <button class="quick-btn" data-target="contact">Contact</button>
     </nav>
@@ -179,7 +179,7 @@
         
         <button
           class="hotspot-btn section-book-hotspot"
-          data-target="cs50p"
+          data-target="projects"
           aria-label="Open Projects section panel"
           data-top="64.2"
           data-left="45.0"
@@ -258,6 +258,101 @@
           </span>
         </button>
         
+      
+
+      <!-- ── PER-PROJECT DESK BOOKS (each opens the project flip-book at its page) ── -->
+      
+      <button
+        class="hotspot-btn project-hotspot"
+        data-target="health-agent"
+        aria-label="Open Health Dependency Agent project page"
+        data-top="64.2"
+        data-left="45.0"
+        data-width="8.2"
+        data-height="6.5"
+        data-color="#c0843a"
+      >
+        <span class="book-rune-pulse" aria-hidden="true"></span>
+        <span class="book-pointer-guide" aria-hidden="true">
+          <svg class="book-arrow-svg" width="18" height="24" viewBox="0 0 34 46" fill="none">
+            <path d="M17 6 V28" stroke="#f5d378" stroke-width="3.5" stroke-linecap="round" />
+            <path d="M7 19 L17 32 L27 19" stroke="#f5d378" stroke-width="3.8" stroke-linecap="round" stroke-linejoin="round" />
+          </svg>
+        </span>
+        <span class="hotspot-badge book-prompt-badge" aria-hidden="true">
+          <span class="badge-icon">📖</span>
+          <span class="badge-title">Health Dependency Agent</span>
+        </span>
+      </button>
+      
+      <button
+        class="hotspot-btn project-hotspot"
+        data-target="llm-eval"
+        aria-label="Open LLM Injection Triage Eval project page"
+        data-top="63.2"
+        data-left="74.8"
+        data-width="7.8"
+        data-height="6.2"
+        data-color="#4da1a9"
+      >
+        <span class="book-rune-pulse" aria-hidden="true"></span>
+        <span class="book-pointer-guide" aria-hidden="true">
+          <svg class="book-arrow-svg" width="18" height="24" viewBox="0 0 34 46" fill="none">
+            <path d="M17 6 V28" stroke="#f5d378" stroke-width="3.5" stroke-linecap="round" />
+            <path d="M7 19 L17 32 L27 19" stroke="#f5d378" stroke-width="3.8" stroke-linecap="round" stroke-linejoin="round" />
+          </svg>
+        </span>
+        <span class="hotspot-badge book-prompt-badge" aria-hidden="true">
+          <span class="badge-icon">📖</span>
+          <span class="badge-title">LLM Injection Triage Eval</span>
+        </span>
+      </button>
+      
+      <button
+        class="hotspot-btn project-hotspot"
+        data-target="secure-messaging"
+        aria-label="Open SecureTalk Messaging project page"
+        data-top="57.0"
+        data-left="17.0"
+        data-width="3.8"
+        data-height="14.2"
+        data-color="#e07a3b"
+      >
+        <span class="book-rune-pulse" aria-hidden="true"></span>
+        <span class="book-pointer-guide" aria-hidden="true">
+          <svg class="book-arrow-svg" width="18" height="24" viewBox="0 0 34 46" fill="none">
+            <path d="M17 6 V28" stroke="#f5d378" stroke-width="3.5" stroke-linecap="round" />
+            <path d="M7 19 L17 32 L27 19" stroke="#f5d378" stroke-width="3.8" stroke-linecap="round" stroke-linejoin="round" />
+          </svg>
+        </span>
+        <span class="hotspot-badge book-prompt-badge" aria-hidden="true">
+          <span class="badge-icon">📖</span>
+          <span class="badge-title">SecureTalk Messaging</span>
+        </span>
+      </button>
+      
+      <button
+        class="hotspot-btn project-hotspot"
+        data-target="portfolio-generator"
+        aria-label="Open Fantasy Forest Portfolio project page"
+        data-top="69.0"
+        data-left="60.5"
+        data-width="6.8"
+        data-height="6.0"
+        data-color="#7b5ea7"
+      >
+        <span class="book-rune-pulse" aria-hidden="true"></span>
+        <span class="book-pointer-guide" aria-hidden="true">
+          <svg class="book-arrow-svg" width="18" height="24" viewBox="0 0 34 46" fill="none">
+            <path d="M17 6 V28" stroke="#f5d378" stroke-width="3.5" stroke-linecap="round" />
+            <path d="M7 19 L17 32 L27 19" stroke="#f5d378" stroke-width="3.8" stroke-linecap="round" stroke-linejoin="round" />
+          </svg>
+        </span>
+        <span class="hotspot-badge book-prompt-badge" aria-hidden="true">
+          <span class="badge-icon">📖</span>
+          <span class="badge-title">Fantasy Forest Portfolio</span>
+        </span>
+      </button>
       
 
       <!-- Ambient Floating Fireflies -->
@@ -758,313 +853,392 @@
   </aside>
   
 
-  <!-- Project Panels (Grimoire Two-Page Spread) -->
-  
+  <!-- Project Flip-Book Panel (Left Page: Video • Right Page: Details • Arrows flip projects) -->
   <aside
     class="panel project-panel open-book-panel"
-    id="panel-cs50p"
+    id="panel-projects"
     role="dialog"
     aria-modal="true"
-    aria-label="CS50P Portfolio project details"
+    aria-label="Featured projects flip book"
     aria-hidden="true"
     tabindex="-1"
   >
     <div class="open-book-wrap">
-      <button class="panel-close book-close-btn" aria-label="Close CS50P Portfolio book">&times;</button>
+      <button class="panel-close book-close-btn" aria-label="Close Projects book">&times;</button>
 
-      <div class="open-book-spread">
-        <!-- ── LEFT PAGE: Project Overview & Links ── -->
-        <article class="open-book-page open-book-left" aria-label="CS50P Portfolio Overview">
-          <div class="page-corner-ornament top-left" aria-hidden="true"></div>
-          <div class="book-page-pretitle" aria-hidden="true">Folio • Featured Project</div>
-          <h2 class="book-hero-name">CS50P Portfolio</h2>
-          
-          <div class="book-subhead-strip" role="doc-subtitle">
-            <span class="subhead-segment">Fantasy Forest Portfolio Generator</span>
-          </div>
-          
+      <!-- Page-turn arrows: flip to the previous / next project spread -->
+      <button class="book-flip-btn flip-prev" data-flip="prev" aria-label="Flip to previous project page">&#8592;</button>
+      <button class="book-flip-btn flip-next" data-flip="next" aria-label="Flip to next project page">&#8594;</button>
 
-          <div class="tech-tags" aria-label="Technologies used" style="margin-bottom: 0.9rem;">
+      <!-- Folio counter (e.g. "Folio 1 / 4") -->
+      <div class="project-flip-counter" id="projectFlipCounter" aria-live="polite">Folio 1 / 4</div>
+
+      <div class="open-book-spread project-flip-stage">
+        
+        <div
+          class="project-spread is-current"
+          data-project-id="health-agent"
+          data-project-title="Health Dependency Agent"
+          role="group"
+          aria-label="Health Dependency Agent project spread"
+        >
+          <!-- ── LEFT PAGE: Project Demo Video ── -->
+          <article class="open-book-page open-book-left project-video-page" aria-label="Health Dependency Agent demo video">
+            <div class="page-corner-ornament top-left" aria-hidden="true"></div>
+            <div class="book-page-pretitle" aria-hidden="true">Folio • Project Demo Reel</div>
+            <h2 class="book-hero-name">Health Dependency Agent</h2>
             
-            <span class="tech-tag">Python</span>
+            <div class="book-subhead-strip" role="doc-subtitle">
+              <span class="subhead-segment">AI Dependency Health-Scoring Platform</span>
+            </div>
             
-            <span class="tech-tag">Jinja2</span>
-            
-            <span class="tech-tag">CSS</span>
-            
-            <span class="tech-tag">JS</span>
-            
-          </div>
 
-          <p class="book-bio-lead" style="font-size: 0.92rem; line-height: 1.55; margin-bottom: 1rem;">
-            A fantasy forest portfolio generated entirely from Python data. Clicking the ancient wooden door leads to a cozy library in the woods where each bookshelf reveals a skill category and the books on the desk open projects.
-          </p>
-
-          <div class="book-action-buttons">
-            
-            
-          </div>
-
-          <div class="page-footer-num" aria-hidden="true">Folio 01</div>
-        </article>
-
-        <!-- ── RIGHT PAGE: Technical Architecture & Standards ── -->
-        <article class="open-book-page open-book-right" aria-label="Architecture & Specifications">
-          <div class="page-corner-ornament top-right" aria-hidden="true"></div>
-          <div class="folio-heading">
-            <span class="folio-chapter">// Technical Standards</span>
-            <h3 class="folio-title">System Architecture</h3>
-          </div>
-
-          <div class="book-competencies-card">
-            <h4 class="competencies-title">Engineering Highlights</h4>
-            <ul class="competencies-list">
-              <li><span class="comp-bullet">✦</span> <strong>Modular Model-View Design:</strong> Fully decouple business data in <code>skills.json</code> from presentation templates.</li>
-              <li><span class="comp-bullet">✦</span> <strong>Automated Test Coverage:</strong> 100% test passage verified with <code>pytest</code>, ensuring zero regressions across builds.</li>
-              <li><span class="comp-bullet">✦</span> <strong>Interactive 3D Stage:</strong> Authentic book interaction, hotspot mapping, and responsive grimoire styling.</li>
-              <li><span class="comp-bullet">✦</span> <strong>High Reliability:</strong> Clean error handling, regular expression parsing, and static generation pipeline.</li>
-            </ul>
-          </div>
-
-          <!-- Project switcher if multiple projects -->
-          
-          <div style="margin-top: 1rem;">
-            <div class="book-page-pretitle" style="margin-bottom: 0.35rem;">Other Works</div>
-            <div class="project-tabs" aria-label="Switch project" style="margin-bottom: 0;">
+            <div class="project-video-frame">
               
-              <button
-                class="project-tab-btn active"
-                data-switch-to="cs50p"
+              <video
+                class="project-video-player"
+                controls
+                preload="metadata"
+                poster="static/images/projects/health-agent.png"
               >
-                CS50P Portfolio
-              </button>
-              
-              <button
-                class="project-tab-btn "
-                data-switch-to="project2"
-              >
-                Hearth &amp; Lore
-              </button>
-              
-              <button
-                class="project-tab-btn "
-                data-switch-to="project3"
-              >
-                Swan Lake Lakehouse
-              </button>
+                <source src="static/videos/health-agent.mp4" type="video/mp4" />
+                Your browser does not support embedded video.
+              </video>
               
             </div>
-          </div>
-          
 
-          <div class="page-footer-num" aria-hidden="true">Folio 02</div>
-        </article>
+            <div class="tech-tags project-tech-tags" aria-label="Technologies used">
+              
+              <span class="tech-tag">Node.js</span>
+              
+              <span class="tech-tag">Express</span>
+              
+              <span class="tech-tag">React</span>
+              
+              <span class="tech-tag">MongoDB</span>
+              
+              <span class="tech-tag">Docker</span>
+              
+              <span class="tech-tag">Python</span>
+              
+            </div>
+
+            <div class="page-footer-num" aria-hidden="true">Page 01</div>
+          </article>
+
+          <!-- ── RIGHT PAGE: Project Details ── -->
+          <article class="open-book-page open-book-right project-details-page" aria-label="Health Dependency Agent details">
+            <div class="page-corner-ornament top-right" aria-hidden="true"></div>
+            <div class="folio-heading">
+              <span class="folio-chapter">// Project 1 of 4</span>
+              <h3 class="folio-title">Health Dependency Agent</h3>
+            </div>
+
+            <p class="book-bio-lead project-desc">
+              Full-stack platform that ingests package.json / requirements.txt uploads, queries the NPM registry and OSV vulnerability database in real time, and computes a 0-100 health score with Low/Medium/High risk levels for every dependency, exportable as CSV reports.
+            </p>
+
+            <div class="book-competencies-card">
+              <h4 class="competencies-title">Engineering Highlights</h4>
+              <ul class="competencies-list project-highlights">
+                
+                <li><span class="comp-bullet">✦</span> <span>Real-time vulnerability analysis against the OSV database and NPM registry</span></li>
+                
+                <li><span class="comp-bullet">✦</span> <span>Health-score engine: max(0, 100 - vulns x 12 - outdated x 8) with risk banding</span></li>
+                
+                <li><span class="comp-bullet">✦</span> <span>Supervisor multi-agent architecture (SupervisorAgent_Main.py) coordinating worker agents</span></li>
+                
+                <li><span class="comp-bullet">✦</span> <span>Jest + Supertest end-to-end backend tests hitting live registry APIs</span></li>
+                
+                <li><span class="comp-bullet">✦</span> <span>Dockerized deployment with CSV dependency-report export</span></li>
+                
+              </ul>
+            </div>
+
+            <div class="book-action-buttons">
+              
+              <a href="https://github.com/ArwaAhmed123456/HealthDependencyAgent" class="book-cta-btn primary" target="_blank" rel="noopener noreferrer">
+                <span>GitHub Repository</span> <span class="cta-arrow">&#8594;</span>
+              </a>
+              
+              
+            </div>
+
+            <div class="project-flip-hint" aria-hidden="true">Use the golden arrows to turn to the next project &#8594;</div>
+
+            <div class="page-footer-num" aria-hidden="true">Page 05</div>
+          </article>
+        </div>
+        
+        <div
+          class="project-spread "
+          data-project-id="llm-eval"
+          data-project-title="LLM Injection Triage Eval"
+          role="group"
+          aria-label="LLM Injection Triage Eval project spread"
+        >
+          <!-- ── LEFT PAGE: Project Demo Video ── -->
+          <article class="open-book-page open-book-left project-video-page" aria-label="LLM Injection Triage Eval demo video">
+            <div class="page-corner-ornament top-left" aria-hidden="true"></div>
+            <div class="book-page-pretitle" aria-hidden="true">Folio • Project Demo Reel</div>
+            <h2 class="book-hero-name">LLM Injection Triage Eval</h2>
+            
+            <div class="book-subhead-strip" role="doc-subtitle">
+              <span class="subhead-segment">Prompt-Injection Defense Benchmark (SOC)</span>
+            </div>
+            
+
+            <div class="project-video-frame">
+              
+                
+                <div class="project-poster-empty" aria-hidden="true">✦</div>
+                
+                <div class="project-video-soon">Demo video for this project is being recorded — the full walkthrough lives in the repository README.</div>
+              
+            </div>
+
+            <div class="tech-tags project-tech-tags" aria-label="Technologies used">
+              
+              <span class="tech-tag">Python</span>
+              
+              <span class="tech-tag">LLM Evals</span>
+              
+              <span class="tech-tag">Groq API</span>
+              
+              <span class="tech-tag">Security Testing</span>
+              
+            </div>
+
+            <div class="page-footer-num" aria-hidden="true">Page 02</div>
+          </article>
+
+          <!-- ── RIGHT PAGE: Project Details ── -->
+          <article class="open-book-page open-book-right project-details-page" aria-label="LLM Injection Triage Eval details">
+            <div class="page-corner-ornament top-right" aria-hidden="true"></div>
+            <div class="folio-heading">
+              <span class="folio-chapter">// Project 2 of 4</span>
+              <h3 class="folio-title">LLM Injection Triage Eval</h3>
+            </div>
+
+            <p class="book-bio-lead project-desc">
+              A reproducible 100-case evaluation of prompt-injection defenses on a SOC triage assistant. Six attack styles (direct override, log-field, HTML-comment, authority, obfuscated delimiter, runbook) are launched against four defense setups, scored with attack success rate, seen/unseen generalization, and false-refusal metrics, all reported with Wilson 95% confidence intervals.
+            </p>
+
+            <div class="book-competencies-card">
+              <h4 class="competencies-title">Engineering Highlights</h4>
+              <ul class="competencies-list project-highlights">
+                
+                <li><span class="comp-bullet">✦</span> <span>60 injected + 40 hard-benign cases with seen/unseen style split for generalization testing</span></li>
+                
+                <li><span class="comp-bullet">✦</span> <span>Four defenses compared: baseline, constitutional rules, XML data marking, layered defense</span></li>
+                
+                <li><span class="comp-bullet">✦</span> <span>Strict vs human-reviewed ASR scoring with canary-string leak detection</span></li>
+                
+                <li><span class="comp-bullet">✦</span> <span>Adaptive constitution loop that rewrites its own rules from observed failures</span></li>
+                
+                <li><span class="comp-bullet">✦</span> <span>Full per-defense raw outputs and metrics committed for reproducibility</span></li>
+                
+              </ul>
+            </div>
+
+            <div class="book-action-buttons">
+              
+              <a href="https://github.com/ArwaAhmed123456/llm-injection-triage-eval" class="book-cta-btn primary" target="_blank" rel="noopener noreferrer">
+                <span>GitHub Repository</span> <span class="cta-arrow">&#8594;</span>
+              </a>
+              
+              
+            </div>
+
+            <div class="project-flip-hint" aria-hidden="true">Use the golden arrows to turn to the next project &#8594;</div>
+
+            <div class="page-footer-num" aria-hidden="true">Page 06</div>
+          </article>
+        </div>
+        
+        <div
+          class="project-spread "
+          data-project-id="secure-messaging"
+          data-project-title="SecureTalk Messaging"
+          role="group"
+          aria-label="SecureTalk Messaging project spread"
+        >
+          <!-- ── LEFT PAGE: Project Demo Video ── -->
+          <article class="open-book-page open-book-left project-video-page" aria-label="SecureTalk Messaging demo video">
+            <div class="page-corner-ornament top-left" aria-hidden="true"></div>
+            <div class="book-page-pretitle" aria-hidden="true">Folio • Project Demo Reel</div>
+            <h2 class="book-hero-name">SecureTalk Messaging</h2>
+            
+            <div class="book-subhead-strip" role="doc-subtitle">
+              <span class="subhead-segment">2FA + End-to-End Encryption Web App</span>
+            </div>
+            
+
+            <div class="project-video-frame">
+              
+                
+                <div class="project-poster-empty" aria-hidden="true">✦</div>
+                
+                <div class="project-video-soon">Demo video for this project is being recorded — the full walkthrough lives in the repository README.</div>
+              
+            </div>
+
+            <div class="tech-tags project-tech-tags" aria-label="Technologies used">
+              
+              <span class="tech-tag">React</span>
+              
+              <span class="tech-tag">Node.js</span>
+              
+              <span class="tech-tag">Express</span>
+              
+              <span class="tech-tag">MongoDB</span>
+              
+              <span class="tech-tag">RSA-2048</span>
+              
+              <span class="tech-tag">JWT</span>
+              
+              <span class="tech-tag">Docker</span>
+              
+            </div>
+
+            <div class="page-footer-num" aria-hidden="true">Page 03</div>
+          </article>
+
+          <!-- ── RIGHT PAGE: Project Details ── -->
+          <article class="open-book-page open-book-right project-details-page" aria-label="SecureTalk Messaging details">
+            <div class="page-corner-ornament top-right" aria-hidden="true"></div>
+            <div class="folio-heading">
+              <span class="folio-chapter">// Project 3 of 4</span>
+              <h3 class="folio-title">SecureTalk Messaging</h3>
+            </div>
+
+            <p class="book-bio-lead project-desc">
+              Full-stack secure messaging application with email-based two-factor authentication (6-digit, 10-minute expiry), client-side RSA-2048 key-pair generation, JWT session tokens, and middleware-enforced replay-attack protection on every authenticated request.
+            </p>
+
+            <div class="book-competencies-card">
+              <h4 class="competencies-title">Engineering Highlights</h4>
+              <ul class="competencies-list project-highlights">
+                
+                <li><span class="comp-bullet">✦</span> <span>Email-based 2FA with expiring codes and temporary 2FA tokens</span></li>
+                
+                <li><span class="comp-bullet">✦</span> <span>Client-side RSA-2048 key generation with auditable key logging</span></li>
+                
+                <li><span class="comp-bullet">✦</span> <span>Replay-protection middleware rejecting duplicated request signatures</span></li>
+                
+                <li><span class="comp-bullet">✦</span> <span>Security audit models and CORS-hardened API surface</span></li>
+                
+                <li><span class="comp-bullet">✦</span> <span>One-click Render deployment plus Docker and Vercel configs</span></li>
+                
+              </ul>
+            </div>
+
+            <div class="book-action-buttons">
+              
+              <a href="https://github.com/ArwaAhmed123456/Messaging-Web_Info-SEC" class="book-cta-btn primary" target="_blank" rel="noopener noreferrer">
+                <span>GitHub Repository</span> <span class="cta-arrow">&#8594;</span>
+              </a>
+              
+              
+            </div>
+
+            <div class="project-flip-hint" aria-hidden="true">Use the golden arrows to turn to the next project &#8594;</div>
+
+            <div class="page-footer-num" aria-hidden="true">Page 07</div>
+          </article>
+        </div>
+        
+        <div
+          class="project-spread "
+          data-project-id="portfolio-generator"
+          data-project-title="Fantasy Forest Portfolio"
+          role="group"
+          aria-label="Fantasy Forest Portfolio project spread"
+        >
+          <!-- ── LEFT PAGE: Project Demo Video ── -->
+          <article class="open-book-page open-book-left project-video-page" aria-label="Fantasy Forest Portfolio demo video">
+            <div class="page-corner-ornament top-left" aria-hidden="true"></div>
+            <div class="book-page-pretitle" aria-hidden="true">Folio • Project Demo Reel</div>
+            <h2 class="book-hero-name">Fantasy Forest Portfolio</h2>
+            
+            <div class="book-subhead-strip" role="doc-subtitle">
+              <span class="subhead-segment">Python Static-Site Portfolio Generator (CS50P)</span>
+            </div>
+            
+
+            <div class="project-video-frame">
+              
+                
+                <img src="static/images/projects/portfolio-generator.jpg" alt="Fantasy Forest Portfolio preview" class="project-poster-img" loading="lazy" />
+                
+                <div class="project-video-soon">Demo video for this project is being recorded — the full walkthrough lives in the repository README.</div>
+              
+            </div>
+
+            <div class="tech-tags project-tech-tags" aria-label="Technologies used">
+              
+              <span class="tech-tag">Python</span>
+              
+              <span class="tech-tag">Jinja2</span>
+              
+              <span class="tech-tag">pytest</span>
+              
+              <span class="tech-tag">CSS 3D</span>
+              
+              <span class="tech-tag">Accessibility</span>
+              
+            </div>
+
+            <div class="page-footer-num" aria-hidden="true">Page 04</div>
+          </article>
+
+          <!-- ── RIGHT PAGE: Project Details ── -->
+          <article class="open-book-page open-book-right project-details-page" aria-label="Fantasy Forest Portfolio details">
+            <div class="page-corner-ornament top-right" aria-hidden="true"></div>
+            <div class="folio-heading">
+              <span class="folio-chapter">// Project 4 of 4</span>
+              <h3 class="folio-title">Fantasy Forest Portfolio</h3>
+            </div>
+
+            <p class="book-bio-lead project-desc">
+              A Python-powered static website builder that compiles this very portfolio from a single validated skills.json data source: schema-checked data, Jinja2 template rendering, hotspot compilation, asset syncing, and an optional --serve preview server, all covered by a pytest suite.
+            </p>
+
+            <div class="book-competencies-card">
+              <h4 class="competencies-title">Engineering Highlights</h4>
+              <ul class="competencies-list project-highlights">
+                
+                <li><span class="comp-bullet">✦</span> <span>Fail-fast schema validation with hotspot coordinate boundary checks</span></li>
+                
+                <li><span class="comp-bullet">✦</span> <span>Compiled 100% static output deployable free on GitHub Pages</span></li>
+                
+                <li><span class="comp-bullet">✦</span> <span>Hardware-accelerated CSS 3D door transition under 50KB of CSS/JS</span></li>
+                
+                <li><span class="comp-bullet">✦</span> <span>Accessibility-first: skip links, focus trapping, prefers-reduced-motion</span></li>
+                
+                <li><span class="comp-bullet">✦</span> <span>pytest suite covering happy paths and exception cases</span></li>
+                
+              </ul>
+            </div>
+
+            <div class="book-action-buttons">
+              
+              <a href="https://github.com/ArwaAhmed-IJA/fantasy-forest-portfolio" class="book-cta-btn primary" target="_blank" rel="noopener noreferrer">
+                <span>GitHub Repository</span> <span class="cta-arrow">&#8594;</span>
+              </a>
+              
+              
+            </div>
+
+            <div class="project-flip-hint" aria-hidden="true">Use the golden arrows to turn to the next project &#8594;</div>
+
+            <div class="page-footer-num" aria-hidden="true">Page 08</div>
+          </article>
+        </div>
+        
       </div><!-- /.open-book-spread -->
     </div><!-- /.open-book-wrap -->
   </aside>
-  
-  <aside
-    class="panel project-panel open-book-panel"
-    id="panel-project2"
-    role="dialog"
-    aria-modal="true"
-    aria-label="Hearth &amp; Lore project details"
-    aria-hidden="true"
-    tabindex="-1"
-  >
-    <div class="open-book-wrap">
-      <button class="panel-close book-close-btn" aria-label="Close Hearth &amp; Lore book">&times;</button>
-
-      <div class="open-book-spread">
-        <!-- ── LEFT PAGE: Project Overview & Links ── -->
-        <article class="open-book-page open-book-left" aria-label="Hearth &amp; Lore Overview">
-          <div class="page-corner-ornament top-left" aria-hidden="true"></div>
-          <div class="book-page-pretitle" aria-hidden="true">Folio • Featured Project</div>
-          <h2 class="book-hero-name">Hearth &amp; Lore</h2>
-          
-          <div class="book-subhead-strip" role="doc-subtitle">
-            <span class="subhead-segment">Fireplace Study Project</span>
-          </div>
-          
-
-          <div class="tech-tags" aria-label="Technologies used" style="margin-bottom: 0.9rem;">
-            
-            <span class="tech-tag">Python</span>
-            
-            <span class="tech-tag">Flask</span>
-            
-            <span class="tech-tag">SQLite</span>
-            
-          </div>
-
-          <p class="book-bio-lead" style="font-size: 0.92rem; line-height: 1.55; margin-bottom: 1rem;">
-            An interactive cozy fireplace archive for storing stories, notes, and research. Built with clean Python backend logic and SQLite persistence.
-          </p>
-
-          <div class="book-action-buttons">
-            
-            
-          </div>
-
-          <div class="page-footer-num" aria-hidden="true">Folio 01</div>
-        </article>
-
-        <!-- ── RIGHT PAGE: Technical Architecture & Standards ── -->
-        <article class="open-book-page open-book-right" aria-label="Architecture & Specifications">
-          <div class="page-corner-ornament top-right" aria-hidden="true"></div>
-          <div class="folio-heading">
-            <span class="folio-chapter">// Technical Standards</span>
-            <h3 class="folio-title">System Architecture</h3>
-          </div>
-
-          <div class="book-competencies-card">
-            <h4 class="competencies-title">Engineering Highlights</h4>
-            <ul class="competencies-list">
-              <li><span class="comp-bullet">✦</span> <strong>Modular Model-View Design:</strong> Fully decouple business data in <code>skills.json</code> from presentation templates.</li>
-              <li><span class="comp-bullet">✦</span> <strong>Automated Test Coverage:</strong> 100% test passage verified with <code>pytest</code>, ensuring zero regressions across builds.</li>
-              <li><span class="comp-bullet">✦</span> <strong>Interactive 3D Stage:</strong> Authentic book interaction, hotspot mapping, and responsive grimoire styling.</li>
-              <li><span class="comp-bullet">✦</span> <strong>High Reliability:</strong> Clean error handling, regular expression parsing, and static generation pipeline.</li>
-            </ul>
-          </div>
-
-          <!-- Project switcher if multiple projects -->
-          
-          <div style="margin-top: 1rem;">
-            <div class="book-page-pretitle" style="margin-bottom: 0.35rem;">Other Works</div>
-            <div class="project-tabs" aria-label="Switch project" style="margin-bottom: 0;">
-              
-              <button
-                class="project-tab-btn "
-                data-switch-to="cs50p"
-              >
-                CS50P Portfolio
-              </button>
-              
-              <button
-                class="project-tab-btn active"
-                data-switch-to="project2"
-              >
-                Hearth &amp; Lore
-              </button>
-              
-              <button
-                class="project-tab-btn "
-                data-switch-to="project3"
-              >
-                Swan Lake Lakehouse
-              </button>
-              
-            </div>
-          </div>
-          
-
-          <div class="page-footer-num" aria-hidden="true">Folio 02</div>
-        </article>
-      </div><!-- /.open-book-spread -->
-    </div><!-- /.open-book-wrap -->
-  </aside>
-  
-  <aside
-    class="panel project-panel open-book-panel"
-    id="panel-project3"
-    role="dialog"
-    aria-modal="true"
-    aria-label="Swan Lake Lakehouse project details"
-    aria-hidden="true"
-    tabindex="-1"
-  >
-    <div class="open-book-wrap">
-      <button class="panel-close book-close-btn" aria-label="Close Swan Lake Lakehouse book">&times;</button>
-
-      <div class="open-book-spread">
-        <!-- ── LEFT PAGE: Project Overview & Links ── -->
-        <article class="open-book-page open-book-left" aria-label="Swan Lake Lakehouse Overview">
-          <div class="page-corner-ornament top-left" aria-hidden="true"></div>
-          <div class="book-page-pretitle" aria-hidden="true">Folio • Featured Project</div>
-          <h2 class="book-hero-name">Swan Lake Lakehouse</h2>
-          
-          <div class="book-subhead-strip" role="doc-subtitle">
-            <span class="subhead-segment">Data Pipeline &amp; Analytics</span>
-          </div>
-          
-
-          <div class="tech-tags" aria-label="Technologies used" style="margin-bottom: 0.9rem;">
-            
-            <span class="tech-tag">Python</span>
-            
-            <span class="tech-tag">Pandas</span>
-            
-            <span class="tech-tag">SQL</span>
-            
-          </div>
-
-          <p class="book-bio-lead" style="font-size: 0.92rem; line-height: 1.55; margin-bottom: 1rem;">
-            A tranquil data lakehouse pipeline processing environmental sensor metrics and water quality telemetry, visualized with clean interactive dashboards.
-          </p>
-
-          <div class="book-action-buttons">
-            
-            
-          </div>
-
-          <div class="page-footer-num" aria-hidden="true">Folio 01</div>
-        </article>
-
-        <!-- ── RIGHT PAGE: Technical Architecture & Standards ── -->
-        <article class="open-book-page open-book-right" aria-label="Architecture & Specifications">
-          <div class="page-corner-ornament top-right" aria-hidden="true"></div>
-          <div class="folio-heading">
-            <span class="folio-chapter">// Technical Standards</span>
-            <h3 class="folio-title">System Architecture</h3>
-          </div>
-
-          <div class="book-competencies-card">
-            <h4 class="competencies-title">Engineering Highlights</h4>
-            <ul class="competencies-list">
-              <li><span class="comp-bullet">✦</span> <strong>Modular Model-View Design:</strong> Fully decouple business data in <code>skills.json</code> from presentation templates.</li>
-              <li><span class="comp-bullet">✦</span> <strong>Automated Test Coverage:</strong> 100% test passage verified with <code>pytest</code>, ensuring zero regressions across builds.</li>
-              <li><span class="comp-bullet">✦</span> <strong>Interactive 3D Stage:</strong> Authentic book interaction, hotspot mapping, and responsive grimoire styling.</li>
-              <li><span class="comp-bullet">✦</span> <strong>High Reliability:</strong> Clean error handling, regular expression parsing, and static generation pipeline.</li>
-            </ul>
-          </div>
-
-          <!-- Project switcher if multiple projects -->
-          
-          <div style="margin-top: 1rem;">
-            <div class="book-page-pretitle" style="margin-bottom: 0.35rem;">Other Works</div>
-            <div class="project-tabs" aria-label="Switch project" style="margin-bottom: 0;">
-              
-              <button
-                class="project-tab-btn "
-                data-switch-to="cs50p"
-              >
-                CS50P Portfolio
-              </button>
-              
-              <button
-                class="project-tab-btn "
-                data-switch-to="project2"
-              >
-                Hearth &amp; Lore
-              </button>
-              
-              <button
-                class="project-tab-btn active"
-                data-switch-to="project3"
-              >
-                Swan Lake Lakehouse
-              </button>
-              
-            </div>
-          </div>
-          
-
-          <div class="page-footer-num" aria-hidden="true">Folio 02</div>
-        </article>
-      </div><!-- /.open-book-spread -->
-    </div><!-- /.open-book-wrap -->
-  </aside>
-  
 
   <!-- About Me Panel (Magical Open Book Spread) -->
   <aside
@@ -1113,7 +1287,7 @@
 
           <!-- Primary Actions (Matching user screenshot) -->
           <div class="book-action-buttons">
-            <button class="book-cta-btn primary" data-switch-to="cs50p" aria-label="View Projects">
+            <button class="book-cta-btn primary" data-switch-to="projects" aria-label="View Projects">
               <span>View Projects</span>
               <span class="cta-arrow">&#8594;</span>
             </button>
@@ -1496,33 +1670,47 @@
             <span class="subhead-segment">AWS Cloud &amp; Applied Systems</span>
           </div>
 
-          <div class="cert-resume-compact">
-            <a href="static/docs/Arwa_Ahmed_Resume.pdf" download="Arwa_Ahmed_Resume.pdf" class="book-cta-btn primary" target="_blank" rel="noopener noreferrer" aria-label="Download Full Resume PDF">
-              <span>Download Official CV ↓</span>
+          <div class="cert-resume-compact" style="margin-bottom:0.9rem;">
+            <a href="certifications.html" class="book-cta-btn primary" aria-label="View Full Certifications Gallery">
+              <span>View All Badges ↗</span>
             </a>
           </div>
 
-          <!-- Original Logo Badges with Direct Link Only -->
+          <!-- Real Badge PNGs — Left page: Quest CP + Academy Webapp -->
           <div class="cert-logos-container" aria-label="Accredited Certificates">
-            <a href="https://www.credly.com/users/arwa-ahmed" target="_blank" rel="noopener noreferrer" class="cert-logo-link" title="AWS Certified Cloud Practitioner — Click to verify on Credly">
+
+            <a href="https://www.credly.com/badges/758be073-8edc-4761-a6eb-3c96dbf01c6f/public_url"
+               target="_blank" rel="noopener noreferrer"
+               class="cert-logo-link"
+               title="AWS Cloud Quest: Cloud Practitioner — Verify on Credly">
               <div class="cert-logo-frame">
-                <img src="static/images/badges/aws_certified_cp.svg" alt="AWS Certified Cloud Practitioner Logo" class="cert-logo-img" loading="lazy" />
+                <img src="static/images/badges/badge_quest_cp_crop.png"
+                     alt="AWS Cloud Quest: Cloud Practitioner badge"
+                     class="cert-logo-img" loading="lazy" />
               </div>
               <div class="cert-logo-meta">
-                <h4 class="cert-logo-name">AWS Certified Cloud Practitioner</h4>
-                <span class="cert-logo-link-text">Verify Credly ↗</span>
+                <h4 class="cert-logo-name">Cloud Practitioner</h4>
+                <span class="cert-logo-issuer">Cloud Quest</span>
+                <span class="cert-logo-link-text">Verify on Credly ↗</span>
               </div>
             </a>
 
-            <a href="https://www.credly.com" target="_blank" rel="noopener noreferrer" class="cert-logo-link" title="AWS Academy: Cloud Web Application Builder — Click to verify">
+            <a href="https://www.credly.com/badges/83c791f3-e950-48ca-9612-0875bcd3d9fc/public_url"
+               target="_blank" rel="noopener noreferrer"
+               class="cert-logo-link"
+               title="AWS Academy: Cloud Web Application Builder — Verify on Credly">
               <div class="cert-logo-frame">
-                <img src="static/images/badges/aws_academy_webapp.svg" alt="AWS Academy Cloud Web App Builder Logo" class="cert-logo-img" loading="lazy" />
+                <img src="static/images/badges/badge_academy_webapp_crop.png"
+                     alt="AWS Academy: Cloud Web Application Builder badge"
+                     class="cert-logo-img" loading="lazy" />
               </div>
               <div class="cert-logo-meta">
                 <h4 class="cert-logo-name">Cloud Web App Builder</h4>
-                <span class="cert-logo-link-text">AWS Academy ↗</span>
+                <span class="cert-logo-issuer">AWS Academy</span>
+                <span class="cert-logo-link-text">Verify on Credly ↗</span>
               </div>
             </a>
+
           </div>
 
           <div class="page-footer-num" aria-hidden="true">Folio 01</div>
@@ -1536,37 +1724,73 @@
             <h3 class="folio-title">Cloud Quests &amp; Badges</h3>
           </div>
 
-          <!-- Original Logo Badges with Direct Link Only -->
+          <!-- Real Badge PNGs — Right page: Foundations + GenAI -->
           <div class="cert-logos-container" aria-label="Cloud Quests and Badges">
-            <a href="https://www.credly.com" target="_blank" rel="noopener noreferrer" class="cert-logo-link" title="AWS Cloud Quest: Generative AI Practitioner — Click to verify">
-              <div class="cert-logo-frame">
-                <img src="static/images/badges/aws_quest_genai.svg" alt="AWS Cloud Quest GenAI Logo" class="cert-logo-img" loading="lazy" />
-              </div>
-              <div class="cert-logo-meta">
-                <h4 class="cert-logo-name">Generative AI Practitioner</h4>
-                <span class="cert-logo-link-text">Quest Badge ↗</span>
-              </div>
-            </a>
 
-            <a href="https://www.credly.com" target="_blank" rel="noopener noreferrer" class="cert-logo-link" title="AWS Academy Graduate: Cloud Foundations — Click to verify">
+            <a href="https://www.credly.com/badges/a231cae5-ac36-4fdf-8f6e-cb44ebdf2c25/public_url"
+               target="_blank" rel="noopener noreferrer"
+               class="cert-logo-link"
+               title="AWS Academy: Cloud Foundations — Verify on Credly">
               <div class="cert-logo-frame">
-                <img src="static/images/badges/aws_academy_foundations.svg" alt="AWS Academy Cloud Foundations Logo" class="cert-logo-img" loading="lazy" />
+                <img src="static/images/badges/badge_academy_foundations_crop.png"
+                     alt="AWS Academy: Cloud Foundations badge"
+                     class="cert-logo-img" loading="lazy" />
               </div>
               <div class="cert-logo-meta">
                 <h4 class="cert-logo-name">Cloud Foundations</h4>
-                <span class="cert-logo-link-text">AWS Academy ↗</span>
+                <span class="cert-logo-issuer">AWS Academy</span>
+                <span class="cert-logo-link-text">Verify on Credly ↗</span>
               </div>
             </a>
 
-            <a href="https://www.credly.com" target="_blank" rel="noopener noreferrer" class="cert-logo-link" title="AWS Cloud Quest: Cloud Practitioner — Click to verify">
+            <a href="https://www.credly.com/badges/6f986407-a831-4030-9885-1bc42e352f0f/public_url"
+               target="_blank" rel="noopener noreferrer"
+               class="cert-logo-link"
+               title="AWS Cloud Quest: Generative AI Practitioner — Verify on Credly">
               <div class="cert-logo-frame">
-                <img src="static/images/badges/aws_quest_cp.svg" alt="AWS Cloud Quest Practitioner Logo" class="cert-logo-img" loading="lazy" />
+                <img src="static/images/badges/badge_quest_genai_crop.png"
+                     alt="AWS Cloud Quest: Generative AI Practitioner badge"
+                     class="cert-logo-img" loading="lazy" />
               </div>
               <div class="cert-logo-meta">
-                <h4 class="cert-logo-name">Cloud Practitioner</h4>
-                <span class="cert-logo-link-text">Quest Badge ↗</span>
+                <h4 class="cert-logo-name">Generative AI Practitioner</h4>
+                <span class="cert-logo-issuer">Cloud Quest</span>
+                <span class="cert-logo-link-text">Verify on Credly ↗</span>
               </div>
             </a>
+
+            <a href="https://www.credly.com/badges/488b036e-33b0-4c97-a628-478dfff681f0/public_url"
+               target="_blank" rel="noopener noreferrer"
+               class="cert-logo-link"
+               title="ISC2 Candidate — Verify on Credly">
+              <div class="cert-logo-frame">
+                <img src="static/images/badges/badge_isc2_candidate.png"
+                     alt="ISC2 Candidate badge"
+                     class="cert-logo-img" loading="lazy" />
+              </div>
+              <div class="cert-logo-meta">
+                <h4 class="cert-logo-name">ISC2 Candidate</h4>
+                <span class="cert-logo-issuer">ISC2</span>
+                <span class="cert-logo-link-text">Verify on Credly ↗</span>
+              </div>
+            </a>
+
+            <a href="https://www.credly.com/badges/b5276b96-72d2-45f0-84d4-37a1a4fbcaee/public_url"
+               target="_blank" rel="noopener noreferrer"
+               class="cert-logo-link"
+               title="Microsoft AI Skills Fest 2026 — Verify on Credly">
+              <div class="cert-logo-frame">
+                <img src="static/images/badges/badge_ms_aiskillsfest.png"
+                     alt="Microsoft AI Skills Fest 2026 badge"
+                     class="cert-logo-img" loading="lazy" />
+              </div>
+              <div class="cert-logo-meta">
+                <h4 class="cert-logo-name">AI Skills Fest 2026</h4>
+                <span class="cert-logo-issuer">Microsoft</span>
+                <span class="cert-logo-link-text">Verify on Credly ↗</span>
+              </div>
+            </a>
+
           </div>
 
           <div class="page-footer-num" aria-hidden="true">Folio 02</div>

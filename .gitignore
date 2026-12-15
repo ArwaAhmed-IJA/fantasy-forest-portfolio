@@ -14,3 +14,6 @@ __pycache__/
 # Scratch & temporary development files
 scratch/
 *.tmp
+
+# Large demo videos — compress and host externally (GitHub blocks files >100MB)
+*.mp4

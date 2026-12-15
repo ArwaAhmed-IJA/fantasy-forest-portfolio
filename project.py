@@ -338,17 +338,30 @@ def main() -> None:
         OUTPUT_DIR / "library.html",
     )
 
-    # 5. Copy static assets
+    # 5. Render certifications page
+    print("Rendering certifications page…")
+    render_page(
+        "certifications.html",
+        {
+            "owner": data["owner"],
+            "certificates": data.get("certificates", []),
+            "page": "certifications",
+        },
+        OUTPUT_DIR / "certifications.html",
+    )
+
+    # 6. Copy static assets
     print("Copying static assets…")
     _copy_static()
 
-    # 6. Mirror generated HTML & ensure .nojekyll for GitHub Pages root/output deployment
+    # 7. Mirror generated HTML & ensure .nojekyll for GitHub Pages root/output deployment
     shutil.copy2(OUTPUT_DIR / "index.html", ROOT / "index.html")
     shutil.copy2(OUTPUT_DIR / "library.html", ROOT / "library.html")
+    shutil.copy2(OUTPUT_DIR / "certifications.html", ROOT / "certifications.html")
     (OUTPUT_DIR / ".nojekyll").touch(exist_ok=True)
     (ROOT / ".nojekyll").touch(exist_ok=True)
 
-    print(f"\n✅  Site built → {OUTPUT_DIR / 'index.html'} and {ROOT / 'index.html'}")
+    print(f"\n✅  Site built → {OUTPUT_DIR / 'index.html'}, library.html, certifications.html")
 
     # 7. Optional dev server
     if serve:
