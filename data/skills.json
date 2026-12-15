@@ -327,6 +327,40 @@
       }
     },
     {
+      "id": "modernization-pos",
+      "title": "POS System Modernisation",
+      "subtitle": "Legacy Code Forward-Engineering to React + Node.js",
+      "tech": [
+        "React",
+        "Redux Toolkit",
+        "Express",
+        "Node.js",
+        "MongoDB",
+        "Mongoose",
+        "JWT",
+        "Bootstrap"
+      ],
+      "description": "A full forward-engineering exercise: an abandoned Django POS codebase was analysed, then replaced from scratch with a modern React + Redux Toolkit frontend and an Express + MongoDB Atlas backend. The system handles sales, rentals, returns, inventory and reporting, all unified through a custom TransactionProcessor class with five coded business rules.",
+      "highlights": [
+        "TransactionProcessor class unifying Sales, Rentals and Returns in a single transaction pattern with rollback on failure",
+        "Five business rules implemented: tax calculation (BR-01), discount application (BR-02), rental late fees (BR-03), payment validation (BR-04), return policy (BR-05)",
+        "Custom error class hierarchy — InventoryError, PaymentError, SystemError — replacing generic Node.js errors",
+        "12 Express route modules: auth, users, products, categories, suppliers, sales, rentals, returns, transactions, inventory, dashboard, reports",
+        "8 Mongoose models with validation and indexing: Product, Category, Supplier, Sale, StockMovement, User, Rental, Return",
+        "React frontend with Redux Toolkit state management, Bootstrap UI, Axios API layer, DataTable/Pagination common components and a live dashboard page"
+      ],
+      "poster": "static/images/projects/modernization-pos.png",
+      "github_url": "https://github.com/ArwaAhmed123456/Moderization_Of_LegacyCode_Wih_ReactNode",
+      "demo_url": "#",
+      "color": "#854d0e",
+      "hotspot": {
+        "top": 60.5,
+        "left": 55.0,
+        "width": 6.5,
+        "height": 5.6
+      }
+    },
+    {
       "id": "portfolio-generator",
       "title": "Fantasy Forest Portfolio",
       "subtitle": "Python Static-Site Portfolio Generator (CS50P)",
