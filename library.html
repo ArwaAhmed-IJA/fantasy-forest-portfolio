@@ -264,6 +264,29 @@
       
       <button
         class="hotspot-btn project-hotspot"
+        data-target="observant-app"
+        aria-label="Open Observant Guard &amp; Patrol project page"
+        data-top="71.5"
+        data-left="33.0"
+        data-width="6.5"
+        data-height="5.8"
+        data-color="#1B4FBE"
+      >
+        <span class="book-rune-pulse" aria-hidden="true"></span>
+        <span class="book-pointer-guide" aria-hidden="true">
+          <svg class="book-arrow-svg" width="18" height="24" viewBox="0 0 34 46" fill="none">
+            <path d="M17 6 V28" stroke="#f5d378" stroke-width="3.5" stroke-linecap="round" />
+            <path d="M7 19 L17 32 L27 19" stroke="#f5d378" stroke-width="3.8" stroke-linecap="round" stroke-linejoin="round" />
+          </svg>
+        </span>
+        <span class="hotspot-badge book-prompt-badge" aria-hidden="true">
+          <span class="badge-icon">📖</span>
+          <span class="badge-title">Observant Guard &amp; Patrol</span>
+        </span>
+      </button>
+      
+      <button
+        class="hotspot-btn project-hotspot"
         data-target="health-agent"
         aria-label="Open Health Dependency Agent project page"
         data-top="64.2"
@@ -871,12 +894,112 @@
       <button class="book-flip-btn flip-next" data-flip="next" aria-label="Flip to next project page">&#8594;</button>
 
       <!-- Folio counter (e.g. "Folio 1 / 4") -->
-      <div class="project-flip-counter" id="projectFlipCounter" aria-live="polite">Folio 1 / 4</div>
+      <div class="project-flip-counter" id="projectFlipCounter" aria-live="polite">Folio 1 / 5</div>
 
       <div class="open-book-spread project-flip-stage">
         
         <div
           class="project-spread is-current"
+          data-project-id="observant-app"
+          data-project-title="Observant Guard &amp; Patrol"
+          role="group"
+          aria-label="Observant Guard &amp; Patrol project spread"
+        >
+          <!-- ── LEFT PAGE: Project Demo Video ── -->
+          <article class="open-book-page open-book-left project-video-page" aria-label="Observant Guard &amp; Patrol demo video">
+            <div class="page-corner-ornament top-left" aria-hidden="true"></div>
+            <div class="book-page-pretitle" aria-hidden="true">Folio • Project Demo Reel</div>
+            <h2 class="book-hero-name">Observant Guard &amp; Patrol</h2>
+            
+            <div class="book-subhead-strip" role="doc-subtitle">
+              <span class="subhead-segment">Security Operations Platform (Mobile + API + Admin Console)</span>
+            </div>
+            
+
+            <div class="project-video-frame">
+              
+                
+                <img src="static/images/projects/observant-app.png" alt="Observant Guard &amp; Patrol preview" class="project-poster-img" loading="lazy" />
+                
+                <div class="project-video-soon">Demo video for this project is being recorded — the full walkthrough lives in the repository README.</div>
+              
+            </div>
+
+            <div class="tech-tags project-tech-tags" aria-label="Technologies used">
+              
+              <span class="tech-tag">Expo / React Native</span>
+              
+              <span class="tech-tag">Node.js</span>
+              
+              <span class="tech-tag">Express 5</span>
+              
+              <span class="tech-tag">MongoDB Atlas</span>
+              
+              <span class="tech-tag">GridFS</span>
+              
+              <span class="tech-tag">Expo Push</span>
+              
+              <span class="tech-tag">NFC</span>
+              
+              <span class="tech-tag">React 19</span>
+              
+              <span class="tech-tag">Tailwind CSS</span>
+              
+            </div>
+
+            <div class="page-footer-num" aria-hidden="true">Page 01</div>
+          </article>
+
+          <!-- ── RIGHT PAGE: Project Details ── -->
+          <article class="open-book-page open-book-right project-details-page" aria-label="Observant Guard &amp; Patrol details">
+            <div class="page-corner-ornament top-right" aria-hidden="true"></div>
+            <div class="folio-heading">
+              <span class="folio-chapter">// Project 1 of 5</span>
+              <h3 class="folio-title">Observant Guard &amp; Patrol</h3>
+            </div>
+
+            <p class="book-bio-lead project-desc">
+              A complete security-operations suite for guard patrol companies: an Expo cross-platform mobile app for guards (shift book-on/off, hourly check-call timers, geofenced checkpoint patrols, SOS dispatch), an Express 5 + MongoDB Atlas REST API with JWT access/refresh auth and a background scheduler, and a React 19 admin portal for managers with rosters, alerts and compliance reports.
+            </p>
+
+            <div class="book-competencies-card">
+              <h4 class="competencies-title">Engineering Highlights</h4>
+              <ul class="competencies-list project-highlights">
+                
+                <li><span class="comp-bullet">✦</span> <span>Guard app: shift book-on/off, hourly check-call timer with 10-minute missed-call escalation, and full-screen SOS dispatch flow</span></li>
+                
+                <li><span class="comp-bullet">✦</span> <span>Patrol verification with checkpoint photo capture, NFC tag scanning (react-native-nfc-manager), and geofenced site location tracking</span></li>
+                
+                <li><span class="comp-bullet">✦</span> <span>Express 5 + MongoDB Atlas API: JWT access/refresh tokens, role-based access (guard/manager/super-admin), helmet and express-rate-limit hardening</span></li>
+                
+                <li><span class="comp-bullet">✦</span> <span>GridFS media bucket for patrol photo evidence and Expo Push Service notifications for shifts, check calls, patrol alerts and reminders</span></li>
+                
+                <li><span class="comp-bullet">✦</span> <span>React 19 + Tailwind admin console: roster templates, alert inbox, KPI summaries, CSV exports, and a 13-hour Day/Night check-call compliance matrix</span></li>
+                
+                <li><span class="comp-bullet">✦</span> <span>Background worker scheduling hourly check calls, escalations, random anti-idle patrol prompts and shift-end reminders</span></li>
+                
+                <li><span class="comp-bullet">✦</span> <span>Production delivery: EAS builds with OTA updates, Render deployment config, and a documented multi-role design system</span></li>
+                
+              </ul>
+            </div>
+
+            <div class="book-action-buttons">
+              
+              <a href="https://github.com/ArwaAhmed123456/observant-app" class="book-cta-btn primary" target="_blank" rel="noopener noreferrer">
+                <span>GitHub Repository</span> <span class="cta-arrow">&#8594;</span>
+              </a>
+              
+              
+            </div>
+
+            <div class="project-flip-hint" aria-hidden="true">Use the golden arrows to turn to the next project &#8594;</div>
+
+            <div class="page-footer-num" aria-hidden="true">Page 06</div>
+          </article>
+        </div>
+        
+        <div
+          class="project-spread "
           data-project-id="health-agent"
           data-project-title="Health Dependency Agent"
           role="group"
@@ -923,14 +1046,14 @@
               
             </div>
 
-            <div class="page-footer-num" aria-hidden="true">Page 01</div>
+            <div class="page-footer-num" aria-hidden="true">Page 02</div>
           </article>
 
           <!-- ── RIGHT PAGE: Project Details ── -->
           <article class="open-book-page open-book-right project-details-page" aria-label="Health Dependency Agent details">
             <div class="page-corner-ornament top-right" aria-hidden="true"></div>
             <div class="folio-heading">
-              <span class="folio-chapter">// Project 1 of 4</span>
+              <span class="folio-chapter">// Project 2 of 5</span>
               <h3 class="folio-title">Health Dependency Agent</h3>
             </div>
 
@@ -966,7 +1089,7 @@
 
             <div class="project-flip-hint" aria-hidden="true">Use the golden arrows to turn to the next project &#8594;</div>
 
-            <div class="page-footer-num" aria-hidden="true">Page 05</div>
+            <div class="page-footer-num" aria-hidden="true">Page 07</div>
           </article>
         </div>
         
@@ -1009,14 +1132,14 @@
               
             </div>
 
-            <div class="page-footer-num" aria-hidden="true">Page 02</div>
+            <div class="page-footer-num" aria-hidden="true">Page 03</div>
           </article>
 
           <!-- ── RIGHT PAGE: Project Details ── -->
           <article class="open-book-page open-book-right project-details-page" aria-label="LLM Injection Triage Eval details">
             <div class="page-corner-ornament top-right" aria-hidden="true"></div>
             <div class="folio-heading">
-              <span class="folio-chapter">// Project 2 of 4</span>
+              <span class="folio-chapter">// Project 3 of 5</span>
               <h3 class="folio-title">LLM Injection Triage Eval</h3>
             </div>
 
@@ -1052,7 +1175,7 @@
 
             <div class="project-flip-hint" aria-hidden="true">Use the golden arrows to turn to the next project &#8594;</div>
 
-            <div class="page-footer-num" aria-hidden="true">Page 06</div>
+            <div class="page-footer-num" aria-hidden="true">Page 08</div>
           </article>
         </div>
         
@@ -1101,14 +1224,14 @@
               
             </div>
 
-            <div class="page-footer-num" aria-hidden="true">Page 03</div>
+            <div class="page-footer-num" aria-hidden="true">Page 04</div>
           </article>
 
           <!-- ── RIGHT PAGE: Project Details ── -->
           <article class="open-book-page open-book-right project-details-page" aria-label="SecureTalk Messaging details">
             <div class="page-corner-ornament top-right" aria-hidden="true"></div>
             <div class="folio-heading">
-              <span class="folio-chapter">// Project 3 of 4</span>
+              <span class="folio-chapter">// Project 4 of 5</span>
               <h3 class="folio-title">SecureTalk Messaging</h3>
             </div>
 
@@ -1144,7 +1267,7 @@
 
             <div class="project-flip-hint" aria-hidden="true">Use the golden arrows to turn to the next project &#8594;</div>
 
-            <div class="page-footer-num" aria-hidden="true">Page 07</div>
+            <div class="page-footer-num" aria-hidden="true">Page 09</div>
           </article>
         </div>
         
@@ -1189,14 +1312,14 @@
               
             </div>
 
-            <div class="page-footer-num" aria-hidden="true">Page 04</div>
+            <div class="page-footer-num" aria-hidden="true">Page 05</div>
           </article>
 
           <!-- ── RIGHT PAGE: Project Details ── -->
           <article class="open-book-page open-book-right project-details-page" aria-label="Fantasy Forest Portfolio details">
             <div class="page-corner-ornament top-right" aria-hidden="true"></div>
             <div class="folio-heading">
-              <span class="folio-chapter">// Project 4 of 4</span>
+              <span class="folio-chapter">// Project 5 of 5</span>
               <h3 class="folio-title">Fantasy Forest Portfolio</h3>
             </div>
 
@@ -1232,7 +1355,7 @@
 
             <div class="project-flip-hint" aria-hidden="true">Use the golden arrows to turn to the next project &#8594;</div>
 
-            <div class="page-footer-num" aria-hidden="true">Page 08</div>
+            <div class="page-footer-num" aria-hidden="true">Page 10</div>
           </article>
         </div>
         

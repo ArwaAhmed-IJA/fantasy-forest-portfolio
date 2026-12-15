@@ -99,6 +99,42 @@
   ],
   "projects": [
     {
+      "id": "observant-app",
+      "title": "Observant Guard & Patrol",
+      "subtitle": "Security Operations Platform (Mobile + API + Admin Console)",
+      "tech": [
+        "Expo / React Native",
+        "Node.js",
+        "Express 5",
+        "MongoDB Atlas",
+        "GridFS",
+        "Expo Push",
+        "NFC",
+        "React 19",
+        "Tailwind CSS"
+      ],
+      "description": "A complete security-operations suite for guard patrol companies: an Expo cross-platform mobile app for guards (shift book-on/off, hourly check-call timers, geofenced checkpoint patrols, SOS dispatch), an Express 5 + MongoDB Atlas REST API with JWT access/refresh auth and a background scheduler, and a React 19 admin portal for managers with rosters, alerts and compliance reports.",
+      "highlights": [
+        "Guard app: shift book-on/off, hourly check-call timer with 10-minute missed-call escalation, and full-screen SOS dispatch flow",
+        "Patrol verification with checkpoint photo capture, NFC tag scanning (react-native-nfc-manager), and geofenced site location tracking",
+        "Express 5 + MongoDB Atlas API: JWT access/refresh tokens, role-based access (guard/manager/super-admin), helmet and express-rate-limit hardening",
+        "GridFS media bucket for patrol photo evidence and Expo Push Service notifications for shifts, check calls, patrol alerts and reminders",
+        "React 19 + Tailwind admin console: roster templates, alert inbox, KPI summaries, CSV exports, and a 13-hour Day/Night check-call compliance matrix",
+        "Background worker scheduling hourly check calls, escalations, random anti-idle patrol prompts and shift-end reminders",
+        "Production delivery: EAS builds with OTA updates, Render deployment config, and a documented multi-role design system"
+      ],
+      "poster": "static/images/projects/observant-app.png",
+      "github_url": "https://github.com/ArwaAhmed123456/observant-app",
+      "demo_url": "#",
+      "color": "#1B4FBE",
+      "hotspot": {
+        "top": 71.5,
+        "left": 33.0,
+        "width": 6.5,
+        "height": 5.8
+      }
+    },
+    {
       "id": "health-agent",
       "title": "Health Dependency Agent",
       "subtitle": "AI Dependency Health-Scoring Platform",
