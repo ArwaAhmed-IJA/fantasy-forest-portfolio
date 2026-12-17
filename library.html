@@ -2247,7 +2247,7 @@
     </div><!-- /.open-book-wrap -->
   </aside>
 
-  <!-- Certificates (Certs) Panel (Grimoire Two-Page Spread) -->
+  <!-- Certificates (Certs) Panel — Full-spread Badge Showcase -->
   <aside
     class="panel certs-panel open-book-panel"
     id="panel-certs"
@@ -2261,143 +2261,180 @@
       <button class="panel-close book-close-btn" aria-label="Close Certificates book">&times;</button>
 
       <div class="open-book-spread">
-        <!-- ── LEFT PAGE: Accredited Cloud Credentials ── -->
-        <article class="open-book-page open-book-left" aria-label="Verified Credentials">
+
+        <!-- ── LEFT PAGE ── -->
+        <article class="open-book-page open-book-left cert-badges-page" aria-label="Verified Credentials">
           <div class="page-corner-ornament top-left" aria-hidden="true"></div>
           <div class="book-page-pretitle" aria-hidden="true">Folio • Verified Credentials</div>
-          <h2 class="book-hero-name">Accredited Certifications</h2>
-          <div class="book-subhead-strip" role="doc-subtitle">
-            <span class="subhead-segment">AWS Cloud &amp; Applied Systems</span>
-          </div>
+          <h2 class="book-hero-name cert-page-title">Certifications &amp; Badges</h2>
+          <p class="cert-page-sub">Click any badge to verify on Credly ↗</p>
 
-          <div class="cert-resume-compact" style="margin-bottom:0.9rem;">
-            <a href="certifications.html" class="book-cta-btn primary" aria-label="View Full Certifications Gallery">
-              <span>View All Badges ↗</span>
-            </a>
-          </div>
+          <!-- 3-badge column left -->
+          <div class="cert-badge-grid" aria-label="Certification badges">
 
-          <!-- Real Badge PNGs — Left page: Quest CP + Academy Webapp -->
-          <div class="cert-logos-container" aria-label="Accredited Certificates">
-
+            
             <a href="https://www.credly.com/badges/758be073-8edc-4761-a6eb-3c96dbf01c6f/public_url"
                target="_blank" rel="noopener noreferrer"
-               class="cert-logo-link"
-               title="AWS Cloud Quest: Cloud Practitioner — Verify on Credly">
-              <div class="cert-logo-frame">
+               class="cert-badge-item"
+               aria-label="AWS Cloud Quest: Cloud Practitioner — Amazon Web Services (AWS) — Verify on Credly">
+              <div class="cert-badge-img-wrap">
                 <img src="static/images/badges/badge_quest_cp_crop.png"
                      alt="AWS Cloud Quest: Cloud Practitioner badge"
-                     class="cert-logo-img" loading="lazy" />
+                     class="cert-badge-img"
+                     loading="lazy"
+                     onerror="this.style.display='none';this.nextElementSibling.style.display='flex'" />
+                <div class="cert-badge-fallback" aria-hidden="true" style="display:none">
+                  <span>AMA</span>
+                </div>
               </div>
-              <div class="cert-logo-meta">
-                <h4 class="cert-logo-name">Cloud Practitioner</h4>
-                <span class="cert-logo-issuer">Cloud Quest</span>
-                <span class="cert-logo-link-text">Verify on Credly ↗</span>
+              <div class="cert-badge-label">
+                <span class="cert-badge-name">AWS Cloud Quest: Cloud Practitioner</span>
+                <span class="cert-badge-issuer">Amazon Web Services (AWS)</span>
+                <span class="cert-badge-verify">Verify on Credly ↗</span>
               </div>
             </a>
-
+            
             <a href="https://www.credly.com/badges/83c791f3-e950-48ca-9612-0875bcd3d9fc/public_url"
                target="_blank" rel="noopener noreferrer"
-               class="cert-logo-link"
-               title="AWS Academy: Cloud Web Application Builder — Verify on Credly">
-              <div class="cert-logo-frame">
+               class="cert-badge-item"
+               aria-label="AWS Academy Graduate: Cloud Web Application Builder — Amazon Web Services (AWS) — Verify on Credly">
+              <div class="cert-badge-img-wrap">
                 <img src="static/images/badges/badge_academy_webapp_crop.png"
-                     alt="AWS Academy: Cloud Web Application Builder badge"
-                     class="cert-logo-img" loading="lazy" />
+                     alt="AWS Academy Graduate: Cloud Web Application Builder badge"
+                     class="cert-badge-img"
+                     loading="lazy"
+                     onerror="this.style.display='none';this.nextElementSibling.style.display='flex'" />
+                <div class="cert-badge-fallback" aria-hidden="true" style="display:none">
+                  <span>AMA</span>
+                </div>
               </div>
-              <div class="cert-logo-meta">
-                <h4 class="cert-logo-name">Cloud Web App Builder</h4>
-                <span class="cert-logo-issuer">AWS Academy</span>
-                <span class="cert-logo-link-text">Verify on Credly ↗</span>
+              <div class="cert-badge-label">
+                <span class="cert-badge-name">AWS Academy Graduate: Cloud Web Application Builder</span>
+                <span class="cert-badge-issuer">Amazon Web Services (AWS)</span>
+                <span class="cert-badge-verify">Verify on Credly ↗</span>
               </div>
             </a>
+            
+            <a href="https://www.credly.com/badges/a231cae5-ac36-4fdf-8f6e-cb44ebdf2c25/public_url"
+               target="_blank" rel="noopener noreferrer"
+               class="cert-badge-item"
+               aria-label="AWS Academy Graduate: Cloud Foundations — Amazon Web Services (AWS) — Verify on Credly">
+              <div class="cert-badge-img-wrap">
+                <img src="static/images/badges/badge_academy_foundations_crop.png"
+                     alt="AWS Academy Graduate: Cloud Foundations badge"
+                     class="cert-badge-img"
+                     loading="lazy"
+                     onerror="this.style.display='none';this.nextElementSibling.style.display='flex'" />
+                <div class="cert-badge-fallback" aria-hidden="true" style="display:none">
+                  <span>AMA</span>
+                </div>
+              </div>
+              <div class="cert-badge-label">
+                <span class="cert-badge-name">AWS Academy Graduate: Cloud Foundations</span>
+                <span class="cert-badge-issuer">Amazon Web Services (AWS)</span>
+                <span class="cert-badge-verify">Verify on Credly ↗</span>
+              </div>
+            </a>
+            
 
           </div>
 
           <div class="page-footer-num" aria-hidden="true">Folio 01</div>
         </article>
 
-        <!-- ── RIGHT PAGE: AWS Quests & Specialization Badges ── -->
-        <article class="open-book-page open-book-right" aria-label="AWS Badges & Quests">
+        <!-- ── RIGHT PAGE ── -->
+        <article class="open-book-page open-book-right cert-badges-page" aria-label="More Credentials">
           <div class="page-corner-ornament top-right" aria-hidden="true"></div>
-          <div class="folio-heading">
-            <span class="folio-chapter">// Technical Training &amp; Workshops</span>
-            <h3 class="folio-title">Cloud Quests &amp; Badges</h3>
-          </div>
+          <div class="book-page-pretitle" aria-hidden="true">Folio • All Credentials</div>
+          <h2 class="book-hero-name cert-page-title">More Badges</h2>
+          <p class="cert-page-sub">AWS · ISC2 · Microsoft</p>
 
-          <!-- Real Badge PNGs — Right page: Foundations + GenAI -->
-          <div class="cert-logos-container" aria-label="Cloud Quests and Badges">
+          <!-- 3-badge column right -->
+          <div class="cert-badge-grid" aria-label="Additional badges">
 
-            <a href="https://www.credly.com/badges/a231cae5-ac36-4fdf-8f6e-cb44ebdf2c25/public_url"
-               target="_blank" rel="noopener noreferrer"
-               class="cert-logo-link"
-               title="AWS Academy: Cloud Foundations — Verify on Credly">
-              <div class="cert-logo-frame">
-                <img src="static/images/badges/badge_academy_foundations_crop.png"
-                     alt="AWS Academy: Cloud Foundations badge"
-                     class="cert-logo-img" loading="lazy" />
-              </div>
-              <div class="cert-logo-meta">
-                <h4 class="cert-logo-name">Cloud Foundations</h4>
-                <span class="cert-logo-issuer">AWS Academy</span>
-                <span class="cert-logo-link-text">Verify on Credly ↗</span>
-              </div>
-            </a>
-
+            
             <a href="https://www.credly.com/badges/6f986407-a831-4030-9885-1bc42e352f0f/public_url"
                target="_blank" rel="noopener noreferrer"
-               class="cert-logo-link"
-               title="AWS Cloud Quest: Generative AI Practitioner — Verify on Credly">
-              <div class="cert-logo-frame">
+               class="cert-badge-item"
+               aria-label="AWS Cloud Quest: Generative AI Practitioner — Amazon Web Services (AWS) — Verify on Credly">
+              <div class="cert-badge-img-wrap">
                 <img src="static/images/badges/badge_quest_genai_crop.png"
                      alt="AWS Cloud Quest: Generative AI Practitioner badge"
-                     class="cert-logo-img" loading="lazy" />
+                     class="cert-badge-img"
+                     loading="lazy"
+                     onerror="this.style.display='none';this.nextElementSibling.style.display='flex'" />
+                <div class="cert-badge-fallback" aria-hidden="true" style="display:none">
+                  <span>AMA</span>
+                </div>
               </div>
-              <div class="cert-logo-meta">
-                <h4 class="cert-logo-name">Generative AI Practitioner</h4>
-                <span class="cert-logo-issuer">Cloud Quest</span>
-                <span class="cert-logo-link-text">Verify on Credly ↗</span>
+              <div class="cert-badge-label">
+                <span class="cert-badge-name">AWS Cloud Quest: Generative AI Practitioner</span>
+                <span class="cert-badge-issuer">Amazon Web Services (AWS)</span>
+                <span class="cert-badge-verify">Verify on Credly ↗</span>
               </div>
             </a>
-
+            
             <a href="https://www.credly.com/badges/488b036e-33b0-4c97-a628-478dfff681f0/public_url"
                target="_blank" rel="noopener noreferrer"
-               class="cert-logo-link"
-               title="ISC2 Candidate — Verify on Credly">
-              <div class="cert-logo-frame">
+               class="cert-badge-item"
+               aria-label="ISC2 Candidate — ISC2 — Verify on Credly">
+              <div class="cert-badge-img-wrap">
                 <img src="static/images/badges/badge_isc2_candidate.png"
                      alt="ISC2 Candidate badge"
-                     class="cert-logo-img" loading="lazy" />
+                     class="cert-badge-img"
+                     loading="lazy"
+                     onerror="this.style.display='none';this.nextElementSibling.style.display='flex'" />
+                <div class="cert-badge-fallback" aria-hidden="true" style="display:none">
+                  <span>ISC</span>
+                </div>
               </div>
-              <div class="cert-logo-meta">
-                <h4 class="cert-logo-name">ISC2 Candidate</h4>
-                <span class="cert-logo-issuer">ISC2</span>
-                <span class="cert-logo-link-text">Verify on Credly ↗</span>
+              <div class="cert-badge-label">
+                <span class="cert-badge-name">ISC2 Candidate</span>
+                <span class="cert-badge-issuer">ISC2</span>
+                <span class="cert-badge-verify">Verify on Credly ↗</span>
               </div>
             </a>
-
+            
             <a href="https://www.credly.com/badges/b5276b96-72d2-45f0-84d4-37a1a4fbcaee/public_url"
                target="_blank" rel="noopener noreferrer"
-               class="cert-logo-link"
-               title="Microsoft AI Skills Fest 2026 — Verify on Credly">
-              <div class="cert-logo-frame">
+               class="cert-badge-item"
+               aria-label="Microsoft AI Skills Fest 2026 — Microsoft — Verify on Credly">
+              <div class="cert-badge-img-wrap">
                 <img src="static/images/badges/badge_ms_aiskillsfest.png"
                      alt="Microsoft AI Skills Fest 2026 badge"
-                     class="cert-logo-img" loading="lazy" />
+                     class="cert-badge-img"
+                     loading="lazy"
+                     onerror="this.style.display='none';this.nextElementSibling.style.display='flex'" />
+                <div class="cert-badge-fallback" aria-hidden="true" style="display:none">
+                  <span>MIC</span>
+                </div>
               </div>
-              <div class="cert-logo-meta">
-                <h4 class="cert-logo-name">AI Skills Fest 2026</h4>
-                <span class="cert-logo-issuer">Microsoft</span>
-                <span class="cert-logo-link-text">Verify on Credly ↗</span>
+              <div class="cert-badge-label">
+                <span class="cert-badge-name">Microsoft AI Skills Fest 2026</span>
+                <span class="cert-badge-issuer">Microsoft</span>
+                <span class="cert-badge-verify">Verify on Credly ↗</span>
               </div>
             </a>
+            
 
+          </div>
+
+          <!-- View full certifications page button -->
+          <div class="cert-view-all-wrap">
+            <a href="certifications.html" class="book-cta-btn primary cert-view-all-btn" aria-label="View full certifications gallery">
+              <span>View Full Gallery ↗</span>
+            </a>
           </div>
 
           <div class="page-footer-num" aria-hidden="true">Folio 02</div>
         </article>
+
       </div><!-- /.open-book-spread -->
     </div><!-- /.open-book-wrap -->
   </aside>
+
+  <!-- DEAD CODE REMOVED — old right-page content that followed -->
+  
 
   <!-- Experience Panel (Grimoire Two-Page Spread) -->
   <aside
