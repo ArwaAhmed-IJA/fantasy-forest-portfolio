@@ -164,19 +164,39 @@ def generate_hotspots(skills_data: dict) -> list[dict]:
             }
         )
 
-    for project in skills_data["projects"]:
-        hs = project["hotspot"]
+    # One single hotspot for the whole projects flip-book.
+    # Use the section_books entry if present, otherwise the first project's hotspot.
+    section_books = skills_data.get("section_books", [])
+    projects_book = next((b for b in section_books if b.get("target") == "projects"), None)
+    if projects_book:
+        hs = projects_book["hotspot"]
         hotspots.append(
             {
-                "id": f"hs-{project['id']}",
+                "id": "hs-projects",
                 "top": f"{hs['top']}%",
                 "left": f"{hs['left']}%",
                 "width": f"{hs['width']}%",
                 "height": f"{hs['height']}%",
-                "label": project["title"],
+                "label": "Projects",
                 "kind": "project",
-                "color": project.get("color", "#7b5ea7"),
-                "data_target": project["id"],
+                "color": projects_book.get("color", "#e07a3b"),
+                "data_target": "projects",
+            }
+        )
+    elif skills_data["projects"]:
+        first = skills_data["projects"][0]
+        hs = first["hotspot"]
+        hotspots.append(
+            {
+                "id": "hs-projects",
+                "top": f"{hs['top']}%",
+                "left": f"{hs['left']}%",
+                "width": f"{hs['width']}%",
+                "height": f"{hs['height']}%",
+                "label": "Projects",
+                "kind": "project",
+                "color": first.get("color", "#e07a3b"),
+                "data_target": "projects",
             }
         )
 

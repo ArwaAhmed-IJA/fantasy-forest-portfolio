@@ -169,7 +169,7 @@ def test_generate_hotspots():
     hotspots = generate_hotspots(SAMPLE_DATA)
     assert isinstance(hotspots, list)
 
-    expected_count = len(SAMPLE_DATA["shelves"]) + len(SAMPLE_DATA["projects"]) + 1
+    expected_count = len(SAMPLE_DATA["shelves"]) + 1 + 1  # shelves + 1 projects hotspot + about
     assert len(hotspots) == expected_count
 
     required_keys = {"id", "top", "left", "width", "height", "label", "kind", "color", "data_target"}
@@ -190,8 +190,8 @@ def test_generate_hotspots():
     # Projects
     project_spots = [h for h in hotspots if h["kind"] == "project"]
     assert len(project_spots) == 1
-    assert project_spots[0]["id"] == "hs-cs50p-portfolio"
-    assert project_spots[0]["label"] == "Fantasy Portfolio"
+    assert project_spots[0]["id"] == "hs-projects"
+    assert project_spots[0]["data_target"] == "projects"
 
     # About
     about_spots = [h for h in hotspots if h["kind"] == "about"]
