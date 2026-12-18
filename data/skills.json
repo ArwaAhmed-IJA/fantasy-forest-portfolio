@@ -410,7 +410,7 @@
       "issuer": "Amazon Web Services (AWS)",
       "year": "2026",
       "badge": "Quest Badge",
-      "badge_image": "static/images/badges/badge_quest_cp_crop.png",
+      "badge_image": "static/images/badges/badge_quest_cp.png",
       "url": "https://www.credly.com/badges/758be073-8edc-4761-a6eb-3c96dbf01c6f/public_url",
       "skills": ["AWS Cloud Computing", "VPC Networking", "S3 Storage", "IAM Security", "Cloud Databases"],
       "description": "Practical interactive credential validating hands-on cloud troubleshooting, networking, identity management, and serverless compute provisioning."
@@ -421,7 +421,7 @@
       "issuer": "Amazon Web Services (AWS)",
       "year": "May 2026",
       "badge": "Training Badge",
-      "badge_image": "static/images/badges/badge_academy_webapp_crop.png",
+      "badge_image": "static/images/badges/badge_academy_webapp.png",
       "url": "https://www.credly.com/badges/83c791f3-e950-48ca-9612-0875bcd3d9fc/public_url",
       "skills": ["Cloud Architecture", "Full-Stack Web", "AWS Services", "Serverless"],
       "description": "Comprehensive AWS Academy curriculum on designing, architecting, and deploying scalable and secure cloud-based web applications on AWS infrastructure."
@@ -432,7 +432,7 @@
       "issuer": "Amazon Web Services (AWS)",
       "year": "May 2026",
       "badge": "Training Badge",
-      "badge_image": "static/images/badges/badge_academy_foundations_crop.png",
+      "badge_image": "static/images/badges/badge_academy_foundations.png",
       "url": "https://www.credly.com/badges/a231cae5-ac36-4fdf-8f6e-cb44ebdf2c25/public_url",
       "skills": ["Cloud Concepts", "Security & Compliance", "AWS Core Services", "Cloud Economics"],
       "description": "Demonstrated foundational mastery of cloud concepts, security practices, core architecture models, pricing strategies, and AWS core services."
@@ -443,7 +443,7 @@
       "issuer": "Amazon Web Services (AWS)",
       "year": "May 2026",
       "badge": "Quest Badge",
-      "badge_image": "static/images/badges/badge_quest_genai_crop.png",
+      "badge_image": "static/images/badges/badge_quest_genai.png",
       "url": "https://www.credly.com/badges/6f986407-a831-4030-9885-1bc42e352f0f/public_url",
       "skills": ["Generative AI", "LLMs", "Amazon Bedrock", "Prompt Engineering", "Cloud AI"],
       "description": "Hands-on technical badge verifying practical proficiency building real-world generative AI applications, foundation model integration, and prompt tuning."
