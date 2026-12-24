@@ -460,6 +460,17 @@
       "description": "Official ISC2 Candidate member status, demonstrating commitment to the cybersecurity profession and progress toward ISC2 certification."
     },
     {
+      "id": "ms-azure-ai-fundamentals",
+      "title": "Microsoft Certified: Azure AI Fundamentals",
+      "issuer": "Microsoft",
+      "year": "September 2026",
+      "badge": "Certification Badge",
+      "badge_image": "static/images/badges/badge_ms_azure_ai_fundamentals.png",
+      "url": "https://learn.microsoft.com/api/credentials/share/en-us/ArwaAhmed-1284/29E3877FAF255922?sharingId=1F9546722730D18D",
+      "skills": ["Azure AI Services", "Machine Learning", "Computer Vision", "NLP", "Responsible AI"],
+      "description": "Official Microsoft certification validating foundational knowledge of AI and machine learning concepts on Azure. Credential ID: 29E3877FAF255922. Earned September 1, 2026."
+    },
+    {
       "id": "ms-aiskillsfest",
       "title": "Microsoft AI Skills Fest 2026",
       "issuer": "Microsoft",

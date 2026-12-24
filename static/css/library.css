@@ -2330,11 +2330,11 @@ html, body {
   text-align: center;
 }
 
-/* 3-column badge grid fills the page */
+/* 2-column badge grid — gives each badge room to breathe */
 .cert-badge-grid {
   display: grid;
-  grid-template-columns: repeat(3, 1fr);
-  gap: 0.55rem;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 0.7rem;
   flex: 1;
   align-content: start;
 }
@@ -2365,12 +2365,14 @@ html, body {
 }
 
 .cert-badge-img-wrap {
-  width: 120px;
-  height: 120px;
+  width: 100%;
+  aspect-ratio: 1;
   display: flex;
   align-items: center;
   justify-content: center;
   flex-shrink: 0;
+  padding: 0.3rem;
+  box-sizing: border-box;
 }
 
 .cert-badge-img {
@@ -2379,6 +2381,7 @@ html, body {
   object-fit: contain;
   filter: drop-shadow(0 3px 8px rgba(0, 0, 0, 0.35));
   transition: transform 0.2s, filter 0.2s;
+  display: block;
 }
 
 .cert-badge-item:hover .cert-badge-img {
@@ -2388,8 +2391,8 @@ html, body {
 
 /* Fallback block when image fails to load */
 .cert-badge-fallback {
-  width: 120px;
-  height: 120px;
+  width: 100%;
+  aspect-ratio: 1;
   display: flex;
   align-items: center;
   justify-content: center;
@@ -2455,10 +2458,6 @@ html, body {
 /* Mobile: single column */
 @media (max-width: 820px) {
   .cert-badge-grid {
-    grid-template-columns: repeat(3, 1fr);
-  }
-  .cert-badge-img-wrap {
-    width: 80px;
-    height: 80px;
+    grid-template-columns: repeat(2, 1fr);
   }
 }
