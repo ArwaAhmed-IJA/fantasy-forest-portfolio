@@ -2673,3 +2673,86 @@ html, body {
     max-height: 60px !important;
   }
 }
+
+/* ══════════════════════════════════════════════
+   FOLIO SIZING v2 — Larger frame, bigger badges,
+   single-line button row, no-scroll ≥1024px
+   ══════════════════════════════════════════════ */
+
+/* ── 1. Bigger open-book frame ── */
+.open-book-panel {
+  width:  min(1320px, 92vw, calc(88vh * 1.72)) !important;
+  height: min(calc(92vw / 1.72), 88vh, 820px)  !important;
+}
+
+/* ── 2. Slightly larger base typography now frame is bigger ── */
+.book-hero-name     { font-size: 1.2rem  !important; margin-bottom: 0.4rem  !important; }
+.book-bio-lead      { font-size: 0.87rem !important; line-height: 1.46 !important; margin-bottom: 0.6rem !important; }
+.book-subhead-strip { font-size: 0.75rem !important; margin-bottom: 0.5rem  !important; }
+.folio-title        { font-size: 1.1rem  !important; }
+.folio-chapter      { font-size: 0.75rem !important; }
+.book-cta-btn       { font-size: 0.75rem !important; padding: 0.36rem 0.85rem !important; }
+
+/* ── 3. Single-line button row on Intro spread ── */
+.book-action-buttons {
+  display: flex !important;
+  flex-wrap: nowrap !important;   /* force one line */
+  gap: 0.45rem !important;
+  align-items: center !important;
+  margin-top: 0.3rem  !important;
+  margin-bottom: 0.3rem !important;
+}
+
+/* ── 4. Uniform 110px badge images (match Azure AI size) ── */
+.cert-badge-img-wrap,
+.cert-badge-fallback {
+  width:  110px !important;
+  height: 110px !important;
+}
+.cert-badge-img {
+  width:      100% !important;
+  height:     100% !important;
+  max-width:  110px !important;
+  max-height: 110px !important;
+  object-fit: contain !important;
+}
+
+/* Keep cards from overflowing — tighten surrounding spacing */
+.cert-badge-item {
+  padding: 0.4rem 0.3rem 0.35rem !important;
+  gap: 0.22rem !important;
+}
+.cert-badge-grid {
+  gap: 0.45rem !important;
+}
+.cert-badges-page .book-hero-name { font-size: 1.0rem !important; }
+.cert-page-sub { font-size: 0.72rem !important; margin-bottom: 0.4rem !important; }
+.cert-badge-name   { font-size: 0.57rem !important; }
+.cert-badge-issuer { font-size: 0.54rem !important; }
+
+/* ── 5. Folio footers always pinned ── */
+.page-footer-num {
+  margin-top: auto !important;
+  flex-shrink: 0 !important;
+  padding-top: 0.45rem !important;
+}
+
+/* ── 6. ≥1024px: hard no-scroll ── */
+@media (min-width: 1024px) {
+  .open-book-page { overflow: hidden !important; }
+}
+
+/* ── 7. Mobile/tablet: revert badge size, allow scroll ── */
+@media (max-width: 960px) {
+  .open-book-page { overflow-y: auto !important; }
+  .book-action-buttons { flex-wrap: wrap !important; }
+  .cert-badge-img-wrap,
+  .cert-badge-fallback {
+    width:  70px !important;
+    height: 70px !important;
+  }
+  .cert-badge-img {
+    max-width:  70px !important;
+    max-height: 70px !important;
+  }
+}
