@@ -123,7 +123,7 @@
         "Background worker scheduling hourly check calls, escalations, random anti-idle patrol prompts and shift-end reminders",
         "Production delivery: EAS builds with OTA updates, Render deployment config, and a documented multi-role design system"
       ],
-      "poster": "static/images/projects/observant-app.png",
+      "poster": "static/images/projects/observant-app.jpg",
       "github_url": "https://github.com/ArwaAhmed123456/observant-app",
       "demo_url": "#",
       "color": "#1B4FBE",
@@ -157,6 +157,7 @@
         "Analytics dashboard with interactive Recharts visualizations and guard log views",
         "Jimp asset pipelines composing brand logos/uniforms; serverless /api/contact on Vercel plus Render blueprint deployment"
       ],
+      "video": "static/videos/observant-website.mp4",
       "video": "static/videos/observant-website.mp4",
       "poster": "static/images/projects/observant-website.png",
       "github_url": "https://github.com/ArwaAhmed123456/Observant_Security_Website",
