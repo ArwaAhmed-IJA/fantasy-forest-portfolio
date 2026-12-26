@@ -255,8 +255,7 @@
         "Jest + Supertest end-to-end backend tests hitting live registry APIs",
         "Dockerized deployment with CSV dependency-report export"
       ],
-      "video": "static/videos/health-agent.mp4",
-      "poster": "static/images/projects/health-agent.png",
+      "video": "static/videos/health-agent.mp4",      "poster": "static/images/projects/health-agent.png",
       "github_url": "https://github.com/ArwaAhmed123456/HealthDependencyAgent",
       "demo_url": "#",
       "color": "#c0843a",
@@ -316,6 +315,7 @@
         "Security audit models and CORS-hardened API surface",
         "One-click Render deployment plus Docker and Vercel configs"
       ],
+      "video": "static/videos/securetalk.mp4",
       "github_url": "https://github.com/ArwaAhmed123456/Messaging-Web_Info-SEC",
       "demo_url": "#",
       "color": "#e07a3b",

@@ -1,17 +1,3 @@
-"""
-CS50P Final Project – Fantasy Forest Portfolio
-test_project.py
-
-pytest test suite for the core functions in project.py:
-  - load_skills
-  - generate_hotspots
-  - render_page
-  - validate_contact
-
-CS50P Requirement:
-  At least 3 top-level functions matching test_<function_name> must be defined.
-  Here, all 4 custom functions are rigorously tested.
-"""
 
 import json
 import copy
