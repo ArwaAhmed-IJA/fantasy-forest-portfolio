@@ -2901,3 +2901,110 @@ html, body {
   .book-action-buttons { flex-wrap: wrap !important; }
   .project-video-player { aspect-ratio: 16/9; height: auto !important; }
 }
+
+
+/* Unified responsive book layout */
+.open-book-panel {
+  width: min(92vw, 1320px, calc(88vh * 1.72)) !important;
+  height: min(88vh, 800px, calc(92vw / 1.72)) !important;
+  max-width: 100vw;
+}
+.open-book-wrap, .open-book-spread { max-width: 100%; min-width: 0; }
+.open-book-page { min-width: 0; overflow: hidden !important; }
+.book-page-pretitle, .folio-heading {
+  color: #563719 !important;
+  border-bottom: 1px solid rgba(86,55,25,.28);
+  padding-bottom: .32rem;
+  margin-bottom: .4rem !important;
+}
+.book-page-pretitle { text-transform: none; letter-spacing: .06em; }
+.category-title, .category-indicator { color: #563719 !important; }
+.category-indicator { background: #9b7138 !important; }
+.tech-icon-svg { filter: grayscale(1) sepia(.65) brightness(.42) !important; opacity: 1 !important; }
+.book-action-buttons { flex-wrap: nowrap !important; gap: .45rem !important; }
+.book-action-buttons .book-cta-btn { min-width: 0; flex: 1 1 0; justify-content: center; white-space: nowrap; }
+.book-action-buttons .primary { background: #9b7138; color: #fff9ec; }
+.book-action-buttons .secondary, .book-action-buttons .outline { background: transparent; border: 1px solid #9b7138; color: #563719; }
+.book-links-row { flex-wrap: nowrap !important; gap: .28rem !important; }
+.book-social-chip { min-width: 0; }
+.cert-badge-grid { grid-template-columns: repeat(2, minmax(0,1fr)) !important; align-content: center; }
+.cert-badge-img-wrap, .cert-badge-fallback { width: 112px !important; height: 112px !important; padding: 0 !important; }
+.cert-badge-img { width: 100% !important; height: 100% !important; max-width: none !important; max-height: none !important; object-fit: contain !important; }
+.cert-badges-page .cert-badge-item { overflow: visible !important; }
+.project-subtitle, .project-subtitle *, .book-subhead-strip { white-space: normal !important; overflow: visible !important; overflow-wrap: anywhere; }
+.project-video-frame { width: 100% !important; aspect-ratio: 16 / 9; flex: 1 1 auto !important; }
+.project-video-player { object-fit: contain !important; }
+.project-poster-img { object-fit: contain !important; object-position: center !important; }
+.project-desc, .project-highlights li, .timeline-highlights li { line-height: 1.42 !important; }
+@media (min-width: 961px) and (max-width: 1200px) {
+  .open-book-panel { width: 96vw !important; height: min(88vh, calc(96vw / 1.72)) !important; }
+  .open-book-left, .open-book-right { padding: 8px 10px 6px !important; }
+  .book-hero-name { font-size: .98rem !important; }
+  .book-bio-lead, .competencies-list li, .timeline-highlights li, .project-highlights li { font-size: .68rem !important; }
+  .cert-badge-img-wrap, .cert-badge-fallback { width: 78px !important; height: 78px !important; }
+  .cert-badge-name { font-size: .5rem !important; }
+}
+@media (max-width: 960px) {
+  .lib-scene { overflow-x: hidden !important; }
+  .open-book-panel { width: min(94vw, 680px) !important; height: min(88vh, 900px) !important; overflow: hidden !important; }
+  .open-book-wrap { height: 100% !important; max-height: 100% !important; overflow-y: auto !important; padding: 1rem !important; background-image: none !important; background: #f7ebd7; filter: none !important; }
+  .open-book-spread { position: static !important; display: flex !important; flex-direction: column !important; gap: 1.1rem !important; overflow: visible !important; }
+  .open-book-page { position: static !important; width: 100% !important; height: auto !important; min-height: 0 !important; overflow: visible !important; padding: 0 0 1rem !important; }
+  .open-book-left { border-bottom: 1px dashed rgba(86,55,25,.32); }
+  .book-action-buttons { flex-wrap: nowrap !important; }
+  .book-cta-btn { font-size: clamp(.58rem, 2.3vw, .76rem) !important; padding-inline: .35rem !important; }
+  .book-links-row { flex-wrap: wrap !important; }
+  .cert-badge-img-wrap, .cert-badge-fallback { width: clamp(72px, 16vw, 112px) !important; height: clamp(72px, 16vw, 112px) !important; }
+  .project-video-frame { min-height: 180px !important; }
+}
+
+
+/* Small fairy wand light, visible only while the pointer crosses an open page. */
+@media (hover: hover) and (pointer: fine) and (prefers-reduced-motion: no-preference) {
+  .magic-wand-glow {
+    position: fixed;
+    z-index: 10000;
+    width: 1px;
+    height: 1px;
+    pointer-events: none;
+    opacity: 0;
+    transform: translate(-50%, -50%);
+    transition: opacity 140ms ease;
+  }
+  .magic-wand-glow.is-visible { opacity: 1; }
+  .magic-wand-glow::before,
+  .magic-wand-glow::after {
+    content: "";
+    position: absolute;
+    left: 50%;
+    top: 50%;
+    border-radius: 50%;
+    transform: translate(-50%, -50%);
+  }
+  .magic-wand-glow::before {
+    width: 5px;
+    height: 5px;
+    background: #fff9dc;
+    box-shadow: 0 0 4px 1px rgba(255, 235, 169, .85);
+  }
+  .magic-wand-glow::after {
+    width: 22px;
+    height: 22px;
+    background: radial-gradient(circle, rgba(255, 223, 139, .2) 0%, rgba(228, 185, 94, .1) 30%, transparent 72%);
+  }
+  .magic-wand-sparkle {
+    position: absolute;
+    left: 0;
+    top: 0;
+    width: var(--spark-size);
+    height: var(--spark-size);
+    border-radius: 50%;
+    background: #fff6cd;
+    box-shadow: 0 0 5px 1px rgba(241, 202, 112, .55);
+    animation: wand-spark-drift 520ms ease-out forwards;
+  }
+  @keyframes wand-spark-drift {
+    0% { opacity: .85; transform: translate(0, 0) scale(.8); }
+    100% { opacity: 0; transform: translate(var(--spark-x), var(--spark-y)) scale(.25); }
+  }
+}
