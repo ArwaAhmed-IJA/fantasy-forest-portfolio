@@ -10,7 +10,7 @@
     "email": "arwa95025@gmail.com",
     "education": "Software Engineering, FAST-NUCES, Islamabad (FAST)",
     "headline": "Full-Stack & Mobile Developer | Applied AI Engineer | Microsoft Certified: Azure AI Fundamentals",
-    "bio": "Software Engineer focused on engineering reliable, user-centered web and mobile products from architecture to production. I’ve delivered commercial platforms and App Store mobile apps—including Observant Security and Tripod Hub—for UK clients, combining robust full-stack systems with cloud-backed AI architectures.",
+    "bio": "Software Engineer focused on reliable, user-centered web and mobile products. I have delivered platforms for UK clients, including Observant Security and Tripod Hub, and work across full-stack engineering, applied AI, and NLP.",
     "resume_url": "static/docs/Arwa_Ahmed_Resume.pdf"
   },
   "shelves": [
@@ -204,7 +204,7 @@
   "projects": [
     {
       "id": "secure-messaging",
-      "title": "SecureTalk Messaging",
+      "title": "SecureTalk",
       "subtitle": "2FA + End-to-End Encryption Web App",
       "tech": [
         "React",
@@ -236,7 +236,7 @@
     },
     {
       "id": "health-agent",
-      "title": "Health Dependency Agent",
+      "title": "HealthDependencyAgent",
       "subtitle": "AI Dependency Health-Scoring Platform",
       "tech": [
         "Node.js",
@@ -268,7 +268,7 @@
     },
     {
       "id": "observant-app",
-      "title": "Observant Guard & Patrol",
+      "title": "Observant App",
       "subtitle": "Security Operations Platform — Mobile + API + Admin Console",
       "tech": [
         "Expo / React Native",
@@ -339,7 +339,7 @@
     },
     {
       "id": "tripod-hub",
-      "title": "Tripod Hub — Visitor & Guard Platform",
+      "title": "Tripod Hub App",
       "subtitle": "Enterprise Sign-In System — Mobile + Web + API",
       "tech": [
         "Expo / React Native",
@@ -371,129 +371,6 @@
         "width": 7.0,
         "height": 5.8
       }
-    },
-    {
-      "id": "fast-societies",
-      "title": "FAST Societies Management System",
-      "subtitle": "C# / .NET Desktop Suite + Software Metrics Study",
-      "tech": [
-        "C#",
-        "WinForms",
-        "ADO.NET",
-        "SQL Server",
-        "Software Metrics"
-      ],
-      "description": "A university societies management desktop application (C# WinForms with a layered ADO.NET data-access tier over a normalized SQL Server schema) covering student, society-head and admin dashboards, memberships, events, tasks and approval workflows, accompanied by a complete software-measurement study: cyclomatic complexity, CK metrics, COCOMO estimation, KLM usability, fault-injection reliability and documentation-ratio analysis.",
-      "highlights": [
-        "Layered architecture: WinForms presentation, DAL/business classes, ADO.NET access to a normalized SQL Server schema",
-        "Role-based dashboards for Students, Society Heads and Admins with approval workflows for societies, events and memberships",
-        "Event registration with capacity limits, registration deadlines and unique ticket codes",
-        "Metrics deliverables: cyclomatic complexity tables and the CK suite (WMC, DIT, NOC, CBO, RFC, LCOM) across DAL and form classes",
-        "Intermediate COCOMO effort model (25.2 person-months) plus KLM keystroke-level usability timing of six core screens",
-        "Fault-injection reliability analysis and documentation-ratio audit with per-module coverage tables"
-      ],
-      "poster": "static/images/projects/fast-societies.png",
-      "github_url": "https://github.com/ArwaAhmed123456/Fast_Society_Managment_System",
-      "demo_url": "#",
-      "color": "#6d28d9",
-      "hotspot": {
-        "top": 54.5,
-        "left": 68.5,
-        "width": 6.8,
-        "height": 5.6
-      }
-    },
-    {
-      "id": "llm-eval",
-      "title": "LLM Injection Triage Eval",
-      "subtitle": "Prompt-Injection Defense Benchmark (SOC)",
-      "tech": [
-        "Python",
-        "LLM Evals",
-        "Groq API",
-        "Security Testing"
-      ],
-      "description": "A reproducible 100-case evaluation of prompt-injection defenses on a SOC triage assistant. Six attack styles (direct override, log-field, HTML-comment, authority, obfuscated delimiter, runbook) are launched against four defense setups, scored with attack success rate, seen/unseen generalization, and false-refusal metrics, all reported with Wilson 95% confidence intervals.",
-      "highlights": [
-        "60 injected + 40 hard-benign cases with seen/unseen style split for generalization testing",
-        "Four defenses compared: baseline, constitutional rules, XML data marking, layered defense",
-        "Strict vs human-reviewed ASR scoring with canary-string leak detection",
-        "Adaptive constitution loop that rewrites its own rules from observed failures",
-        "Full per-defense raw outputs and metrics committed for reproducibility"
-      ],
-      "github_url": "https://github.com/ArwaAhmed123456/llm-injection-triage-eval",
-      "demo_url": "#",
-      "color": "#4da1a9",
-      "hotspot": {
-        "top": 63.2,
-        "left": 74.8,
-        "width": 7.8,
-        "height": 6.2
-      }
-    },
-    {
-      "id": "modernization-pos",
-      "title": "POS System Modernisation",
-      "subtitle": "Legacy Code Forward-Engineering to React + Node.js",
-      "tech": [
-        "React",
-        "Redux Toolkit",
-        "Express",
-        "Node.js",
-        "MongoDB",
-        "Mongoose",
-        "JWT",
-        "Bootstrap"
-      ],
-      "description": "A full forward-engineering exercise: an abandoned Django POS codebase was analysed, then replaced from scratch with a modern React + Redux Toolkit frontend and an Express + MongoDB Atlas backend. The system handles sales, rentals, returns, inventory and reporting, all unified through a custom TransactionProcessor class with five coded business rules.",
-      "highlights": [
-        "TransactionProcessor class unifying Sales, Rentals and Returns in a single transaction pattern with rollback on failure",
-        "Five business rules implemented: tax calculation (BR-01), discount application (BR-02), rental late fees (BR-03), payment validation (BR-04), return policy (BR-05)",
-        "Custom error class hierarchy — InventoryError, PaymentError, SystemError — replacing generic Node.js errors",
-        "12 Express route modules: auth, users, products, categories, suppliers, sales, rentals, returns, transactions, inventory, dashboard, reports",
-        "8 Mongoose models with validation and indexing: Product, Category, Supplier, Sale, StockMovement, User, Rental, Return",
-        "React frontend with Redux Toolkit state management, Bootstrap UI, Axios API layer, DataTable/Pagination common components and a live dashboard page"
-      ],
-      "poster": "static/images/projects/modernization-pos.png",
-      "github_url": "https://github.com/ArwaAhmed123456/Moderization_Of_LegacyCode_Wih_ReactNode",
-      "demo_url": "#",
-      "color": "#854d0e",
-      "hotspot": {
-        "top": 60.5,
-        "left": 55.0,
-        "width": 6.5,
-        "height": 5.6
-      }
-    },
-    {
-      "id": "portfolio-generator",
-      "title": "Fantasy Forest Portfolio",
-      "subtitle": "Python Static-Site Generator — CS50P Final Project",
-      "tech": [
-        "Python",
-        "Jinja2",
-        "pytest",
-        "CSS 3D",
-        "Accessibility"
-      ],
-      "description": "A Python-powered static website builder that compiles this very portfolio from a single validated skills.json data source: schema-checked data, Jinja2 template rendering, hotspot compilation, asset syncing, and an optional --serve preview server, all covered by a pytest suite.",
-      "highlights": [
-        "Fail-fast schema validation with hotspot coordinate boundary checks",
-        "Compiled 100% static output deployable free on GitHub Pages",
-        "Hardware-accelerated CSS 3D door transition under 50KB of CSS/JS",
-        "Accessibility-first: skip links, focus trapping, prefers-reduced-motion",
-        "pytest suite covering happy paths and exception cases"
-      ],
-      "poster": "static/images/projects/portfolio-generator.jpg",
-      "github_url": "https://github.com/ArwaAhmed-IJA/fantasy-forest-portfolio",
-      "demo_url": "#",
-      "color": "#7b5ea7",
-      "hotspot": {
-        "top": 69.0,
-        "left": 60.5,
-        "width": 6.8,
-        "height": 6.0
-      }
     }
   ],
   "about": {
@@ -503,9 +380,9 @@
       "width": 9.6,
       "height": 15.4
     },
-    "headline": "Full-Stack & Mobile Developer | Applied AI Engineer | Cloud-Certified (AWS & Azure AI)",
+    "headline": "Full-Stack & Mobile Developer | Applied AI Engineer | BS Software Engineering, FAST-NUCES",
     "paragraphs": [
-      "Software Engineer focused on engineering reliable, user-centered web and mobile products from architecture to production. I’ve delivered commercial platforms and App Store mobile apps—including Observant Security and Tripod Hub—for UK clients, combining robust full-stack systems with cloud-backed AI architectures."
+      "Software Engineer focused on reliable, user-centered web and mobile products. I have delivered platforms for UK clients, including Observant Security and Tripod Hub, and work across full-stack engineering, applied AI, and NLP."
     ]
   },
   "certificates": [
@@ -642,7 +519,7 @@
     },
     {
       "role": "AI & NLP Engineer",
-      "organization": "Decimal Solutions",
+      "organization": "Decimal Solution",
       "type": "Internship",
       "period": "Jun 2025 — Aug 2025",
       "location": "Islamabad, Pakistan (On-site)",
