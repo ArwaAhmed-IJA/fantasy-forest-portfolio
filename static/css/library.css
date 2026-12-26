@@ -2957,3 +2957,54 @@ html, body {
   .cert-badge-img-wrap, .cert-badge-fallback { width: clamp(72px, 16vw, 112px) !important; height: clamp(72px, 16vw, 112px) !important; }
   .project-video-frame { min-height: 180px !important; }
 }
+
+
+/* Small fairy wand light, visible only while the pointer crosses an open page. */
+@media (hover: hover) and (pointer: fine) and (prefers-reduced-motion: no-preference) {
+  .magic-wand-glow {
+    position: fixed;
+    z-index: 10000;
+    width: 1px;
+    height: 1px;
+    pointer-events: none;
+    opacity: 0;
+    transform: translate(-50%, -50%);
+    transition: opacity 140ms ease;
+  }
+  .magic-wand-glow.is-visible { opacity: 1; }
+  .magic-wand-glow::before,
+  .magic-wand-glow::after {
+    content: "";
+    position: absolute;
+    left: 50%;
+    top: 50%;
+    border-radius: 50%;
+    transform: translate(-50%, -50%);
+  }
+  .magic-wand-glow::before {
+    width: 5px;
+    height: 5px;
+    background: #fff9dc;
+    box-shadow: 0 0 4px 1px rgba(255, 235, 169, .85);
+  }
+  .magic-wand-glow::after {
+    width: 22px;
+    height: 22px;
+    background: radial-gradient(circle, rgba(255, 223, 139, .2) 0%, rgba(228, 185, 94, .1) 30%, transparent 72%);
+  }
+  .magic-wand-sparkle {
+    position: absolute;
+    left: 0;
+    top: 0;
+    width: var(--spark-size);
+    height: var(--spark-size);
+    border-radius: 50%;
+    background: #fff6cd;
+    box-shadow: 0 0 5px 1px rgba(241, 202, 112, .55);
+    animation: wand-spark-drift 520ms ease-out forwards;
+  }
+  @keyframes wand-spark-drift {
+    0% { opacity: .85; transform: translate(0, 0) scale(.8); }
+    100% { opacity: 0; transform: translate(var(--spark-x), var(--spark-y)) scale(.25); }
+  }
+}

@@ -2756,3 +2756,148 @@ html, body {
     max-height: 70px !important;
   }
 }
+
+/* ══════════════════════════════════════════════
+   REFACTOR v3 — Monochrome icons, layout fixes,
+   subtitle wrap, video aspect-ratio, narrow viewport
+   ══════════════════════════════════════════════ */
+
+/* ── 1. Monochrome / sepia skill icons — override all bright fill colors ── */
+.tech-icon-svg {
+  filter: grayscale(1) sepia(0.6) brightness(0.55) !important;
+  opacity: 0.85;
+}
+.tech-icon-svg:hover { filter: grayscale(0) !important; opacity: 1; }
+
+/* Unified category heading color — no rainbow */
+.category-title  { color: #5c3810 !important; }
+.category-indicator { background: #8a4500 !important; }
+
+/* ── 2. Remove folio-chapter code-comment styling ── */
+.folio-chapter {
+  font-family: 'Cinzel', serif !important;
+  font-size: 0.68rem !important;
+  color: #8a6030 !important;
+  letter-spacing: 0.1em !important;
+}
+
+/* ── 3. Subhead strip — allow wrapping so long subtitles never cut off ── */
+.subhead-segment { white-space: normal !important; }
+.book-subhead-strip { flex-wrap: wrap !important; }
+
+/* Project subtitle specifically */
+.project-subtitle { white-space: normal !important; word-break: break-word !important; }
+
+/* ── 4. Video fills left page fully — proper aspect ratio, no letterbox ── */
+.project-video-player {
+  width: 100% !important;
+  height: auto !important;
+  aspect-ratio: 16 / 9;
+  object-fit: cover !important;
+  border-radius: 6px !important;
+  display: block !important;
+  background: #0d0803 !important;
+}
+
+.project-video-frame {
+  flex: 1 !important;
+  min-height: 0 !important;
+  display: flex !important;
+  flex-direction: column !important;
+  justify-content: center !important;
+  overflow: hidden !important;
+  border-radius: 6px !important;
+}
+
+.project-poster-img {
+  width: 100% !important;
+  height: 100% !important;
+  object-fit: contain !important;
+  border-radius: 6px !important;
+  display: block !important;
+}
+
+/* Clean no-media card for projects without video or poster */
+.project-no-media {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 0.6rem;
+  height: 100%;
+  min-height: 120px;
+  background: rgba(140, 100, 45, 0.06);
+  border: 1.5px dashed rgba(140, 100, 45, 0.3);
+  border-radius: 8px;
+  padding: 1.2rem;
+  text-align: center;
+  color: #7a501a;
+  font-family: 'IM Fell English', Georgia, serif;
+  font-style: italic;
+  font-size: 0.82rem;
+  line-height: 1.5;
+}
+.project-no-media-icon {
+  font-size: 1.6rem;
+  color: #c0843a;
+  opacity: 0.6;
+}
+
+/* ── 5. Projects counter — single clean label ── */
+.project-flip-counter {
+  font-family: 'Cinzel', serif !important;
+  font-size: 0.68rem !important;
+  letter-spacing: 0.1em !important;
+}
+
+/* ── 6. Page footer — unified position and style ── */
+.page-footer-num {
+  font-size: 0.72rem !important;
+  letter-spacing: 0.18em !important;
+  padding-top: 0.35rem !important;
+}
+
+/* ── 7. Experience layout — tighter spacing for 2 roles per page ── */
+.experience-book-card {
+  margin-bottom: 0.6rem !important;
+  padding-bottom: 0.5rem !important;
+  border-bottom: 1px dashed rgba(140, 100, 45, 0.2);
+}
+.experience-book-card:last-child { border-bottom: none !important; }
+
+.timeline-role   { font-size: 0.84rem !important; line-height: 1.25 !important; }
+.timeline-org    { font-size: 0.72rem !important; margin-bottom: 0.3rem !important; color: #6a3e10 !important; }
+.timeline-period { font-size: 0.65rem !important; }
+
+.timeline-highlights li {
+  font-size: 0.72rem !important;
+  line-height: 1.4 !important;
+  margin-bottom: 3px !important;
+}
+
+/* ── 8. Narrow / split-screen viewport — book stays fully visible ── */
+@media (max-width: 1100px) and (min-width: 961px) {
+  .open-book-panel {
+    width: min(98vw, 1140px) !important;
+    height: min(92vh, 820px) !important;
+  }
+  .open-book-left,
+  .open-book-right {
+    padding: 8px 10px 6px !important;
+  }
+  .book-hero-name     { font-size: 1.0rem !important; }
+  .book-bio-lead      { font-size: 0.78rem !important; }
+  .competencies-list li,
+  .timeline-highlights li { font-size: 0.68rem !important; }
+  .cert-badge-img-wrap,
+  .cert-badge-fallback { width: 90px !important; height: 90px !important; }
+  .cert-badge-img { max-width: 90px !important; max-height: 90px !important; }
+}
+
+/* ── 9. Mobile / tablet — already handled; reinforce key items ── */
+@media (max-width: 960px) {
+  .lib-scene { overflow-x: hidden !important; }
+  .open-book-page { overflow-y: auto !important; }
+  .book-action-buttons { flex-wrap: wrap !important; }
+  .project-video-player { aspect-ratio: 16/9; height: auto !important; }
+}

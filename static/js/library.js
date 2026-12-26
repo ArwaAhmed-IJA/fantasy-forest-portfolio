@@ -493,6 +493,46 @@ document.addEventListener('DOMContentLoaded', () => {
     });
   }
 
+  // Soft fairy-wand cursor glow and a short, sparse sparkle trail on open book pages.
+  const finePointer = window.matchMedia('(hover: hover) and (pointer: fine)');
+  const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)');
+  if (finePointer.matches && !reduceMotion.matches) {
+    const wandGlow = document.createElement('div');
+    wandGlow.className = 'magic-wand-glow';
+    wandGlow.setAttribute('aria-hidden', 'true');
+    document.body.appendChild(wandGlow);
+    let lastSparkAt = 0;
+
+    document.addEventListener('pointermove', event => {
+      if (!activePanel || !activePanel.contains(event.target) || event.pointerType !== 'mouse') {
+        wandGlow.classList.remove('is-visible');
+        return;
+      }
+
+      wandGlow.style.left = `${event.clientX}px`;
+      wandGlow.style.top = `${event.clientY}px`;
+      wandGlow.classList.add('is-visible');
+
+      const now = performance.now();
+      if (now - lastSparkAt < 58) return;
+      lastSparkAt = now;
+
+      const sparkle = document.createElement('span');
+      sparkle.className = 'magic-wand-sparkle';
+      sparkle.style.setProperty('--spark-x', `${(Math.random() - 0.5) * 15}px`);
+      sparkle.style.setProperty('--spark-y', `${(Math.random() - 0.5) * 15}px`);
+      sparkle.style.setProperty('--spark-size', `${2 + Math.random() * 2}px`);
+      wandGlow.appendChild(sparkle);
+      sparkle.addEventListener('animationend', () => sparkle.remove(), { once: true });
+    });
+
+    document.addEventListener('pointerout', event => {
+      if (activePanel && event.target === activePanel && !event.relatedTarget) {
+        wandGlow.classList.remove('is-visible');
+      }
+    });
+  }
+
   createFireflies();
   createFairyDust();
 });

@@ -9,7 +9,7 @@
     "country": "Pakistan",
     "email": "arwa95025@gmail.com",
     "education": "Software Engineering, FAST-NUCES, Islamabad (FAST)",
-    "headline": "Full-Stack & Mobile Developer | Applied AI Engineer | Cloud-Certified (AWS & Azure AI)",
+    "headline": "Full-Stack & Mobile Developer | Applied AI Engineer | Microsoft Certified: Azure AI Fundamentals",
     "bio": "Software Engineer focused on engineering reliable, user-centered web and mobile products from architecture to production. I’ve delivered commercial platforms and App Store mobile apps—including Observant Security and Tripod Hub—for UK clients, combining robust full-stack systems with cloud-backed AI architectures.",
     "resume_url": "static/docs/Arwa_Ahmed_Resume.pdf"
   },
@@ -26,12 +26,36 @@
         "height": 10.8
       },
       "skills": [
-        { "name": "Python", "svg_id": "python", "icon": "" },
-        { "name": "JavaScript", "svg_id": "javascript", "icon": "" },
-        { "name": "TypeScript", "svg_id": "typescript", "icon": "" },
-        { "name": "C++", "svg_id": "cpp", "icon": "" },
-        { "name": "SQL", "svg_id": "sql", "icon": "" },
-        { "name": "HTML/CSS", "svg_id": "html5", "icon": "" }
+        {
+          "name": "Python",
+          "svg_id": "python",
+          "icon": ""
+        },
+        {
+          "name": "JavaScript",
+          "svg_id": "javascript",
+          "icon": ""
+        },
+        {
+          "name": "TypeScript",
+          "svg_id": "typescript",
+          "icon": ""
+        },
+        {
+          "name": "C++",
+          "svg_id": "cpp",
+          "icon": ""
+        },
+        {
+          "name": "SQL",
+          "svg_id": "sql",
+          "icon": ""
+        },
+        {
+          "name": "HTML/CSS",
+          "svg_id": "html5",
+          "icon": ""
+        }
       ]
     },
     {
@@ -46,13 +70,41 @@
         "height": 11.2
       },
       "skills": [
-        { "name": "React", "svg_id": "react", "icon": "" },
-        { "name": "React Native", "svg_id": "react", "icon": "" },
-        { "name": "Node.js", "svg_id": "nodejs", "icon": "" },
-        { "name": "Express", "svg_id": "express", "icon": "" },
-        { "name": "Android Dev", "svg_id": "android", "icon": "" },
-        { "name": "MERN Stack", "svg_id": "react", "icon": "" },
-        { "name": "REST APIs", "svg_id": "rest-api", "icon": "" }
+        {
+          "name": "React",
+          "svg_id": "react",
+          "icon": ""
+        },
+        {
+          "name": "React Native",
+          "svg_id": "react",
+          "icon": ""
+        },
+        {
+          "name": "Node.js",
+          "svg_id": "nodejs",
+          "icon": ""
+        },
+        {
+          "name": "Express",
+          "svg_id": "express",
+          "icon": ""
+        },
+        {
+          "name": "Android Dev",
+          "svg_id": "android",
+          "icon": ""
+        },
+        {
+          "name": "MERN Stack",
+          "svg_id": "react",
+          "icon": ""
+        },
+        {
+          "name": "REST APIs",
+          "svg_id": "rest-api",
+          "icon": ""
+        }
       ]
     },
     {
@@ -67,13 +119,41 @@
         "height": 13.8
       },
       "skills": [
-        { "name": "AWS Cloud", "svg_id": "aws", "icon": "" },
-        { "name": "Azure AI", "svg_id": "azure", "icon": "" },
-        { "name": "AI & NLP", "svg_id": "nlp", "icon": "" },
-        { "name": "FastAPI", "svg_id": "fastapi", "icon": "" },
-        { "name": "Flask", "svg_id": "flask", "icon": "" },
-        { "name": "MongoDB", "svg_id": "mongodb", "icon": "" },
-        { "name": "SQLite", "svg_id": "sql", "icon": "" }
+        {
+          "name": "AWS Cloud",
+          "svg_id": "aws",
+          "icon": ""
+        },
+        {
+          "name": "Azure AI",
+          "svg_id": "azure",
+          "icon": ""
+        },
+        {
+          "name": "AI & NLP",
+          "svg_id": "nlp",
+          "icon": ""
+        },
+        {
+          "name": "FastAPI",
+          "svg_id": "fastapi",
+          "icon": ""
+        },
+        {
+          "name": "Flask",
+          "svg_id": "flask",
+          "icon": ""
+        },
+        {
+          "name": "MongoDB",
+          "svg_id": "mongodb",
+          "icon": ""
+        },
+        {
+          "name": "SQLite",
+          "svg_id": "sql",
+          "icon": ""
+        }
       ]
     },
     {
@@ -88,20 +168,108 @@
         "height": 15.4
       },
       "skills": [
-        { "name": "Git / GitHub", "svg_id": "git", "icon": "" },
-        { "name": "Docker", "svg_id": "docker", "icon": "" },
-        { "name": "Postman", "svg_id": "postman", "icon": "" },
-        { "name": "Jira / Trello", "svg_id": "jira", "icon": "" },
-        { "name": "Agile / Scrum", "svg_id": "agile", "icon": "" },
-        { "name": "pytest / Testing", "svg_id": "pytest", "icon": "" }
+        {
+          "name": "Git / GitHub",
+          "svg_id": "git",
+          "icon": ""
+        },
+        {
+          "name": "Docker",
+          "svg_id": "docker",
+          "icon": ""
+        },
+        {
+          "name": "Postman",
+          "svg_id": "postman",
+          "icon": ""
+        },
+        {
+          "name": "Jira / Trello",
+          "svg_id": "jira",
+          "icon": ""
+        },
+        {
+          "name": "Agile / Scrum",
+          "svg_id": "agile",
+          "icon": ""
+        },
+        {
+          "name": "pytest / Testing",
+          "svg_id": "pytest",
+          "icon": ""
+        }
       ]
     }
   ],
   "projects": [
     {
+      "id": "secure-messaging",
+      "title": "SecureTalk Messaging",
+      "subtitle": "2FA + End-to-End Encryption Web App",
+      "tech": [
+        "React",
+        "Node.js",
+        "Express",
+        "MongoDB",
+        "RSA-2048",
+        "JWT",
+        "Docker"
+      ],
+      "description": "Full-stack secure messaging application with email-based two-factor authentication (6-digit, 10-minute expiry), client-side RSA-2048 key-pair generation, JWT session tokens, and middleware-enforced replay-attack protection on every authenticated request.",
+      "highlights": [
+        "Email-based 2FA with expiring 6-digit codes and temporary 2FA tokens",
+        "Client-side RSA-2048 key generation — private key never leaves the browser",
+        "Replay-protection middleware: every request carries a unique nonce and timestamp; replayed requests are blocked and logged",
+        "Security audit log recording every blocked attack with type, nonce, and IP",
+        "One-click Render deployment plus Docker and Vercel configs"
+      ],
+      "video": "static/videos/securetalk.mp4",
+      "github_url": "https://github.com/ArwaAhmed123456/Messaging-Web_Info-SEC",
+      "demo_url": "#",
+      "color": "#e07a3b",
+      "hotspot": {
+        "top": 57.0,
+        "left": 17.0,
+        "width": 3.8,
+        "height": 14.2
+      }
+    },
+    {
+      "id": "health-agent",
+      "title": "Health Dependency Agent",
+      "subtitle": "AI Dependency Health-Scoring Platform",
+      "tech": [
+        "Node.js",
+        "Express",
+        "React",
+        "MongoDB",
+        "Docker",
+        "Python"
+      ],
+      "description": "Full-stack platform that ingests package.json / requirements.txt uploads, queries the NPM registry and OSV vulnerability database in real time, and computes a 0-100 health score with Low/Medium/High risk levels for every dependency, exportable as CSV reports.",
+      "highlights": [
+        "Real-time vulnerability analysis against the OSV database and NPM registry",
+        "Health-score engine: max(0, 100 - vulns x 12 - outdated x 8) with risk banding",
+        "Supervisor multi-agent architecture (SupervisorAgent_Main.py) coordinating worker agents",
+        "Jest + Supertest end-to-end backend tests hitting live registry APIs",
+        "Dockerized deployment with CSV dependency-report export"
+      ],
+      "video": "static/videos/health-agent.mp4",
+      "poster": "static/images/projects/health-agent.png",
+      "github_url": "https://github.com/ArwaAhmed123456/HealthDependencyAgent",
+      "demo_url": "#",
+      "color": "#c0843a",
+      "hotspot": {
+        "top": 64.2,
+        "left": 45.0,
+        "width": 8.2,
+        "height": 6.5
+      }
+    },
+    {
       "id": "observant-app",
       "title": "Observant Guard & Patrol",
-      "subtitle": "Security Operations Platform (Mobile + API + Admin Console)",
+      "subtitle": "Security Operations Platform — Mobile + API + Admin Console",
       "tech": [
         "Expo / React Native",
         "Node.js",
@@ -137,7 +305,7 @@
     {
       "id": "observant-website",
       "title": "Observant Security Website & Portal",
-      "subtitle": "Corporate Site + Client Portal (React 19 + Express)",
+      "subtitle": "Corporate Site + Client Portal — React 19 + Express",
       "tech": [
         "React 19",
         "Express 5",
@@ -158,7 +326,6 @@
         "Jimp asset pipelines composing brand logos/uniforms; serverless /api/contact on Vercel plus Render blueprint deployment"
       ],
       "video": "static/videos/observant-website.mp4",
-      "video": "static/videos/observant-website.mp4",
       "poster": "static/images/projects/observant-website.png",
       "github_url": "https://github.com/ArwaAhmed123456/Observant_Security_Website",
       "demo_url": "#",
@@ -173,7 +340,7 @@
     {
       "id": "tripod-hub",
       "title": "Tripod Hub — Visitor & Guard Platform",
-      "subtitle": "Enterprise Sign-In System (Mobile + Web + API)",
+      "subtitle": "Enterprise Sign-In System — Mobile + Web + API",
       "tech": [
         "Expo / React Native",
         "React 19 (Vite PWA)",
@@ -208,7 +375,7 @@
     {
       "id": "fast-societies",
       "title": "FAST Societies Management System",
-      "subtitle": "C#/.NET Desktop Suite + Software Metrics Study",
+      "subtitle": "C# / .NET Desktop Suite + Software Metrics Study",
       "tech": [
         "C#",
         "WinForms",
@@ -237,37 +404,6 @@
       }
     },
     {
-      "id": "health-agent",
-      "title": "Health Dependency Agent",
-      "subtitle": "AI Dependency Health-Scoring Platform",
-      "tech": [
-        "Node.js",
-        "Express",
-        "React",
-        "MongoDB",
-        "Docker",
-        "Python"
-      ],
-      "description": "Full-stack platform that ingests package.json / requirements.txt uploads, queries the NPM registry and OSV vulnerability database in real time, and computes a 0-100 health score with Low/Medium/High risk levels for every dependency, exportable as CSV reports.",
-      "highlights": [
-        "Real-time vulnerability analysis against the OSV database and NPM registry",
-        "Health-score engine: max(0, 100 - vulns x 12 - outdated x 8) with risk banding",
-        "Supervisor multi-agent architecture (SupervisorAgent_Main.py) coordinating worker agents",
-        "Jest + Supertest end-to-end backend tests hitting live registry APIs",
-        "Dockerized deployment with CSV dependency-report export"
-      ],
-      "video": "static/videos/health-agent.mp4",      "poster": "static/images/projects/health-agent.png",
-      "github_url": "https://github.com/ArwaAhmed123456/HealthDependencyAgent",
-      "demo_url": "#",
-      "color": "#c0843a",
-      "hotspot": {
-        "top": 64.2,
-        "left": 45.0,
-        "width": 8.2,
-        "height": 6.5
-      }
-    },
-    {
       "id": "llm-eval",
       "title": "LLM Injection Triage Eval",
       "subtitle": "Prompt-Injection Defense Benchmark (SOC)",
@@ -293,38 +429,6 @@
         "left": 74.8,
         "width": 7.8,
         "height": 6.2
-      }
-    },
-    {
-      "id": "secure-messaging",
-      "title": "SecureTalk Messaging",
-      "subtitle": "2FA + End-to-End Encryption Web App",
-      "tech": [
-        "React",
-        "Node.js",
-        "Express",
-        "MongoDB",
-        "RSA-2048",
-        "JWT",
-        "Docker"
-      ],
-      "description": "Full-stack secure messaging application with email-based two-factor authentication (6-digit, 10-minute expiry), client-side RSA-2048 key-pair generation, JWT session tokens, and middleware-enforced replay-attack protection on every authenticated request.",
-      "highlights": [
-        "Email-based 2FA with expiring codes and temporary 2FA tokens",
-        "Client-side RSA-2048 key generation with auditable key logging",
-        "Replay-protection middleware rejecting duplicated request signatures",
-        "Security audit models and CORS-hardened API surface",
-        "One-click Render deployment plus Docker and Vercel configs"
-      ],
-      "video": "static/videos/securetalk.mp4",
-      "github_url": "https://github.com/ArwaAhmed123456/Messaging-Web_Info-SEC",
-      "demo_url": "#",
-      "color": "#e07a3b",
-      "hotspot": {
-        "top": 57.0,
-        "left": 17.0,
-        "width": 3.8,
-        "height": 14.2
       }
     },
     {
@@ -364,7 +468,7 @@
     {
       "id": "portfolio-generator",
       "title": "Fantasy Forest Portfolio",
-      "subtitle": "Python Static-Site Portfolio Generator (CS50P)",
+      "subtitle": "Python Static-Site Generator — CS50P Final Project",
       "tech": [
         "Python",
         "Jinja2",
@@ -411,9 +515,15 @@
       "issuer": "Amazon Web Services (AWS)",
       "year": "2026",
       "badge": "Quest Badge",
-      "badge_image": "static/images/badges/badge_quest_cp.png",
+      "badge_image": "static/images/badges/badge_academy_foundations.png",
       "url": "https://www.credly.com/badges/758be073-8edc-4761-a6eb-3c96dbf01c6f/public_url",
-      "skills": ["AWS Cloud Computing", "VPC Networking", "S3 Storage", "IAM Security", "Cloud Databases"],
+      "skills": [
+        "AWS Cloud Computing",
+        "VPC Networking",
+        "S3 Storage",
+        "IAM Security",
+        "Cloud Databases"
+      ],
       "description": "Practical interactive credential validating hands-on cloud troubleshooting, networking, identity management, and serverless compute provisioning."
     },
     {
@@ -424,7 +534,12 @@
       "badge": "Training Badge",
       "badge_image": "static/images/badges/badge_academy_webapp.png",
       "url": "https://www.credly.com/badges/83c791f3-e950-48ca-9612-0875bcd3d9fc/public_url",
-      "skills": ["Cloud Architecture", "Full-Stack Web", "AWS Services", "Serverless"],
+      "skills": [
+        "Cloud Architecture",
+        "Full-Stack Web",
+        "AWS Services",
+        "Serverless"
+      ],
       "description": "Comprehensive AWS Academy curriculum on designing, architecting, and deploying scalable and secure cloud-based web applications on AWS infrastructure."
     },
     {
@@ -433,9 +548,14 @@
       "issuer": "Amazon Web Services (AWS)",
       "year": "May 2026",
       "badge": "Training Badge",
-      "badge_image": "static/images/badges/badge_academy_foundations.png",
+      "badge_image": "static/images/badges/badge_quest_cp.png",
       "url": "https://www.credly.com/badges/a231cae5-ac36-4fdf-8f6e-cb44ebdf2c25/public_url",
-      "skills": ["Cloud Concepts", "Security & Compliance", "AWS Core Services", "Cloud Economics"],
+      "skills": [
+        "Cloud Concepts",
+        "Security & Compliance",
+        "AWS Core Services",
+        "Cloud Economics"
+      ],
       "description": "Demonstrated foundational mastery of cloud concepts, security practices, core architecture models, pricing strategies, and AWS core services."
     },
     {
@@ -446,7 +566,13 @@
       "badge": "Quest Badge",
       "badge_image": "static/images/badges/badge_quest_genai.png",
       "url": "https://www.credly.com/badges/6f986407-a831-4030-9885-1bc42e352f0f/public_url",
-      "skills": ["Generative AI", "LLMs", "Amazon Bedrock", "Prompt Engineering", "Cloud AI"],
+      "skills": [
+        "Generative AI",
+        "LLMs",
+        "Amazon Bedrock",
+        "Prompt Engineering",
+        "Cloud AI"
+      ],
       "description": "Hands-on technical badge verifying practical proficiency building real-world generative AI applications, foundation model integration, and prompt tuning."
     },
     {
@@ -455,9 +581,14 @@
       "issuer": "ISC2",
       "year": "2026",
       "badge": "Member Badge",
-      "badge_image": "static/images/badges/badge_isc2_candidate.png",
+      "badge_image": "static/images/badges/badge_ms_aiskillsfest.png",
       "url": "https://www.credly.com/badges/488b036e-33b0-4c97-a628-478dfff681f0/public_url",
-      "skills": ["Cybersecurity", "Information Security", "Risk Management", "Security Principles"],
+      "skills": [
+        "Cybersecurity",
+        "Information Security",
+        "Risk Management",
+        "Security Principles"
+      ],
       "description": "Official ISC2 Candidate member status, demonstrating commitment to the cybersecurity profession and progress toward ISC2 certification."
     },
     {
@@ -468,7 +599,13 @@
       "badge": "Certification Badge",
       "badge_image": "static/images/badges/badge_ms_azure_ai_fundamentals.png",
       "url": "https://learn.microsoft.com/api/credentials/share/en-us/ArwaAhmed-1284/29E3877FAF255922?sharingId=1F9546722730D18D",
-      "skills": ["Azure AI Services", "Machine Learning", "Computer Vision", "NLP", "Responsible AI"],
+      "skills": [
+        "Azure AI Services",
+        "Machine Learning",
+        "Computer Vision",
+        "NLP",
+        "Responsible AI"
+      ],
       "description": "Official Microsoft certification validating foundational knowledge of AI and machine learning concepts on Azure. Credential ID: 29E3877FAF255922. Earned September 1, 2026."
     },
     {
@@ -477,44 +614,66 @@
       "issuer": "Microsoft",
       "year": "2026",
       "badge": "Achievement Badge",
-      "badge_image": "static/images/badges/badge_ms_aiskillsfest.png",
+      "badge_image": "static/images/badges/badge_isc2_candidate.png",
       "url": "https://www.credly.com/badges/b5276b96-72d2-45f0-84d4-37a1a4fbcaee/public_url",
-      "skills": ["Generative AI", "Microsoft AI", "Azure AI Services", "AI Fundamentals", "Prompt Engineering"],
+      "skills": [
+        "Generative AI",
+        "Microsoft AI",
+        "Azure AI Services",
+        "AI Fundamentals",
+        "Prompt Engineering"
+      ],
       "description": "Awarded for completing Microsoft's AI Skills Fest 2026, demonstrating hands-on proficiency with Microsoft AI tools, Azure AI services, and generative AI applications."
     }
   ],
   "experience": [
     {
-      "role": "AI & NLP Intern",
-      "organization": "Decimal Solutions",
-      "period": "Jun 2025 — Aug 2025",
-      "location": "Islamabad, Pakistan",
+      "role": "Software Engineer",
+      "organization": "Tripod Services Limited",
+      "type": "Part-time",
+      "period": "Jun 2026 — Present",
+      "location": "Birmingham, United Kingdom (Remote)",
       "highlights": [
-        "Collaborated on the architectural layout of modular software components, ensuring efficient data flows.",
-        "Gained hands-on exposure to software development lifecycle (SDLC) practices, optimizing service workflows for deployments.",
-        "Partnered within cross-functional teams to debug, refine, and maintain stable application benchmarks."
+        "Delivering full-stack web and mobile platforms for UK clients — including the Tripod Hub visitor & guard management system built with Expo, React 19, Express 5, and MongoDB Atlas",
+        "Shipped EAS cross-platform mobile builds (iOS & Android) with OTA updates and live production deployment on Render",
+        "Designed and integrated real-time Socket.IO dashboards, Twilio SMS notifications, QR sign-in flows, and HLS camera streaming",
+        "Collaborated directly with the client across architecture, feature delivery, and iterative deployment cycles"
       ]
     },
     {
-      "role": "Web Engineering Intern",
-      "organization": "Software Engineering and Automation Lab (SEAL)",
+      "role": "AI & NLP Engineer",
+      "organization": "Decimal Solutions",
+      "type": "Internship",
+      "period": "Jun 2025 — Aug 2025",
+      "location": "Islamabad, Pakistan (On-site)",
+      "highlights": [
+        "Designed modular AI and NLP software components, ensuring clean data flows and maintainable architecture",
+        "Applied SDLC practices to optimize service workflows across development and deployment stages",
+        "Collaborated within cross-functional teams to debug, refine, and maintain stable application benchmarks"
+      ]
+    },
+    {
+      "role": "Lab Demonstrator",
+      "organization": "FAST-NUCES, Islamabad Campus",
+      "type": "Part-time",
+      "period": "Sep 2024 — Dec 2024",
+      "location": "Islamabad, Pakistan (On-site)",
+      "highlights": [
+        "Assisted students during lab sessions for core CS courses, providing hands-on debugging and conceptual guidance",
+        "Supported coursework delivery by explaining complex programming concepts and reviewing student implementations",
+        "Maintained a productive lab environment and coordinated with faculty on session planning"
+      ]
+    },
+    {
+      "role": "Web Development Intern",
+      "organization": "SEAL Lab, FAST-NUCES Islamabad",
+      "type": "Internship",
       "period": "Jun 2024 — Aug 2024",
       "location": "Islamabad, Pakistan",
       "highlights": [
-        "Created dynamic, responsive, and database-driven web applications while managing fast-paced deadlines.",
-        "Handled full-stack operations, integrating frontend components cleanly with backend APIs and data stores.",
-        "Utilized Trello and Agile practices within cross-functional teams to coordinate tasks and deliver reliable software solutions."
-      ]
-    },
-    {
-      "role": "IT Support Intern",
-      "organization": "GAO Tek Inc.",
-      "period": "May 2024 — Aug 2024",
-      "location": "Remote",
-      "highlights": [
-        "Completed a three-month on-the-job internship with certified training in Technical Support.",
-        "Gained hands-on experience troubleshooting complex technical issues, assisting users with hardware and software bugs.",
-        "Provided remote support and strictly followed corporate IT support procedures in a professional, remote enterprise work environment."
+        "Built a game society management website using the MERN stack (MongoDB, Express.js, React.js, Node.js) with dynamic, responsive, database-driven pages",
+        "Applied HCI principles to design intuitive user interfaces and improve usability across the platform",
+        "Integrated frontend components cleanly with backend REST APIs and MongoDB data stores under fast-paced deadlines"
       ]
     }
   ],
