@@ -343,7 +343,7 @@ document.addEventListener('DOMContentLoaded', () => {
     if (!projectSpreads.length) return;
     const idx = currentSpreadIndex();
     if (flipCounter) {
-      flipCounter.textContent = `Folio ${idx + 1} / ${projectSpreads.length}`;
+      flipCounter.textContent = `${idx + 1} / ${projectSpreads.length} Projects`;
     }
     if (flipPrevBtn) flipPrevBtn.disabled = idx === 0;
     if (flipNextBtn) flipNextBtn.disabled = idx === projectSpreads.length - 1;
